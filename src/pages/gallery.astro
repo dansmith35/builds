@@ -1,9 +1,23 @@
 ---
 import Base from '../layouts/PlainBase.astro';
 import MainLayout from '../layouts/MainLayout.astro';
+import Filter from '../components/Filter.astro';
+import FilterNavigation from '../components/FilterNavigation.astro';
 import '../styles/generated/framework.css';
 import '../styles/generated/global.css';
 import '../styles/generated/templates/tpl-mxer7mgu-1.css';
+import { galleryFavourites } from "../data/sources/gallery-favourites.js";
+let galleryfavouritesEntries: Record<string, any>[] = [...(await galleryFavourites())];
+let galleryfavourites2Entries: Record<string, any>[] = [...(await galleryFavourites())];
+let galleryfavourites3Entries: Record<string, any>[] = [...(await galleryFavourites())];
+let galleryfavourites4Entries: Record<string, any>[] = [...(await galleryFavourites())];
+let galleryfavourites5Entries: Record<string, any>[] = [...(await galleryFavourites())];
+let galleryfavourites6Entries: Record<string, any>[] = [...(await galleryFavourites())];
+let galleryfavourites7Entries: Record<string, any>[] = [...(await galleryFavourites())];
+let galleryfavourites8Entries: Record<string, any>[] = [...(await galleryFavourites())];
+let galleryfavourites9Entries: Record<string, any>[] = [...(await galleryFavourites())];
+let galleryfavourites10Entries: Record<string, any>[] = [...(await galleryFavourites())];
+let galleryfavourites11Entries: Record<string, any>[] = [...(await galleryFavourites())];
 ---
 <Base title="Gallery" siteName="builds" canonical="https://staging.natterings.ca/gallery" lang="en-CA">
   <Fragment slot="head">
@@ -16,6 +30,335 @@ import '../styles/generated/templates/tpl-mxer7mgu-1.css';
       <div class="site-page-upper__container" builder-data-element="container">
         <h1 class="page-title" builder-data-element="heading">Family Gallery</h1>
       </div>
+    </section>
+    <section class="filter-section" builder-data-element="section">
+      <Filter>
+        <FilterNavigation />
+        <div class="panel active" builder-data-element="flex" id="p1">
+          <div class="gallery-item-one gallery__grid--five gallery-panel" builder-data-element="div">
+            {galleryfavouritesEntries.map((item) => (
+              <figure builder-data-element="figure">
+                <img builder-data-element="image" src="/placeholder.svg" alt="" sizes="100vw" />
+              </figure>
+            ))}
+            <div class="lightbox" builder-data-element="div" role="dialog" aria-label="Lightbox">
+              <div class="lightbox-description" builder-data-element="div" id="lightbox-description" aria-live="polite"></div>
+              <button class="close lightbox-close" builder-data-element="button" aria-label="Close lightbox">×</button>
+              <div class="lightbox-media-wrapper" builder-data-element="div">
+                <img class="lightbox-content" builder-data-element="image" src="" alt="" decoding="async" />
+                <video class="lightbox-video" builder-data-element="video" playsinline="playsinline" controls="controls"></video>
+                <iframe class="lightbox-youtube" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen"></iframe>
+              </div>
+              <button class="nav prev" builder-data-element="button" aria-label="Previous">
+                <span class="sr-only" builder-data-element="span">Previous</span>
+              </button>
+              <button class="nav next" builder-data-element="button" aria-label="Next">
+                <span class="sr-only" builder-data-element="span">Next</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="panel" builder-data-element="flex" id="p2">
+          <div class="gallery-item-two gallery__grid--five gallery-panel" builder-data-element="div">
+            {galleryfavourites2Entries.map((item) => (
+              <>
+                {(item.people.includes('benji')) && (
+                  <>
+                    <figure builder-data-element="figure">
+                      <img builder-data-element="image" src="/placeholder.svg" alt="" sizes="100vw" />
+                    </figure>
+                  </>
+                )}
+              </>
+            ))}
+            <div class="lightbox" builder-data-element="div" role="dialog" aria-label="Lightbox">
+              <div class="lightbox-description" builder-data-element="div" id="lightbox-description" aria-live="polite"></div>
+              <button class="close lightbox-close" builder-data-element="button" aria-label="Close lightbox">×</button>
+              <div class="lightbox-media-wrapper" builder-data-element="div">
+                <img class="lightbox-content" builder-data-element="image" src="" alt="" decoding="async" />
+                <video class="lightbox-video" builder-data-element="video" playsinline="playsinline" controls="controls"></video>
+                <iframe class="lightbox-youtube" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen"></iframe>
+              </div>
+              <button class="nav prev" builder-data-element="button" aria-label="Previous">
+                <span class="sr-only" builder-data-element="span">Previous</span>
+              </button>
+              <button class="nav next" builder-data-element="button" aria-label="Next">
+                <span class="sr-only" builder-data-element="span">Next</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="panel" builder-data-element="flex" id="p3">
+          <div class="gallery-item-three gallery__grid--five gallery-panel" builder-data-element="div">
+            {galleryfavourites3Entries.map((item) => (
+              <>
+                {(item.people.includes('cora')) && (
+                  <>
+                    <figure builder-data-element="figure">
+                      <img builder-data-element="image" src="/placeholder.svg" alt="" sizes="100vw" />
+                    </figure>
+                  </>
+                )}
+              </>
+            ))}
+            <div class="lightbox" builder-data-element="div" role="dialog" aria-label="Lightbox">
+              <div class="lightbox-description" builder-data-element="div" id="lightbox-description" aria-live="polite"></div>
+              <button class="close lightbox-close" builder-data-element="button" aria-label="Close lightbox">×</button>
+              <div class="lightbox-media-wrapper" builder-data-element="div">
+                <img class="lightbox-content" builder-data-element="image" src="" alt="" decoding="async" />
+                <video class="lightbox-video" builder-data-element="video" playsinline="playsinline" controls="controls"></video>
+                <iframe class="lightbox-youtube" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen"></iframe>
+              </div>
+              <button class="nav prev" builder-data-element="button" aria-label="Previous">
+                <span class="sr-only" builder-data-element="span">Previous</span>
+              </button>
+              <button class="nav next" builder-data-element="button" aria-label="Next">
+                <span class="sr-only" builder-data-element="span">Next</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="panel" builder-data-element="flex" id="p4">
+          <div class="gallery-item-four gallery__grid--five gallery-panel" builder-data-element="div">
+            {galleryfavourites4Entries.map((item) => (
+              <>
+                {(item.people.includes('dan')) && (
+                  <>
+                    <figure builder-data-element="figure">
+                      <img builder-data-element="image" src="/placeholder.svg" alt="" sizes="100vw" />
+                    </figure>
+                  </>
+                )}
+              </>
+            ))}
+            <div class="lightbox" builder-data-element="div" role="dialog" aria-label="Lightbox">
+              <div class="lightbox-description" builder-data-element="div" id="lightbox-description" aria-live="polite"></div>
+              <button class="close lightbox-close" builder-data-element="button" aria-label="Close lightbox">×</button>
+              <div class="lightbox-media-wrapper" builder-data-element="div">
+                <img class="lightbox-content" builder-data-element="image" src="" alt="" decoding="async" />
+                <video class="lightbox-video" builder-data-element="video" playsinline="playsinline" controls="controls"></video>
+                <iframe class="lightbox-youtube" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen"></iframe>
+              </div>
+              <button class="nav prev" builder-data-element="button" aria-label="Previous">
+                <span class="sr-only" builder-data-element="span">Previous</span>
+              </button>
+              <button class="nav next" builder-data-element="button" aria-label="Next">
+                <span class="sr-only" builder-data-element="span">Next</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="panel" builder-data-element="flex" id="p5">
+          <div class="gallery-item-five gallery__grid--five gallery-panel" builder-data-element="div">
+            {galleryfavourites5Entries.map((item) => (
+              <>
+                {(item.people.includes('johnny')) && (
+                  <>
+                    <figure builder-data-element="figure">
+                      <img builder-data-element="image" src="/placeholder.svg" alt="" sizes="100vw" />
+                    </figure>
+                  </>
+                )}
+              </>
+            ))}
+            <div class="lightbox" builder-data-element="div" role="dialog" aria-label="Lightbox">
+              <div class="lightbox-description" builder-data-element="div" id="lightbox-description" aria-live="polite"></div>
+              <button class="close lightbox-close" builder-data-element="button" aria-label="Close lightbox">×</button>
+              <div class="lightbox-media-wrapper" builder-data-element="div">
+                <img class="lightbox-content" builder-data-element="image" src="" alt="" decoding="async" />
+                <video class="lightbox-video" builder-data-element="video" playsinline="playsinline" controls="controls"></video>
+                <iframe class="lightbox-youtube" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen"></iframe>
+              </div>
+              <button class="nav prev" builder-data-element="button" aria-label="Previous">
+                <span class="sr-only" builder-data-element="span">Previous</span>
+              </button>
+              <button class="nav next" builder-data-element="button" aria-label="Next">
+                <span class="sr-only" builder-data-element="span">Next</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="panel" builder-data-element="flex" id="p6">
+          <div class="gallery-item-six gallery__grid--five gallery-panel" builder-data-element="div">
+            {galleryfavourites6Entries.map((item) => (
+              <>
+                {(item.people.includes('judy')) && (
+                  <>
+                    <figure builder-data-element="figure">
+                      <img builder-data-element="image" src="/placeholder.svg" alt="" sizes="100vw" />
+                    </figure>
+                  </>
+                )}
+              </>
+            ))}
+            <div class="lightbox" builder-data-element="div" role="dialog" aria-label="Lightbox">
+              <div class="lightbox-description" builder-data-element="div" id="lightbox-description" aria-live="polite"></div>
+              <button class="close lightbox-close" builder-data-element="button" aria-label="Close lightbox">×</button>
+              <div class="lightbox-media-wrapper" builder-data-element="div">
+                <img class="lightbox-content" builder-data-element="image" src="" alt="" decoding="async" />
+                <video class="lightbox-video" builder-data-element="video" playsinline="playsinline" controls="controls"></video>
+                <iframe class="lightbox-youtube" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen"></iframe>
+              </div>
+              <button class="nav prev" builder-data-element="button" aria-label="Previous">
+                <span class="sr-only" builder-data-element="span">Previous</span>
+              </button>
+              <button class="nav next" builder-data-element="button" aria-label="Next">
+                <span class="sr-only" builder-data-element="span">Next</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="panel" builder-data-element="flex" id="p7">
+          <div class="gallery-item-seven gallery__grid--five gallery-panel" builder-data-element="div">
+            {galleryfavourites7Entries.map((item) => (
+              <>
+                {(item.people.includes('meeda')) && (
+                  <>
+                    <figure builder-data-element="figure">
+                      <img builder-data-element="image" src="/placeholder.svg" alt="" sizes="100vw" />
+                    </figure>
+                  </>
+                )}
+              </>
+            ))}
+            <div class="lightbox" builder-data-element="div" role="dialog" aria-label="Lightbox">
+              <div class="lightbox-description" builder-data-element="div" id="lightbox-description" aria-live="polite"></div>
+              <button class="close lightbox-close" builder-data-element="button" aria-label="Close lightbox">×</button>
+              <div class="lightbox-media-wrapper" builder-data-element="div">
+                <img class="lightbox-content" builder-data-element="image" src="" alt="" decoding="async" />
+                <video class="lightbox-video" builder-data-element="video" playsinline="playsinline" controls="controls"></video>
+                <iframe class="lightbox-youtube" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen"></iframe>
+              </div>
+              <button class="nav prev" builder-data-element="button" aria-label="Previous">
+                <span class="sr-only" builder-data-element="span">Previous</span>
+              </button>
+              <button class="nav next" builder-data-element="button" aria-label="Next">
+                <span class="sr-only" builder-data-element="span">Next</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="panel" builder-data-element="flex" id="p8">
+          <div class="gallery-item-eight gallery__grid--five gallery-panel" builder-data-element="div">
+            {galleryfavourites8Entries.map((item) => (
+              <>
+                {(item.people.includes('odessa')) && (
+                  <>
+                    <figure builder-data-element="figure">
+                      <img builder-data-element="image" src="/placeholder.svg" alt="" sizes="100vw" />
+                    </figure>
+                  </>
+                )}
+              </>
+            ))}
+            <div class="lightbox" builder-data-element="div" role="dialog" aria-label="Lightbox">
+              <div class="lightbox-description" builder-data-element="div" id="lightbox-description" aria-live="polite"></div>
+              <button class="close lightbox-close" builder-data-element="button" aria-label="Close lightbox">×</button>
+              <div class="lightbox-media-wrapper" builder-data-element="div">
+                <img class="lightbox-content" builder-data-element="image" src="" alt="" decoding="async" />
+                <video class="lightbox-video" builder-data-element="video" playsinline="playsinline" controls="controls"></video>
+                <iframe class="lightbox-youtube" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen"></iframe>
+              </div>
+              <button class="nav prev" builder-data-element="button" aria-label="Previous">
+                <span class="sr-only" builder-data-element="span">Previous</span>
+              </button>
+              <button class="nav next" builder-data-element="button" aria-label="Next">
+                <span class="sr-only" builder-data-element="span">Next</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="panel" builder-data-element="flex" id="p9">
+          <div class="gallery-item-nine gallery__grid--five gallery-panel" builder-data-element="div">
+            {galleryfavourites9Entries.map((item) => (
+              <>
+                {(item.people.includes('scenery')) && (
+                  <>
+                    <figure builder-data-element="figure">
+                      <img builder-data-element="image" src="/placeholder.svg" alt="" sizes="100vw" />
+                    </figure>
+                  </>
+                )}
+              </>
+            ))}
+            <div class="lightbox" builder-data-element="div" role="dialog" aria-label="Lightbox">
+              <div class="lightbox-description" builder-data-element="div" id="lightbox-description" aria-live="polite"></div>
+              <button class="close lightbox-close" builder-data-element="button" aria-label="Close lightbox">×</button>
+              <div class="lightbox-media-wrapper" builder-data-element="div">
+                <img class="lightbox-content" builder-data-element="image" src="" alt="" decoding="async" />
+                <video class="lightbox-video" builder-data-element="video" playsinline="playsinline" controls="controls"></video>
+                <iframe class="lightbox-youtube" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen"></iframe>
+              </div>
+              <button class="nav prev" builder-data-element="button" aria-label="Previous">
+                <span class="sr-only" builder-data-element="span">Previous</span>
+              </button>
+              <button class="nav next" builder-data-element="button" aria-label="Next">
+                <span class="sr-only" builder-data-element="span">Next</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="panel" builder-data-element="flex" id="p10">
+          <div class="gallery-item-ten gallery__grid--five gallery-panel" builder-data-element="div">
+            {galleryfavourites10Entries.map((item) => (
+              <>
+                {(item.people.includes('theodore')) && (
+                  <>
+                    <figure builder-data-element="figure">
+                      <img builder-data-element="image" src="/placeholder.svg" alt="" sizes="100vw" />
+                    </figure>
+                  </>
+                )}
+              </>
+            ))}
+            <div class="lightbox" builder-data-element="div" role="dialog" aria-label="Lightbox">
+              <div class="lightbox-description" builder-data-element="div" id="lightbox-description" aria-live="polite"></div>
+              <button class="close lightbox-close" builder-data-element="button" aria-label="Close lightbox">×</button>
+              <div class="lightbox-media-wrapper" builder-data-element="div">
+                <img class="lightbox-content" builder-data-element="image" src="" alt="" decoding="async" />
+                <video class="lightbox-video" builder-data-element="video" playsinline="playsinline" controls="controls"></video>
+                <iframe class="lightbox-youtube" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen"></iframe>
+              </div>
+              <button class="nav prev" builder-data-element="button" aria-label="Previous">
+                <span class="sr-only" builder-data-element="span">Previous</span>
+              </button>
+              <button class="nav next" builder-data-element="button" aria-label="Next">
+                <span class="sr-only" builder-data-element="span">Next</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="panel" builder-data-element="flex" id="p11">
+          <div class="gallery-item-eleven gallery__grid--five gallery-panel" builder-data-element="div">
+            {galleryfavourites11Entries.map((item) => (
+              <>
+                {(item.people.includes('william')) && (
+                  <>
+                    <figure builder-data-element="figure">
+                      <img builder-data-element="image" src="/placeholder.svg" alt="" sizes="100vw" />
+                    </figure>
+                  </>
+                )}
+              </>
+            ))}
+            <div class="lightbox" builder-data-element="div" role="dialog" aria-label="Lightbox">
+              <div class="lightbox-description" builder-data-element="div" id="lightbox-description" aria-live="polite"></div>
+              <button class="close lightbox-close" builder-data-element="button" aria-label="Close lightbox">×</button>
+              <div class="lightbox-media-wrapper" builder-data-element="div">
+                <img class="lightbox-content" builder-data-element="image" src="" alt="" decoding="async" />
+                <video class="lightbox-video" builder-data-element="video" playsinline="playsinline" controls="controls"></video>
+                <iframe class="lightbox-youtube" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen"></iframe>
+              </div>
+              <button class="nav prev" builder-data-element="button" aria-label="Previous">
+                <span class="sr-only" builder-data-element="span">Previous</span>
+              </button>
+              <button class="nav next" builder-data-element="button" aria-label="Next">
+                <span class="sr-only" builder-data-element="span">Next</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </Filter>
     </section>
   </MainLayout>
   <script is:inline src="/scripts/nav.js" defer></script>

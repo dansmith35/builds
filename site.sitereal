@@ -529,6 +529,38 @@
         {
           "selector": ".page-title",
           "css": "font-size: var(--h2);\nfont-weight: var(--heading-weight);\nline-height: var(--heading-line-height);\nletter-spacing: var(--heading-letter-spacing);"
+        },
+        {
+          "selector": ".lightbox",
+          "css": "display: none;\nposition: fixed;\ntop: 0;\nleft: 0;\nwidth: 100%;\nheight: 100%;\nbackground-color: rgba(0, 0, 0, 0.8);\njustify-content: center;\nalign-items: center;\nz-index: 1000;\n& .lightbox-description {\n  position: absolute;\n  left: 50%;\n  bottom: 1.5rem;\n  transform: translateX(-50%);\n  max-width: 90%;\n  padding: 0.75rem 1.25rem;\n  background: rgba(0, 0, 0, 0.75);\n  color: #fff;\n  border-radius: calc(var(--radius) * 2);\n  font-size: clamp(0.8rem, 0.306vw + 0.739rem, 1rem);\n  line-height: 1.4;\n  text-align: center;\n  opacity: 0;\n  transition: opacity 0.3s ease;\n}\n& button {\n  background-color: transparent;\n}\n&.active .lightbox-description {\n  opacity: 1;\n}\n&.active {\n  display: flex;\n}\n.lightbox-content {\n  max-width: 90%;\n  max-height: calc(90% - 7em);\n  object-fit: contain;\n}\n.close, .nav {\n  color: white;\n  cursor: pointer;\n  user-select: none;\n  padding: 10px;\n  &:focus {\n    outline: 2px solid #fff;\n    outline-offset: 2px;\n  }\n}\n.close {\n  position: absolute;\n  top: 20px;\n  right: 30px;\n  font-size: 3.5rem;\n}\n.nav {\n  position: absolute;\n  top: 50%;\n  transform: translateY(-50%);\n  /* Pijltjes implementatie */\n  /*font-size: 0;  Verberg originele tekst */\n  &::before {\n    font-size: 3rem;\n    font-weight: bold;\n  }\n  &.prev {\n    left: 20px;\n    &::before {\n      content: '‹';\n    }\n  }\n  &.next {\n    right: 20px;\n    &::before {\n      content: '›';\n    }\n  }\n  /* Mobiel aanpassingen */\n  @media (max-width: 768px) {\n    &::before {\n      font-size: 2rem;\n    }\n    padding: 8px;\n  }\n}\n& .sr-only {\n  position: absolute;\n  width: 1px;\n  height: 1px;\n  padding: 0;\n  margin: -1px;\n  overflow: hidden;\n  clip: rect(0, 0, 0, 0);\n  border: 0;\n}\n& .lightbox-media-wrapper {\n  position: relative;\n  max-width: 90vw;\n  max-height: calc(90% - 7em);\n  display: flex;\n}\n& .lightbox-media-wrapper iframe {\n  width: 900px !important;\n  height: calc(90vh - 7em)!important;\n  max-width: 90vw;\n  max-height: calc(90vh - 7em);\n  display: flex;\n}\n& .lightbox-content, & .lightbox-video, & .lightbox-youtube {\n  display: block;\n  max-width: 100%;\n  max-height: 80%;\n  object-fit: contain;\n}\n& .lightbox-video {\n  display: none;\n}\n/* hidden by default */"
+        },
+        {
+          "selector": ".panel",
+          "css": "display: none;\npadding: 0px;\nbackground: transparent;\nborder-radius: 4px;"
+        },
+        {
+          "selector": ".active",
+          "css": "display: block;"
+        },
+        {
+          "selector": ".gallery__grid--five",
+          "css": "  display: grid;\n  gap: 10px;\n\n  @media (width >= 380px) {\n    grid-template-columns: repeat(2, 1fr);\n  }\n\n  @media (width >= 500px) {\n    grid-template-columns: repeat(3, 1fr);\n  }\n\n  @media (width >= 768px) {\n    grid-template-columns: repeat(4, 1fr);\n  }\n\n  @media (width >= 992px) {\n    grid-template-columns: repeat(5, 1fr);\n  }"
+        },
+        {
+          "selector": ".lightbox-close",
+          "css": "    background-color: rgba(0, 0, 0, 0.1);"
+        },
+        {
+          "selector": ".lightbox-video",
+          "css": "background-color: transparent;"
+        },
+        {
+          "selector": ".gallery-panel",
+          "css": "position: relative;\n& figcaption {\n  color: transparent;\n}\n/* Accessibility enhancements */\n&:focus-within {\n  outline: 3px solid #007bff;\n  outline-offset: 2px;\n}\n& figure {\n  aspect-ratio: 1;\n  overflow: hidden;\n  margin: 0;\n  border-radius: 10px;\n}\n& img {\n  transition: transform 0.3s ease;\n  cursor: pointer !important;\n  object-fit: cover;\n}\n& figure:hover {\n  transform: scale(0.98);\n  transition: transform 0.5s ease;\n}\n/* play-icon overlay -------------------------------------------------- */\n& figure[data-videolink], & figure[data-ytubelink] {\n  position: relative;\n  cursor: pointer;\n}\n& figure[data-videolink]::before {\n  content: '';\n  position: absolute;\n  inset: 0;\n  background: rgba(0, 0, 0, 0.35) url('/uploads/video-play-icon-white.png') center / 24px no-repeat;\n  z-index: 1;\n  pointer-events: none;\n  /* let clicks reach the <img> */\n}\n& figure[data-ytubelink]::after {\n  content: '';\n  position: absolute;\n  inset: 0;\n  background: rgba(0, 0, 0, 0.35) url('/uploads/video-play-icon-white.png') center / 24px no-repeat;\n  z-index: 1;\n  pointer-events: none;\n  /* let clicks reach the <img> */\n}\n& figure[data-videolink='']::before, & figure:not([data-videolink])::before {\n  display: none;\n}\n& figure[data-ytubelink='']::after, & figure:not([data-ytubelink])::after {\n  display: none;\n}"
+        },
+        {
+          "selector": ".filter-section",
+          "css": "padding-block-start: 0px;"
         }
       ]
     }
@@ -725,6 +757,404 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cmp-mxc80o8f-2",
+      "name": "Filter",
+      "root": [
+        {
+          "id": "div-mxc80o8f-32",
+          "tag": "div",
+          "attrs": {
+            "builder-data-element": "container"
+          },
+          "children": [
+            {
+              "id": "slot-mxc81vw3-42",
+              "tag": "slot",
+              "attrs": {
+                "builder-data-element": "slot"
+              },
+              "children": []
+            }
+          ],
+          "classes": [
+            "filter-container"
+          ]
+        }
+      ],
+      "shape": "plain",
+      "stylesheets": [
+        {
+          "id": "cmpcss-sheet-mxc80o8f-2",
+          "name": "Filter",
+          "rules": [
+            {
+              "selector": ".panel",
+              "css": "display: none;\npadding: 0px;\nbackground: transparent;\nborder-radius: 4px;"
+            },
+            {
+              "selector": ".active",
+              "css": "display: block;"
+            },
+            {
+              "selector": ".gallery-item-one",
+              "css": "position: relative;\n& figcaption {\n  color: transparent;\n}\n/* Accessibility enhancements */\n&:focus-within {\n  outline: 3px solid #007bff;\n  outline-offset: 2px;\n}\n& figure {\n  aspect-ratio: 1;\n  overflow: hidden;\n  margin: 0;\n  border-radius: calc(var(--radius) * 2);\n}\n& img {\n  transition: transform 0.3s ease;\n  cursor: pointer !important;\n  object-fit: cover;\n}\n& figure:hover {\n  transform: scale(0.98);\n  transition: transform 0.5s ease;\n}\n/* play-icon overlay -------------------------------------------------- */\n& figure[data-videolink], & figure[data-ytubelink] {\n  position: relative;\n  cursor: pointer;\n}\n& figure[data-videolink]::before {\n  content: '';\n  position: absolute;\n  inset: 0;\n  background: rgba(0, 0, 0, 0.35) url('/wp-content/uploads/common/video-play-icon-white.png') center / 24px no-repeat;\n  z-index: 1;\n  pointer-events: none;\n  /* let clicks reach the <img> */\n}\n& figure[data-ytubelink]::after {\n  content: '';\n  position: absolute;\n  inset: 0;\n  background: rgba(0, 0, 0, 0.35) url('/wp-content/uploads/common/video-play-icon-white.png') center / 24px no-repeat;\n  z-index: 1;\n  pointer-events: none;\n  /* let clicks reach the <img> */\n}\n& figure[data-videolink='']::before, & figure:not([data-videolink])::before {\n  display: none;\n}\n& figure[data-ytubelink='']::after, & figure:not([data-ytubelink])::after {\n  display: none;\n}"
+            },
+            {
+              "selector": ".gallery-item-two",
+              "css": "position: relative;\n/* Accessibility enhancements */\n&:focus-within {\n  outline: 3px solid #007bff;\n  outline-offset: 2px;\n}\n& figure {\n  aspect-ratio: 1;\n  overflow: hidden;\n  margin: 0;\n  border-radius: calc(var(--radius) * 2);\n}\n& img {\n  transition: transform 0.3s ease;\n  cursor: pointer !important;\n  object-fit: cover;\n}\n& figure:hover {\n  transform: scale(0.98);\n  transition: transform 0.5s ease;\n}\n/* play-icon overlay -------------------------------------------------- */\n& figure[data-videolink], & figure[data-ytubelink] {\n  position: relative;\n  cursor: pointer;\n}\n& figure[data-videolink]::before {\n  content: '';\n  position: absolute;\n  inset: 0;\n  background: rgba(0, 0, 0, 0.35) url('/wp-content/uploads/common/video-play-icon-white.png') center / 24px no-repeat;\n  z-index: 1;\n  pointer-events: none;\n  /* let clicks reach the <img> */\n}\n& figure[data-ytubelink]::after {\n  content: '';\n  position: absolute;\n  inset: 0;\n  background: rgba(0, 0, 0, 0.35) url('/wp-content/uploads/common/video-play-icon-white.png') center / 24px no-repeat;\n  z-index: 1;\n  pointer-events: none;\n  /* let clicks reach the <img> */\n}\n& figure[data-videolink='']::before, & figure:not([data-videolink])::before {\n  display: none;\n}\n& figure[data-ytubelink='']::after, & figure:not([data-ytubelink])::after {\n  display: none;\n}"
+            },
+            {
+              "selector": ".gallery-item-three",
+              "css": "position: relative;\n/* Accessibility enhancements */\n&:focus-within {\n  outline: 3px solid #007bff;\n  outline-offset: 2px;\n}\n& figure {\n  aspect-ratio: 1;\n  overflow: hidden;\n  margin: 0;\n  border-radius: calc(var(--radius) * 2);\n}\n& img {\n  transition: transform 0.3s ease;\n  cursor: pointer !important;\n  object-fit: cover;\n}\n& figure:hover {\n  transform: scale(0.98);\n  transition: transform 0.5s ease;\n}\n/* play-icon overlay -------------------------------------------------- */\n& figure[data-videolink], & figure[data-ytubelink] {\n  position: relative;\n  cursor: pointer;\n}\n& figure[data-videolink]::before {\n  content: '';\n  position: absolute;\n  inset: 0;\n  background: rgba(0, 0, 0, 0.35) url('/wp-content/uploads/common/video-play-icon-white.png') center / 24px no-repeat;\n  z-index: 1;\n  pointer-events: none;\n  /* let clicks reach the <img> */\n}\n& figure[data-ytubelink]::after {\n  content: '';\n  position: absolute;\n  inset: 0;\n  background: rgba(0, 0, 0, 0.35) url('/wp-content/uploads/common/video-play-icon-white.png') center / 24px no-repeat;\n  z-index: 1;\n  pointer-events: none;\n  /* let clicks reach the <img> */\n}\n& figure[data-videolink='']::before, & figure:not([data-videolink])::before {\n  display: none;\n}\n& figure[data-ytubelink='']::after, & figure:not([data-ytubelink])::after {\n  display: none;\n}"
+            },
+            {
+              "selector": ".gallery__grid--five",
+              "css": "  display: grid;\n  gap: 10px;\n\n  @media (width >= 380px) {\n    grid-template-columns: repeat(2, 1fr);\n  }\n\n  @media (width >= 500px) {\n    grid-template-columns: repeat(3, 1fr);\n  }\n\n  @media (width >= 768px) {\n    grid-template-columns: repeat(4, 1fr);\n  }\n\n  @media (width >= 992px) {\n    grid-template-columns: repeat(5, 1fr);\n  }"
+            }
+          ]
+        }
+      ],
+      "js": "function buildGallery(wrapperClass) {\n  const wrapper = document.querySelector('.' + wrapperClass); // <- look for wrapper\n  if (!wrapper) return;\n\n  const figures       = wrapper.querySelectorAll('figure'); // items inside\n  const lightbox        = wrapper.querySelector('.lightbox');\n  const lightboxImg     = wrapper.querySelector('.lightbox-content');\n  const lightboxVideo   = wrapper.querySelector('.lightbox-video');\n  const lightboxYt      = wrapper.querySelector('.lightbox-youtube');\n  const closeBtn        = wrapper.querySelector('.close');\n  const prevBtn         = wrapper.querySelector('.prev');\n  const nextBtn         = wrapper.querySelector('.next');\n  const descriptionEl   = wrapper.querySelector('.lightbox-description');\n\n  let currentIndex = 0;\n\n  /* 2. helpers --------------------------------------------------------- */\n  const disableScroll = () => document.body.style.overflow = 'hidden';\n  const enableScroll  = () => document.body.style.overflow = '';\n\n  const updateDescription = idx => {\n    const raw = figures[idx].querySelector('img').dataset.description || '';\n    descriptionEl.innerHTML = raw.trim().replace(/\\\\n/g, '<br>');\n    descriptionEl.style.display = raw.trim() ? 'block' : 'none';\n  };\n\n  const stopAllMedia = () => {\n    lightboxVideo.pause();\n    lightboxVideo.src = '';\n    lightboxYt.src = '';\n  };\n\n  const openLightbox = idx => {\n    currentIndex = idx;\n    const fig   = figures[currentIndex];\n    const vSrc  = fig.dataset.videolink;\n    const ytSrc = fig.dataset.ytubelink;\n\n    lightboxImg.style.display   = 'none';\n    lightboxVideo.style.display = 'none';\n    lightboxYt.style.display    = 'none';\n\n    if (vSrc) {                                    // local video\n      lightboxVideo.src = vSrc;\n      lightboxVideo.autoplay = true;\n      lightboxVideo.load();\n      lightboxVideo.style.display = 'block';\n    } else if (ytSrc) {                            // YouTube\n      lightboxYt.src = ytSrc + (ytSrc.includes('?') ? '&' : '?') + 'autoplay=1';\n      lightboxYt.style.display = 'block';\n    } else {                                        // plain image\n      lightboxImg.src = fig.querySelector('img').src;\n      lightboxImg.alt = fig.querySelector('img').alt;\n      lightboxImg.style.display = 'block';\n    }\n\n    updateDescription(currentIndex);\n    lightbox.classList.add('active');\n    disableScroll();\n  };\n\n  const closeLightbox = () => {\n    lightbox.classList.remove('active');\n    stopAllMedia();\n    enableScroll();\n  };\n\n  const move = step => {\n    stopAllMedia();\n    const next = (currentIndex + step + figures.length) % figures.length;\n    openLightbox(next);\n  };\n\n  /* 3. events ---------------------------------------------------------- */\n  figures.forEach((fig, idx) => {\n    const img = fig.querySelector('img');\n    ['click', 'keydown'].forEach(evt =>\n      img.addEventListener(evt, e => {\n        if (evt === 'click' || e.key === 'Enter' || e.key === ' ') {\n          e.preventDefault();\n          openLightbox(idx);\n        }\n      })\n    );\n  });\n\n  closeBtn.addEventListener('click', closeLightbox);\n  prevBtn.addEventListener('click', () => move(-1));\n  nextBtn.addEventListener('click', () => move(1));\n\n  lightbox.addEventListener('click', e => {\n    if (e.target === lightbox) closeLightbox();\n  });\n\n  document.addEventListener('keydown', e => {\n    if (!lightbox.classList.contains('active')) return;\n    if (e.key === 'ArrowLeft') move(-1);\n    if (e.key === 'ArrowRight') move(1);\n    if (e.key === 'Escape') closeLightbox();\n  });\n}\n\nbuildGallery('gallery-item-one');\nbuildGallery('gallery-item-two');\nbuildGallery('gallery-item-three');\nbuildGallery('gallery-item-four');\nbuildGallery('gallery-item-five');\nbuildGallery('gallery-item-six');\nbuildGallery('gallery-item-seven');\nbuildGallery('gallery-item-eight');\nbuildGallery('gallery-item-nine');\nbuildGallery('gallery-item-ten');\nbuildGallery('gallery-item-eleven');"
+    },
+    {
+      "id": "cmp-mxc7h0pi-1",
+      "name": "Filter - Navigation",
+      "root": [
+        {
+          "id": "nav-mxc7h0pi-19",
+          "tag": "nav",
+          "attrs": {
+            "builder-data-element": "flex"
+          },
+          "children": [
+            {
+              "id": "ul-mxc7h0pi-20",
+              "tag": "ul",
+              "attrs": {
+                "builder-data-element": "flex",
+                "id": "nav-filter"
+              },
+              "children": [
+                {
+                  "id": "li-mxc7h0pi-21",
+                  "tag": "li",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "a-mxc7h0pi-22",
+                      "tag": "a",
+                      "attrs": {
+                        "builder-data-element": "link",
+                        "href": "#",
+                        "data-panel": "p1"
+                      },
+                      "text": "All",
+                      "classes": [
+                        "nav__selected-one",
+                        "selected"
+                      ]
+                    }
+                  ],
+                  "classes": [
+                    "nav__item"
+                  ],
+                  "name": "(1) All"
+                },
+                {
+                  "id": "li-mxc7h0pi-23",
+                  "tag": "li",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "a-mxc7h0pi-24",
+                      "tag": "a",
+                      "attrs": {
+                        "builder-data-element": "link",
+                        "href": "#",
+                        "data-panel": "p2"
+                      },
+                      "text": "Benji",
+                      "classes": [
+                        "nav__selected-one"
+                      ]
+                    }
+                  ],
+                  "classes": [
+                    "nav__item"
+                  ],
+                  "name": "(2) Benji"
+                },
+                {
+                  "id": "li-mxc7h0pi-25",
+                  "tag": "li",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "a-mxc7h0pi-26",
+                      "tag": "a",
+                      "attrs": {
+                        "builder-data-element": "link",
+                        "href": "#",
+                        "data-panel": "p3"
+                      },
+                      "text": "Cora",
+                      "classes": [
+                        "nav__selected-one"
+                      ]
+                    }
+                  ],
+                  "classes": [
+                    "nav__item"
+                  ],
+                  "name": "(3) Cora"
+                },
+                {
+                  "id": "li-mxc8juja-61",
+                  "tag": "li",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "a-mxc8juja-62",
+                      "tag": "a",
+                      "attrs": {
+                        "builder-data-element": "link",
+                        "href": "#",
+                        "data-panel": "p4"
+                      },
+                      "text": "Dan",
+                      "classes": [
+                        "nav__selected-one"
+                      ]
+                    }
+                  ],
+                  "classes": [
+                    "nav__item"
+                  ],
+                  "name": "(4) Dan"
+                },
+                {
+                  "id": "li-mxc8l8ie-63",
+                  "tag": "li",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "a-mxc8l8ie-64",
+                      "tag": "a",
+                      "attrs": {
+                        "builder-data-element": "link",
+                        "href": "#",
+                        "data-panel": "p5"
+                      },
+                      "text": "Johnny",
+                      "classes": [
+                        "nav__selected-one"
+                      ]
+                    }
+                  ],
+                  "classes": [
+                    "nav__item"
+                  ],
+                  "name": "(5) Johnny"
+                },
+                {
+                  "id": "li-mxc8lnmi-65",
+                  "tag": "li",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "a-mxc8lnmi-66",
+                      "tag": "a",
+                      "attrs": {
+                        "builder-data-element": "link",
+                        "href": "#",
+                        "data-panel": "p6"
+                      },
+                      "classes": [
+                        "nav__selected-one"
+                      ],
+                      "text": "Judy"
+                    }
+                  ],
+                  "classes": [
+                    "nav__item"
+                  ],
+                  "name": "(6) Judy"
+                },
+                {
+                  "id": "li-mxc8lvk6-67",
+                  "tag": "li",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "a-mxc8lvk6-68",
+                      "tag": "a",
+                      "attrs": {
+                        "builder-data-element": "link",
+                        "href": "#",
+                        "data-panel": "p7"
+                      },
+                      "text": "Meeda",
+                      "classes": [
+                        "nav__selected-one"
+                      ]
+                    }
+                  ],
+                  "classes": [
+                    "nav__item"
+                  ],
+                  "name": "(7) Meeda"
+                },
+                {
+                  "id": "li-mxc8m48e-69",
+                  "tag": "li",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "a-mxc8m48e-70",
+                      "tag": "a",
+                      "attrs": {
+                        "builder-data-element": "link",
+                        "href": "#",
+                        "data-panel": "p8"
+                      },
+                      "text": "Odessa",
+                      "classes": [
+                        "nav__selected-one"
+                      ]
+                    }
+                  ],
+                  "classes": [
+                    "nav__item"
+                  ],
+                  "name": "(8) Odessa"
+                },
+                {
+                  "id": "li-mxc8mwv8-71",
+                  "tag": "li",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "a-mxc8mwv8-72",
+                      "tag": "a",
+                      "attrs": {
+                        "builder-data-element": "link",
+                        "href": "#",
+                        "data-panel": "p9"
+                      },
+                      "text": "Scenery",
+                      "classes": [
+                        "nav__selected-one"
+                      ]
+                    }
+                  ],
+                  "classes": [
+                    "nav__item"
+                  ],
+                  "name": "(9) Scenery"
+                },
+                {
+                  "id": "li-mxc8n5xh-73",
+                  "tag": "li",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "a-mxc8n5xh-74",
+                      "tag": "a",
+                      "attrs": {
+                        "builder-data-element": "link",
+                        "href": "#",
+                        "data-panel": "p10"
+                      },
+                      "text": "Theodore",
+                      "classes": [
+                        "nav__selected-one"
+                      ]
+                    }
+                  ],
+                  "classes": [
+                    "nav__item"
+                  ],
+                  "name": "(10) Theodore"
+                },
+                {
+                  "id": "li-mxc8negr-75",
+                  "tag": "li",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "a-mxc8negr-76",
+                      "tag": "a",
+                      "attrs": {
+                        "builder-data-element": "link",
+                        "href": "#",
+                        "data-panel": "p11"
+                      },
+                      "classes": [
+                        "nav__selected-one"
+                      ],
+                      "text": "William"
+                    }
+                  ],
+                  "classes": [
+                    "nav__item"
+                  ],
+                  "name": "(11) William"
+                }
+              ],
+              "classes": [
+                "nav__list-wrapper"
+              ]
+            }
+          ],
+          "classes": [
+            "navor",
+            "nav"
+          ],
+          "name": "Filter Navigation"
+        }
+      ],
+      "shape": "plain",
+      "stylesheets": [
+        {
+          "id": "cmpcss-sheet-mxc7h0pj-1",
+          "name": "Filter - Gallery",
+          "rules": [
+            {
+              "selector": ".navor",
+              "css": "margin-bottom: 20px;\n& a {\n  margin-right: 15px;\n  text-decoration: none;\n  color: #0366d6 !important;\n  font-weight: bold;\n}\n& a:hover {\n  color: red !important;\n}\n& a.selected {\n  text-decoration: underline;\n  color: #ffffff !important;\n}"
+            },
+            {
+              "selector": ".nav__list-wrapper",
+              "css": "list-style: none;\npadding: 0;\nmargin: 0;\ndisplay: grid;\ngrid-template-columns: repeat(2, 1fr);\ngap: 0;\nrow-gap: 5px;\n& li {\n  display: inline-block;\n  margin-right: 10px;\n  border: 1px solid transparent;\n  padding: 5px 4px;\n  background-color: #f0f0f0;\n  border-radius: 10px;\n  height: 45px;\n}\n& li:has(a.selected) {\n  background-color: red;\n}\n@media (width >= 360px) {\n  grid-template-columns: repeat(3, 1fr);\n  row-gap: 5px;\n}\n@media (width >= 570px) {\n  grid-template-columns: repeat(6, 1fr);\n  row-gap: 5px;\n}\n@media (width >= 950px) {\n  grid-template-columns: repeat(11, 1fr);\n}"
+            }
+          ]
+        }
+      ],
+      "js": "const links = document.querySelectorAll('.filter-container .nav a');\n  const panels = document.querySelectorAll('.panel');\n\n  links.forEach(link => {\n    link.addEventListener('click', e => {\n      e.preventDefault();\n\n      // Remove .selected from all links\n      links.forEach(l => l.classList.remove('selected'));\n\n      // Add .selected to clicked link\n      link.classList.add('selected');\n\n      // Hide all panels\n      panels.forEach(p => p.classList.remove('active'));\n\n      // Show the target panel\n      const targetId = link.dataset.panel;\n      document.getElementById(targetId).classList.add('active');\n    });\n  });"
     }
   ],
   "templates": [
@@ -1800,6 +2230,2438 @@
           "classes": [
             "site-page-upper__section"
           ]
+        },
+        {
+          "id": "section-mxf108zw-4812",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-mxf108zw-4813",
+              "tag": "div",
+              "component": "cmp-mxc80o8f-2",
+              "children": [
+                {
+                  "id": "div-mxf108zw-4814",
+                  "tag": "div",
+                  "component": "cmp-mxc7h0pi-1"
+                },
+                {
+                  "id": "div-mxf108zw-4815",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "flex",
+                    "id": "p1"
+                  },
+                  "children": [
+                    {
+                      "id": "div-mxf108zw-4816",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "id": "loop-mxf108zw-4817",
+                          "tag": "loop",
+                          "attrs": {
+                            "builder-data-element": "loop"
+                          },
+                          "children": [
+                            {
+                              "id": "figure-mxf108zw-4818",
+                              "tag": "figure",
+                              "attrs": {
+                                "builder-data-element": "figure"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxf108zw-4819",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "/placeholder.svg",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "loop": {
+                            "source": "api",
+                            "collection": "",
+                            "itemName": "item",
+                            "sortDir": "desc",
+                            "api": "src58ez0oi",
+                            "apiSlug": "gallery-favourites"
+                          }
+                        },
+                        {
+                          "id": "div-mxf108zw-4820",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "div",
+                            "role": "dialog",
+                            "aria-label": "Lightbox"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mxf108zw-4821",
+                              "tag": "div",
+                              "classes": [
+                                "lightbox-description"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "div",
+                                "id": "lightbox-description",
+                                "aria-live": "polite"
+                              },
+                              "name": "Description"
+                            },
+                            {
+                              "id": "button-mxf108zw-4822",
+                              "tag": "button",
+                              "classes": [
+                                "close",
+                                "lightbox-close"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Close lightbox"
+                              },
+                              "text": "×"
+                            },
+                            {
+                              "id": "div-mxf108zw-4823",
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "id": "img-mxf108zw-4824",
+                                  "tag": "img",
+                                  "classes": [
+                                    "lightbox-content"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "",
+                                    "alt": "",
+                                    "decoding": "async"
+                                  }
+                                },
+                                {
+                                  "id": "video-mxf108zw-4825",
+                                  "tag": "video",
+                                  "classes": [
+                                    "lightbox-video"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "video",
+                                    "playsinline": "playsinline",
+                                    "controls": "controls"
+                                  }
+                                },
+                                {
+                                  "id": "iframe-mxf108zw-4826",
+                                  "tag": "iframe",
+                                  "classes": [
+                                    "lightbox-youtube"
+                                  ],
+                                  "attrs": {
+                                    "src": "",
+                                    "frameborder": "0",
+                                    "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+                                    "allowfullscreen": "allowfullscreen"
+                                  }
+                                }
+                              ],
+                              "attrs": {
+                                "builder-data-element": "div"
+                              },
+                              "classes": [
+                                "lightbox-media-wrapper"
+                              ]
+                            },
+                            {
+                              "id": "button-mxf108zw-4827",
+                              "tag": "button",
+                              "classes": [
+                                "nav",
+                                "prev"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Previous"
+                              },
+                              "children": [
+                                {
+                                  "id": "span-mxf108zw-4828",
+                                  "tag": "span",
+                                  "classes": [
+                                    "sr-only"
+                                  ],
+                                  "text": "Previous",
+                                  "attrs": {
+                                    "builder-data-element": "span"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "button-mxf108zw-4829",
+                              "tag": "button",
+                              "classes": [
+                                "nav",
+                                "next"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Next"
+                              },
+                              "children": [
+                                {
+                                  "id": "span-mxf108zw-4830",
+                                  "tag": "span",
+                                  "classes": [
+                                    "sr-only"
+                                  ],
+                                  "text": "Next",
+                                  "attrs": {
+                                    "builder-data-element": "span"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "classes": [
+                            "lightbox"
+                          ],
+                          "name": "Lightbox"
+                        }
+                      ],
+                      "classes": [
+                        "gallery-item-one",
+                        "gallery__grid--five",
+                        "gallery-panel"
+                      ],
+                      "name": "Gallery All /w Grid, CSS"
+                    }
+                  ],
+                  "name": "(1) Panel All",
+                  "classes": [
+                    "panel",
+                    "active"
+                  ]
+                },
+                {
+                  "id": "div-mxf108zw-4831",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "flex",
+                    "id": "p2"
+                  },
+                  "children": [
+                    {
+                      "id": "div-mxf108zw-4832",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "id": "loop-mxf108zw-4833",
+                          "tag": "loop",
+                          "attrs": {
+                            "builder-data-element": "loop"
+                          },
+                          "children": [
+                            {
+                              "id": "condition-mxf108zw-4834",
+                              "tag": "condition",
+                              "attrs": {
+                                "builder-data-element": "condition"
+                              },
+                              "children": [
+                                {
+                                  "id": "figure-mxf108zw-4835",
+                                  "tag": "figure",
+                                  "attrs": {
+                                    "builder-data-element": "figure"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "img-mxf108zw-4836",
+                                      "tag": "img",
+                                      "attrs": {
+                                        "builder-data-element": "image",
+                                        "src": "/placeholder.svg",
+                                        "alt": "",
+                                        "data-image-widths": "auto",
+                                        "sizes": "100vw"
+                                      }
+                                    }
+                                  ]
+                                }
+                              ],
+                              "cond": {
+                                "mode": "custom",
+                                "expr": "item.people.includes('benji')"
+                              }
+                            }
+                          ],
+                          "loop": {
+                            "source": "api",
+                            "collection": "",
+                            "itemName": "item",
+                            "sortDir": "desc",
+                            "api": "src58ez0oi",
+                            "apiSlug": "gallery-favourites"
+                          }
+                        },
+                        {
+                          "id": "div-mxf108zw-4837",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "div",
+                            "role": "dialog",
+                            "aria-label": "Lightbox"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mxf108zw-4838",
+                              "tag": "div",
+                              "classes": [
+                                "lightbox-description"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "div",
+                                "id": "lightbox-description",
+                                "aria-live": "polite"
+                              },
+                              "name": "Description"
+                            },
+                            {
+                              "id": "button-mxf108zw-4839",
+                              "tag": "button",
+                              "classes": [
+                                "close",
+                                "lightbox-close"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Close lightbox"
+                              },
+                              "text": "×"
+                            },
+                            {
+                              "id": "div-mxf108zw-4840",
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "id": "img-mxf108zw-4841",
+                                  "tag": "img",
+                                  "classes": [
+                                    "lightbox-content"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "",
+                                    "alt": "",
+                                    "decoding": "async"
+                                  }
+                                },
+                                {
+                                  "id": "video-mxf108zw-4842",
+                                  "tag": "video",
+                                  "classes": [
+                                    "lightbox-video"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "video",
+                                    "playsinline": "playsinline",
+                                    "controls": "controls"
+                                  }
+                                },
+                                {
+                                  "id": "iframe-mxf108zw-4843",
+                                  "tag": "iframe",
+                                  "classes": [
+                                    "lightbox-youtube"
+                                  ],
+                                  "attrs": {
+                                    "src": "",
+                                    "frameborder": "0",
+                                    "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+                                    "allowfullscreen": "allowfullscreen"
+                                  }
+                                }
+                              ],
+                              "attrs": {
+                                "builder-data-element": "div"
+                              },
+                              "classes": [
+                                "lightbox-media-wrapper"
+                              ]
+                            },
+                            {
+                              "id": "button-mxf108zw-4844",
+                              "tag": "button",
+                              "classes": [
+                                "nav",
+                                "prev"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Previous"
+                              },
+                              "children": [
+                                {
+                                  "id": "span-mxf108zw-4845",
+                                  "tag": "span",
+                                  "classes": [
+                                    "sr-only"
+                                  ],
+                                  "text": "Previous",
+                                  "attrs": {
+                                    "builder-data-element": "span"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "button-mxf108zw-4846",
+                              "tag": "button",
+                              "classes": [
+                                "nav",
+                                "next"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Next"
+                              },
+                              "children": [
+                                {
+                                  "id": "span-mxf108zw-4847",
+                                  "tag": "span",
+                                  "classes": [
+                                    "sr-only"
+                                  ],
+                                  "text": "Next",
+                                  "attrs": {
+                                    "builder-data-element": "span"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "classes": [
+                            "lightbox"
+                          ],
+                          "name": "Lightbox"
+                        }
+                      ],
+                      "classes": [
+                        "gallery-item-two",
+                        "gallery__grid--five",
+                        "gallery-panel"
+                      ],
+                      "name": "Gallery Benji /w Grid, CSS"
+                    }
+                  ],
+                  "name": "(2) Panel Benji",
+                  "classes": [
+                    "panel"
+                  ]
+                },
+                {
+                  "id": "div-mxf108zw-4848",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "flex",
+                    "id": "p3"
+                  },
+                  "children": [
+                    {
+                      "id": "div-mxf108zw-4849",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "id": "loop-mxf108zw-4850",
+                          "tag": "loop",
+                          "attrs": {
+                            "builder-data-element": "loop"
+                          },
+                          "children": [
+                            {
+                              "id": "condition-mxf108zw-4851",
+                              "tag": "condition",
+                              "attrs": {
+                                "builder-data-element": "condition"
+                              },
+                              "children": [
+                                {
+                                  "id": "figure-mxf108zw-4852",
+                                  "tag": "figure",
+                                  "attrs": {
+                                    "builder-data-element": "figure"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "img-mxf108zw-4853",
+                                      "tag": "img",
+                                      "attrs": {
+                                        "builder-data-element": "image",
+                                        "src": "/placeholder.svg",
+                                        "alt": "",
+                                        "data-image-widths": "auto",
+                                        "sizes": "100vw"
+                                      }
+                                    }
+                                  ]
+                                }
+                              ],
+                              "cond": {
+                                "mode": "custom",
+                                "expr": "item.people.includes('cora')"
+                              }
+                            }
+                          ],
+                          "loop": {
+                            "source": "api",
+                            "collection": "",
+                            "itemName": "item",
+                            "sortDir": "desc",
+                            "api": "src58ez0oi",
+                            "apiSlug": "gallery-favourites"
+                          }
+                        },
+                        {
+                          "id": "div-mxf108zw-4854",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "div",
+                            "role": "dialog",
+                            "aria-label": "Lightbox"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mxf108zw-4855",
+                              "tag": "div",
+                              "classes": [
+                                "lightbox-description"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "div",
+                                "id": "lightbox-description",
+                                "aria-live": "polite"
+                              },
+                              "name": "Description"
+                            },
+                            {
+                              "id": "button-mxf108zw-4856",
+                              "tag": "button",
+                              "classes": [
+                                "close",
+                                "lightbox-close"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Close lightbox"
+                              },
+                              "text": "×"
+                            },
+                            {
+                              "id": "div-mxf108zw-4857",
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "id": "img-mxf108zw-4858",
+                                  "tag": "img",
+                                  "classes": [
+                                    "lightbox-content"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "",
+                                    "alt": "",
+                                    "decoding": "async"
+                                  }
+                                },
+                                {
+                                  "id": "video-mxf108zw-4859",
+                                  "tag": "video",
+                                  "classes": [
+                                    "lightbox-video"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "video",
+                                    "playsinline": "playsinline",
+                                    "controls": "controls"
+                                  }
+                                },
+                                {
+                                  "id": "iframe-mxf108zw-4860",
+                                  "tag": "iframe",
+                                  "classes": [
+                                    "lightbox-youtube"
+                                  ],
+                                  "attrs": {
+                                    "src": "",
+                                    "frameborder": "0",
+                                    "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+                                    "allowfullscreen": "allowfullscreen"
+                                  }
+                                }
+                              ],
+                              "attrs": {
+                                "builder-data-element": "div"
+                              },
+                              "classes": [
+                                "lightbox-media-wrapper"
+                              ]
+                            },
+                            {
+                              "id": "button-mxf108zw-4861",
+                              "tag": "button",
+                              "classes": [
+                                "nav",
+                                "prev"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Previous"
+                              },
+                              "children": [
+                                {
+                                  "id": "span-mxf108zw-4862",
+                                  "tag": "span",
+                                  "classes": [
+                                    "sr-only"
+                                  ],
+                                  "text": "Previous",
+                                  "attrs": {
+                                    "builder-data-element": "span"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "button-mxf108zw-4863",
+                              "tag": "button",
+                              "classes": [
+                                "nav",
+                                "next"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Next"
+                              },
+                              "children": [
+                                {
+                                  "id": "span-mxf108zw-4864",
+                                  "tag": "span",
+                                  "classes": [
+                                    "sr-only"
+                                  ],
+                                  "text": "Next",
+                                  "attrs": {
+                                    "builder-data-element": "span"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "classes": [
+                            "lightbox"
+                          ],
+                          "name": "Lightbox"
+                        }
+                      ],
+                      "classes": [
+                        "gallery-item-three",
+                        "gallery__grid--five",
+                        "gallery-panel"
+                      ],
+                      "name": "Gallery Cora /w Grid, CSS"
+                    }
+                  ],
+                  "name": "(3) Panel Cora",
+                  "classes": [
+                    "panel"
+                  ]
+                },
+                {
+                  "id": "div-mxf108zw-4865",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "flex",
+                    "id": "p4"
+                  },
+                  "children": [
+                    {
+                      "id": "div-mxf108zw-4866",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "id": "loop-mxf108zw-4867",
+                          "tag": "loop",
+                          "attrs": {
+                            "builder-data-element": "loop"
+                          },
+                          "children": [
+                            {
+                              "id": "condition-mxf108zw-4868",
+                              "tag": "condition",
+                              "attrs": {
+                                "builder-data-element": "condition"
+                              },
+                              "children": [
+                                {
+                                  "id": "figure-mxf108zw-4869",
+                                  "tag": "figure",
+                                  "attrs": {
+                                    "builder-data-element": "figure"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "img-mxf108zw-4870",
+                                      "tag": "img",
+                                      "attrs": {
+                                        "builder-data-element": "image",
+                                        "src": "/placeholder.svg",
+                                        "alt": "",
+                                        "data-image-widths": "auto",
+                                        "sizes": "100vw"
+                                      }
+                                    }
+                                  ]
+                                }
+                              ],
+                              "cond": {
+                                "mode": "custom",
+                                "expr": "item.people.includes('dan')"
+                              }
+                            }
+                          ],
+                          "loop": {
+                            "source": "api",
+                            "collection": "",
+                            "itemName": "item",
+                            "sortDir": "desc",
+                            "api": "src58ez0oi",
+                            "apiSlug": "gallery-favourites"
+                          }
+                        },
+                        {
+                          "id": "div-mxf108zw-4871",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "div",
+                            "role": "dialog",
+                            "aria-label": "Lightbox"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mxf108zw-4872",
+                              "tag": "div",
+                              "classes": [
+                                "lightbox-description"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "div",
+                                "id": "lightbox-description",
+                                "aria-live": "polite"
+                              },
+                              "name": "Description"
+                            },
+                            {
+                              "id": "button-mxf108zw-4873",
+                              "tag": "button",
+                              "classes": [
+                                "close",
+                                "lightbox-close"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Close lightbox"
+                              },
+                              "text": "×"
+                            },
+                            {
+                              "id": "div-mxf108zw-4874",
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "id": "img-mxf108zw-4875",
+                                  "tag": "img",
+                                  "classes": [
+                                    "lightbox-content"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "",
+                                    "alt": "",
+                                    "decoding": "async"
+                                  }
+                                },
+                                {
+                                  "id": "video-mxf108zw-4876",
+                                  "tag": "video",
+                                  "classes": [
+                                    "lightbox-video"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "video",
+                                    "playsinline": "playsinline",
+                                    "controls": "controls"
+                                  }
+                                },
+                                {
+                                  "id": "iframe-mxf108zw-4877",
+                                  "tag": "iframe",
+                                  "classes": [
+                                    "lightbox-youtube"
+                                  ],
+                                  "attrs": {
+                                    "src": "",
+                                    "frameborder": "0",
+                                    "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+                                    "allowfullscreen": "allowfullscreen"
+                                  }
+                                }
+                              ],
+                              "attrs": {
+                                "builder-data-element": "div"
+                              },
+                              "classes": [
+                                "lightbox-media-wrapper"
+                              ]
+                            },
+                            {
+                              "id": "button-mxf108zw-4878",
+                              "tag": "button",
+                              "classes": [
+                                "nav",
+                                "prev"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Previous"
+                              },
+                              "children": [
+                                {
+                                  "id": "span-mxf108zw-4879",
+                                  "tag": "span",
+                                  "classes": [
+                                    "sr-only"
+                                  ],
+                                  "text": "Previous",
+                                  "attrs": {
+                                    "builder-data-element": "span"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "button-mxf108zw-4880",
+                              "tag": "button",
+                              "classes": [
+                                "nav",
+                                "next"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Next"
+                              },
+                              "children": [
+                                {
+                                  "id": "span-mxf108zw-4881",
+                                  "tag": "span",
+                                  "classes": [
+                                    "sr-only"
+                                  ],
+                                  "text": "Next",
+                                  "attrs": {
+                                    "builder-data-element": "span"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "classes": [
+                            "lightbox"
+                          ],
+                          "name": "Lightbox"
+                        }
+                      ],
+                      "classes": [
+                        "gallery-item-four",
+                        "gallery__grid--five",
+                        "gallery-panel"
+                      ],
+                      "name": "Gallery Dan /w Grid, CSS"
+                    }
+                  ],
+                  "name": "(4) Panel Dan",
+                  "classes": [
+                    "panel"
+                  ]
+                },
+                {
+                  "id": "div-mxf108zw-4882",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "flex",
+                    "id": "p5"
+                  },
+                  "children": [
+                    {
+                      "id": "div-mxf108zw-4883",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "id": "loop-mxf108zw-4884",
+                          "tag": "loop",
+                          "attrs": {
+                            "builder-data-element": "loop"
+                          },
+                          "children": [
+                            {
+                              "id": "condition-mxf108zw-4885",
+                              "tag": "condition",
+                              "attrs": {
+                                "builder-data-element": "condition"
+                              },
+                              "children": [
+                                {
+                                  "id": "figure-mxf108zw-4886",
+                                  "tag": "figure",
+                                  "attrs": {
+                                    "builder-data-element": "figure"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "img-mxf108zw-4887",
+                                      "tag": "img",
+                                      "attrs": {
+                                        "builder-data-element": "image",
+                                        "src": "/placeholder.svg",
+                                        "alt": "",
+                                        "data-image-widths": "auto",
+                                        "sizes": "100vw"
+                                      }
+                                    }
+                                  ]
+                                }
+                              ],
+                              "cond": {
+                                "mode": "custom",
+                                "expr": "item.people.includes('johnny')"
+                              }
+                            }
+                          ],
+                          "loop": {
+                            "source": "api",
+                            "collection": "",
+                            "itemName": "item",
+                            "sortDir": "desc",
+                            "api": "src58ez0oi",
+                            "apiSlug": "gallery-favourites"
+                          }
+                        },
+                        {
+                          "id": "div-mxf108zw-4888",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "div",
+                            "role": "dialog",
+                            "aria-label": "Lightbox"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mxf108zw-4889",
+                              "tag": "div",
+                              "classes": [
+                                "lightbox-description"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "div",
+                                "id": "lightbox-description",
+                                "aria-live": "polite"
+                              },
+                              "name": "Description"
+                            },
+                            {
+                              "id": "button-mxf108zw-4890",
+                              "tag": "button",
+                              "classes": [
+                                "close",
+                                "lightbox-close"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Close lightbox"
+                              },
+                              "text": "×"
+                            },
+                            {
+                              "id": "div-mxf108zw-4891",
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "id": "img-mxf108zw-4892",
+                                  "tag": "img",
+                                  "classes": [
+                                    "lightbox-content"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "",
+                                    "alt": "",
+                                    "decoding": "async"
+                                  }
+                                },
+                                {
+                                  "id": "video-mxf108zw-4893",
+                                  "tag": "video",
+                                  "classes": [
+                                    "lightbox-video"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "video",
+                                    "playsinline": "playsinline",
+                                    "controls": "controls"
+                                  }
+                                },
+                                {
+                                  "id": "iframe-mxf108zw-4894",
+                                  "tag": "iframe",
+                                  "classes": [
+                                    "lightbox-youtube"
+                                  ],
+                                  "attrs": {
+                                    "src": "",
+                                    "frameborder": "0",
+                                    "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+                                    "allowfullscreen": "allowfullscreen"
+                                  }
+                                }
+                              ],
+                              "attrs": {
+                                "builder-data-element": "div"
+                              },
+                              "classes": [
+                                "lightbox-media-wrapper"
+                              ]
+                            },
+                            {
+                              "id": "button-mxf108zw-4895",
+                              "tag": "button",
+                              "classes": [
+                                "nav",
+                                "prev"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Previous"
+                              },
+                              "children": [
+                                {
+                                  "id": "span-mxf108zw-4896",
+                                  "tag": "span",
+                                  "classes": [
+                                    "sr-only"
+                                  ],
+                                  "text": "Previous",
+                                  "attrs": {
+                                    "builder-data-element": "span"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "button-mxf108zw-4897",
+                              "tag": "button",
+                              "classes": [
+                                "nav",
+                                "next"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Next"
+                              },
+                              "children": [
+                                {
+                                  "id": "span-mxf108zw-4898",
+                                  "tag": "span",
+                                  "classes": [
+                                    "sr-only"
+                                  ],
+                                  "text": "Next",
+                                  "attrs": {
+                                    "builder-data-element": "span"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "classes": [
+                            "lightbox"
+                          ],
+                          "name": "Lightbox"
+                        }
+                      ],
+                      "classes": [
+                        "gallery-item-five",
+                        "gallery__grid--five",
+                        "gallery-panel"
+                      ],
+                      "name": "Gallery Johnny /w Grid, CSS"
+                    }
+                  ],
+                  "name": "(5) Panel Johnny",
+                  "classes": [
+                    "panel"
+                  ]
+                },
+                {
+                  "id": "div-mxf108zx-4899",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "flex",
+                    "id": "p6"
+                  },
+                  "children": [
+                    {
+                      "id": "div-mxf108zx-4900",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "id": "loop-mxf108zx-4901",
+                          "tag": "loop",
+                          "attrs": {
+                            "builder-data-element": "loop"
+                          },
+                          "children": [
+                            {
+                              "id": "condition-mxf108zx-4902",
+                              "tag": "condition",
+                              "attrs": {
+                                "builder-data-element": "condition"
+                              },
+                              "children": [
+                                {
+                                  "id": "figure-mxf108zx-4903",
+                                  "tag": "figure",
+                                  "attrs": {
+                                    "builder-data-element": "figure"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "img-mxf108zx-4904",
+                                      "tag": "img",
+                                      "attrs": {
+                                        "builder-data-element": "image",
+                                        "src": "/placeholder.svg",
+                                        "alt": "",
+                                        "data-image-widths": "auto",
+                                        "sizes": "100vw"
+                                      }
+                                    }
+                                  ]
+                                }
+                              ],
+                              "cond": {
+                                "mode": "custom",
+                                "expr": "item.people.includes('judy')"
+                              }
+                            }
+                          ],
+                          "loop": {
+                            "source": "api",
+                            "collection": "",
+                            "itemName": "item",
+                            "sortDir": "desc",
+                            "api": "src58ez0oi",
+                            "apiSlug": "gallery-favourites"
+                          }
+                        },
+                        {
+                          "id": "div-mxf108zx-4905",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "div",
+                            "role": "dialog",
+                            "aria-label": "Lightbox"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mxf108zx-4906",
+                              "tag": "div",
+                              "classes": [
+                                "lightbox-description"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "div",
+                                "id": "lightbox-description",
+                                "aria-live": "polite"
+                              },
+                              "name": "Description"
+                            },
+                            {
+                              "id": "button-mxf108zx-4907",
+                              "tag": "button",
+                              "classes": [
+                                "close",
+                                "lightbox-close"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Close lightbox"
+                              },
+                              "text": "×"
+                            },
+                            {
+                              "id": "div-mxf108zx-4908",
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "id": "img-mxf108zx-4909",
+                                  "tag": "img",
+                                  "classes": [
+                                    "lightbox-content"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "",
+                                    "alt": "",
+                                    "decoding": "async"
+                                  }
+                                },
+                                {
+                                  "id": "video-mxf108zx-4910",
+                                  "tag": "video",
+                                  "classes": [
+                                    "lightbox-video"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "video",
+                                    "playsinline": "playsinline",
+                                    "controls": "controls"
+                                  }
+                                },
+                                {
+                                  "id": "iframe-mxf108zx-4911",
+                                  "tag": "iframe",
+                                  "classes": [
+                                    "lightbox-youtube"
+                                  ],
+                                  "attrs": {
+                                    "src": "",
+                                    "frameborder": "0",
+                                    "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+                                    "allowfullscreen": "allowfullscreen"
+                                  }
+                                }
+                              ],
+                              "attrs": {
+                                "builder-data-element": "div"
+                              },
+                              "classes": [
+                                "lightbox-media-wrapper"
+                              ]
+                            },
+                            {
+                              "id": "button-mxf108zx-4912",
+                              "tag": "button",
+                              "classes": [
+                                "nav",
+                                "prev"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Previous"
+                              },
+                              "children": [
+                                {
+                                  "id": "span-mxf108zx-4913",
+                                  "tag": "span",
+                                  "classes": [
+                                    "sr-only"
+                                  ],
+                                  "text": "Previous",
+                                  "attrs": {
+                                    "builder-data-element": "span"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "button-mxf108zx-4914",
+                              "tag": "button",
+                              "classes": [
+                                "nav",
+                                "next"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Next"
+                              },
+                              "children": [
+                                {
+                                  "id": "span-mxf108zx-4915",
+                                  "tag": "span",
+                                  "classes": [
+                                    "sr-only"
+                                  ],
+                                  "text": "Next",
+                                  "attrs": {
+                                    "builder-data-element": "span"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "classes": [
+                            "lightbox"
+                          ],
+                          "name": "Lightbox"
+                        }
+                      ],
+                      "classes": [
+                        "gallery-item-six",
+                        "gallery__grid--five",
+                        "gallery-panel"
+                      ],
+                      "name": "Gallery Judy /w Grid, CSS"
+                    }
+                  ],
+                  "name": "(6) Panel Judy",
+                  "classes": [
+                    "panel"
+                  ]
+                },
+                {
+                  "id": "div-mxf108zx-4916",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "flex",
+                    "id": "p7"
+                  },
+                  "children": [
+                    {
+                      "id": "div-mxf108zx-4917",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "id": "loop-mxf108zx-4918",
+                          "tag": "loop",
+                          "attrs": {
+                            "builder-data-element": "loop"
+                          },
+                          "children": [
+                            {
+                              "id": "condition-mxf108zx-4919",
+                              "tag": "condition",
+                              "attrs": {
+                                "builder-data-element": "condition"
+                              },
+                              "children": [
+                                {
+                                  "id": "figure-mxf108zx-4920",
+                                  "tag": "figure",
+                                  "attrs": {
+                                    "builder-data-element": "figure"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "img-mxf108zx-4921",
+                                      "tag": "img",
+                                      "attrs": {
+                                        "builder-data-element": "image",
+                                        "src": "/placeholder.svg",
+                                        "alt": "",
+                                        "data-image-widths": "auto",
+                                        "sizes": "100vw"
+                                      }
+                                    }
+                                  ]
+                                }
+                              ],
+                              "cond": {
+                                "mode": "custom",
+                                "expr": "item.people.includes('meeda')"
+                              }
+                            }
+                          ],
+                          "loop": {
+                            "source": "api",
+                            "collection": "",
+                            "itemName": "item",
+                            "sortDir": "desc",
+                            "api": "src58ez0oi",
+                            "apiSlug": "gallery-favourites"
+                          }
+                        },
+                        {
+                          "id": "div-mxf108zx-4922",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "div",
+                            "role": "dialog",
+                            "aria-label": "Lightbox"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mxf108zx-4923",
+                              "tag": "div",
+                              "classes": [
+                                "lightbox-description"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "div",
+                                "id": "lightbox-description",
+                                "aria-live": "polite"
+                              },
+                              "name": "Description"
+                            },
+                            {
+                              "id": "button-mxf108zx-4924",
+                              "tag": "button",
+                              "classes": [
+                                "close",
+                                "lightbox-close"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Close lightbox"
+                              },
+                              "text": "×"
+                            },
+                            {
+                              "id": "div-mxf108zx-4925",
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "id": "img-mxf108zx-4926",
+                                  "tag": "img",
+                                  "classes": [
+                                    "lightbox-content"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "",
+                                    "alt": "",
+                                    "decoding": "async"
+                                  }
+                                },
+                                {
+                                  "id": "video-mxf108zx-4927",
+                                  "tag": "video",
+                                  "classes": [
+                                    "lightbox-video"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "video",
+                                    "playsinline": "playsinline",
+                                    "controls": "controls"
+                                  }
+                                },
+                                {
+                                  "id": "iframe-mxf108zx-4928",
+                                  "tag": "iframe",
+                                  "classes": [
+                                    "lightbox-youtube"
+                                  ],
+                                  "attrs": {
+                                    "src": "",
+                                    "frameborder": "0",
+                                    "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+                                    "allowfullscreen": "allowfullscreen"
+                                  }
+                                }
+                              ],
+                              "attrs": {
+                                "builder-data-element": "div"
+                              },
+                              "classes": [
+                                "lightbox-media-wrapper"
+                              ]
+                            },
+                            {
+                              "id": "button-mxf108zx-4929",
+                              "tag": "button",
+                              "classes": [
+                                "nav",
+                                "prev"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Previous"
+                              },
+                              "children": [
+                                {
+                                  "id": "span-mxf108zx-4930",
+                                  "tag": "span",
+                                  "classes": [
+                                    "sr-only"
+                                  ],
+                                  "text": "Previous",
+                                  "attrs": {
+                                    "builder-data-element": "span"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "button-mxf108zx-4931",
+                              "tag": "button",
+                              "classes": [
+                                "nav",
+                                "next"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Next"
+                              },
+                              "children": [
+                                {
+                                  "id": "span-mxf108zx-4932",
+                                  "tag": "span",
+                                  "classes": [
+                                    "sr-only"
+                                  ],
+                                  "text": "Next",
+                                  "attrs": {
+                                    "builder-data-element": "span"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "classes": [
+                            "lightbox"
+                          ],
+                          "name": "Lightbox"
+                        }
+                      ],
+                      "classes": [
+                        "gallery-item-seven",
+                        "gallery__grid--five",
+                        "gallery-panel"
+                      ],
+                      "name": "Gallery Meeda /w Grid, CSS"
+                    }
+                  ],
+                  "name": "(7) Panel Meeda",
+                  "classes": [
+                    "panel"
+                  ]
+                },
+                {
+                  "id": "div-mxf108zx-4933",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "flex",
+                    "id": "p8"
+                  },
+                  "children": [
+                    {
+                      "id": "div-mxf108zx-4934",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "id": "loop-mxf108zx-4935",
+                          "tag": "loop",
+                          "attrs": {
+                            "builder-data-element": "loop"
+                          },
+                          "children": [
+                            {
+                              "id": "condition-mxf108zx-4936",
+                              "tag": "condition",
+                              "attrs": {
+                                "builder-data-element": "condition"
+                              },
+                              "children": [
+                                {
+                                  "id": "figure-mxf108zx-4937",
+                                  "tag": "figure",
+                                  "attrs": {
+                                    "builder-data-element": "figure"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "img-mxf108zx-4938",
+                                      "tag": "img",
+                                      "attrs": {
+                                        "builder-data-element": "image",
+                                        "src": "/placeholder.svg",
+                                        "alt": "",
+                                        "data-image-widths": "auto",
+                                        "sizes": "100vw"
+                                      }
+                                    }
+                                  ]
+                                }
+                              ],
+                              "cond": {
+                                "mode": "custom",
+                                "expr": "item.people.includes('odessa')"
+                              }
+                            }
+                          ],
+                          "loop": {
+                            "source": "api",
+                            "collection": "",
+                            "itemName": "item",
+                            "sortDir": "desc",
+                            "api": "src58ez0oi",
+                            "apiSlug": "gallery-favourites"
+                          }
+                        },
+                        {
+                          "id": "div-mxf108zx-4939",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "div",
+                            "role": "dialog",
+                            "aria-label": "Lightbox"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mxf108zx-4940",
+                              "tag": "div",
+                              "classes": [
+                                "lightbox-description"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "div",
+                                "id": "lightbox-description",
+                                "aria-live": "polite"
+                              },
+                              "name": "Description"
+                            },
+                            {
+                              "id": "button-mxf108zx-4941",
+                              "tag": "button",
+                              "classes": [
+                                "close",
+                                "lightbox-close"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Close lightbox"
+                              },
+                              "text": "×"
+                            },
+                            {
+                              "id": "div-mxf108zx-4942",
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "id": "img-mxf108zx-4943",
+                                  "tag": "img",
+                                  "classes": [
+                                    "lightbox-content"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "",
+                                    "alt": "",
+                                    "decoding": "async"
+                                  }
+                                },
+                                {
+                                  "id": "video-mxf108zx-4944",
+                                  "tag": "video",
+                                  "classes": [
+                                    "lightbox-video"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "video",
+                                    "playsinline": "playsinline",
+                                    "controls": "controls"
+                                  }
+                                },
+                                {
+                                  "id": "iframe-mxf108zx-4945",
+                                  "tag": "iframe",
+                                  "classes": [
+                                    "lightbox-youtube"
+                                  ],
+                                  "attrs": {
+                                    "src": "",
+                                    "frameborder": "0",
+                                    "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+                                    "allowfullscreen": "allowfullscreen"
+                                  }
+                                }
+                              ],
+                              "attrs": {
+                                "builder-data-element": "div"
+                              },
+                              "classes": [
+                                "lightbox-media-wrapper"
+                              ]
+                            },
+                            {
+                              "id": "button-mxf108zx-4946",
+                              "tag": "button",
+                              "classes": [
+                                "nav",
+                                "prev"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Previous"
+                              },
+                              "children": [
+                                {
+                                  "id": "span-mxf108zx-4947",
+                                  "tag": "span",
+                                  "classes": [
+                                    "sr-only"
+                                  ],
+                                  "text": "Previous",
+                                  "attrs": {
+                                    "builder-data-element": "span"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "button-mxf108zx-4948",
+                              "tag": "button",
+                              "classes": [
+                                "nav",
+                                "next"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Next"
+                              },
+                              "children": [
+                                {
+                                  "id": "span-mxf108zx-4949",
+                                  "tag": "span",
+                                  "classes": [
+                                    "sr-only"
+                                  ],
+                                  "text": "Next",
+                                  "attrs": {
+                                    "builder-data-element": "span"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "classes": [
+                            "lightbox"
+                          ],
+                          "name": "Lightbox"
+                        }
+                      ],
+                      "classes": [
+                        "gallery-item-eight",
+                        "gallery__grid--five",
+                        "gallery-panel"
+                      ],
+                      "name": "Gallery Odessa /w Grid, CSS"
+                    }
+                  ],
+                  "name": "(8) Panel Odessa",
+                  "classes": [
+                    "panel"
+                  ]
+                },
+                {
+                  "id": "div-mxf108zx-4950",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "flex",
+                    "id": "p9"
+                  },
+                  "children": [
+                    {
+                      "id": "div-mxf108zx-4951",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "id": "loop-mxf108zx-4952",
+                          "tag": "loop",
+                          "attrs": {
+                            "builder-data-element": "loop"
+                          },
+                          "children": [
+                            {
+                              "id": "condition-mxf108zx-4953",
+                              "tag": "condition",
+                              "attrs": {
+                                "builder-data-element": "condition"
+                              },
+                              "children": [
+                                {
+                                  "id": "figure-mxf108zx-4954",
+                                  "tag": "figure",
+                                  "attrs": {
+                                    "builder-data-element": "figure"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "img-mxf108zx-4955",
+                                      "tag": "img",
+                                      "attrs": {
+                                        "builder-data-element": "image",
+                                        "src": "/placeholder.svg",
+                                        "alt": "",
+                                        "data-image-widths": "auto",
+                                        "sizes": "100vw"
+                                      }
+                                    }
+                                  ]
+                                }
+                              ],
+                              "cond": {
+                                "mode": "custom",
+                                "expr": "item.people.includes('scenery')"
+                              }
+                            }
+                          ],
+                          "loop": {
+                            "source": "api",
+                            "collection": "",
+                            "itemName": "item",
+                            "sortDir": "desc",
+                            "api": "src58ez0oi",
+                            "apiSlug": "gallery-favourites"
+                          }
+                        },
+                        {
+                          "id": "div-mxf108zx-4956",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "div",
+                            "role": "dialog",
+                            "aria-label": "Lightbox"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mxf108zx-4957",
+                              "tag": "div",
+                              "classes": [
+                                "lightbox-description"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "div",
+                                "id": "lightbox-description",
+                                "aria-live": "polite"
+                              },
+                              "name": "Description"
+                            },
+                            {
+                              "id": "button-mxf108zx-4958",
+                              "tag": "button",
+                              "classes": [
+                                "close",
+                                "lightbox-close"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Close lightbox"
+                              },
+                              "text": "×"
+                            },
+                            {
+                              "id": "div-mxf108zx-4959",
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "id": "img-mxf108zx-4960",
+                                  "tag": "img",
+                                  "classes": [
+                                    "lightbox-content"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "",
+                                    "alt": "",
+                                    "decoding": "async"
+                                  }
+                                },
+                                {
+                                  "id": "video-mxf108zx-4961",
+                                  "tag": "video",
+                                  "classes": [
+                                    "lightbox-video"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "video",
+                                    "playsinline": "playsinline",
+                                    "controls": "controls"
+                                  }
+                                },
+                                {
+                                  "id": "iframe-mxf108zx-4962",
+                                  "tag": "iframe",
+                                  "classes": [
+                                    "lightbox-youtube"
+                                  ],
+                                  "attrs": {
+                                    "src": "",
+                                    "frameborder": "0",
+                                    "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+                                    "allowfullscreen": "allowfullscreen"
+                                  }
+                                }
+                              ],
+                              "attrs": {
+                                "builder-data-element": "div"
+                              },
+                              "classes": [
+                                "lightbox-media-wrapper"
+                              ]
+                            },
+                            {
+                              "id": "button-mxf108zx-4963",
+                              "tag": "button",
+                              "classes": [
+                                "nav",
+                                "prev"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Previous"
+                              },
+                              "children": [
+                                {
+                                  "id": "span-mxf108zx-4964",
+                                  "tag": "span",
+                                  "classes": [
+                                    "sr-only"
+                                  ],
+                                  "text": "Previous",
+                                  "attrs": {
+                                    "builder-data-element": "span"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "button-mxf108zx-4965",
+                              "tag": "button",
+                              "classes": [
+                                "nav",
+                                "next"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Next"
+                              },
+                              "children": [
+                                {
+                                  "id": "span-mxf108zx-4966",
+                                  "tag": "span",
+                                  "classes": [
+                                    "sr-only"
+                                  ],
+                                  "text": "Next",
+                                  "attrs": {
+                                    "builder-data-element": "span"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "classes": [
+                            "lightbox"
+                          ],
+                          "name": "Lightbox"
+                        }
+                      ],
+                      "classes": [
+                        "gallery-item-nine",
+                        "gallery__grid--five",
+                        "gallery-panel"
+                      ],
+                      "name": "Gallery Scenery /w Grid, CSS"
+                    }
+                  ],
+                  "name": "(9) Panel Scenery",
+                  "classes": [
+                    "panel"
+                  ]
+                },
+                {
+                  "id": "div-mxf108zx-4967",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "flex",
+                    "id": "p10"
+                  },
+                  "children": [
+                    {
+                      "id": "div-mxf108zx-4968",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "id": "loop-mxf108zx-4969",
+                          "tag": "loop",
+                          "attrs": {
+                            "builder-data-element": "loop"
+                          },
+                          "children": [
+                            {
+                              "id": "condition-mxf108zx-4970",
+                              "tag": "condition",
+                              "attrs": {
+                                "builder-data-element": "condition"
+                              },
+                              "children": [
+                                {
+                                  "id": "figure-mxf108zx-4971",
+                                  "tag": "figure",
+                                  "attrs": {
+                                    "builder-data-element": "figure"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "img-mxf108zx-4972",
+                                      "tag": "img",
+                                      "attrs": {
+                                        "builder-data-element": "image",
+                                        "src": "/placeholder.svg",
+                                        "alt": "",
+                                        "data-image-widths": "auto",
+                                        "sizes": "100vw"
+                                      }
+                                    }
+                                  ]
+                                }
+                              ],
+                              "cond": {
+                                "mode": "custom",
+                                "expr": "item.people.includes('theodore')"
+                              }
+                            }
+                          ],
+                          "loop": {
+                            "source": "api",
+                            "collection": "",
+                            "itemName": "item",
+                            "sortDir": "desc",
+                            "api": "src58ez0oi",
+                            "apiSlug": "gallery-favourites"
+                          }
+                        },
+                        {
+                          "id": "div-mxf108zx-4973",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "div",
+                            "role": "dialog",
+                            "aria-label": "Lightbox"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mxf108zx-4974",
+                              "tag": "div",
+                              "classes": [
+                                "lightbox-description"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "div",
+                                "id": "lightbox-description",
+                                "aria-live": "polite"
+                              },
+                              "name": "Description"
+                            },
+                            {
+                              "id": "button-mxf108zx-4975",
+                              "tag": "button",
+                              "classes": [
+                                "close",
+                                "lightbox-close"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Close lightbox"
+                              },
+                              "text": "×"
+                            },
+                            {
+                              "id": "div-mxf108zx-4976",
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "id": "img-mxf108zx-4977",
+                                  "tag": "img",
+                                  "classes": [
+                                    "lightbox-content"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "",
+                                    "alt": "",
+                                    "decoding": "async"
+                                  }
+                                },
+                                {
+                                  "id": "video-mxf108zx-4978",
+                                  "tag": "video",
+                                  "classes": [
+                                    "lightbox-video"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "video",
+                                    "playsinline": "playsinline",
+                                    "controls": "controls"
+                                  }
+                                },
+                                {
+                                  "id": "iframe-mxf108zx-4979",
+                                  "tag": "iframe",
+                                  "classes": [
+                                    "lightbox-youtube"
+                                  ],
+                                  "attrs": {
+                                    "src": "",
+                                    "frameborder": "0",
+                                    "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+                                    "allowfullscreen": "allowfullscreen"
+                                  }
+                                }
+                              ],
+                              "attrs": {
+                                "builder-data-element": "div"
+                              },
+                              "classes": [
+                                "lightbox-media-wrapper"
+                              ]
+                            },
+                            {
+                              "id": "button-mxf108zx-4980",
+                              "tag": "button",
+                              "classes": [
+                                "nav",
+                                "prev"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Previous"
+                              },
+                              "children": [
+                                {
+                                  "id": "span-mxf108zx-4981",
+                                  "tag": "span",
+                                  "classes": [
+                                    "sr-only"
+                                  ],
+                                  "text": "Previous",
+                                  "attrs": {
+                                    "builder-data-element": "span"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "button-mxf108zx-4982",
+                              "tag": "button",
+                              "classes": [
+                                "nav",
+                                "next"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Next"
+                              },
+                              "children": [
+                                {
+                                  "id": "span-mxf108zx-4983",
+                                  "tag": "span",
+                                  "classes": [
+                                    "sr-only"
+                                  ],
+                                  "text": "Next",
+                                  "attrs": {
+                                    "builder-data-element": "span"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "classes": [
+                            "lightbox"
+                          ],
+                          "name": "Lightbox"
+                        }
+                      ],
+                      "classes": [
+                        "gallery-item-ten",
+                        "gallery__grid--five",
+                        "gallery-panel"
+                      ],
+                      "name": "Gallery Theodore /w Grid, CSS"
+                    }
+                  ],
+                  "name": "(10) Panel Theodore",
+                  "classes": [
+                    "panel"
+                  ]
+                },
+                {
+                  "id": "div-mxf108zx-4984",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "flex",
+                    "id": "p11"
+                  },
+                  "children": [
+                    {
+                      "id": "div-mxf108zx-4985",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "id": "loop-mxf108zx-4986",
+                          "tag": "loop",
+                          "attrs": {
+                            "builder-data-element": "loop"
+                          },
+                          "children": [
+                            {
+                              "id": "condition-mxf108zx-4987",
+                              "tag": "condition",
+                              "attrs": {
+                                "builder-data-element": "condition"
+                              },
+                              "children": [
+                                {
+                                  "id": "figure-mxf108zx-4988",
+                                  "tag": "figure",
+                                  "attrs": {
+                                    "builder-data-element": "figure"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "img-mxf108zx-4989",
+                                      "tag": "img",
+                                      "attrs": {
+                                        "builder-data-element": "image",
+                                        "src": "/placeholder.svg",
+                                        "alt": "",
+                                        "data-image-widths": "auto",
+                                        "sizes": "100vw"
+                                      }
+                                    }
+                                  ]
+                                }
+                              ],
+                              "cond": {
+                                "mode": "custom",
+                                "expr": "item.people.includes('william')"
+                              }
+                            }
+                          ],
+                          "loop": {
+                            "source": "api",
+                            "collection": "",
+                            "itemName": "item",
+                            "sortDir": "desc",
+                            "api": "src58ez0oi",
+                            "apiSlug": "gallery-favourites"
+                          }
+                        },
+                        {
+                          "id": "div-mxf108zx-4990",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "div",
+                            "role": "dialog",
+                            "aria-label": "Lightbox"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mxf108zx-4991",
+                              "tag": "div",
+                              "classes": [
+                                "lightbox-description"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "div",
+                                "id": "lightbox-description",
+                                "aria-live": "polite"
+                              },
+                              "name": "Description"
+                            },
+                            {
+                              "id": "button-mxf108zx-4992",
+                              "tag": "button",
+                              "classes": [
+                                "close",
+                                "lightbox-close"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Close lightbox"
+                              },
+                              "text": "×"
+                            },
+                            {
+                              "id": "div-mxf108zx-4993",
+                              "tag": "div",
+                              "children": [
+                                {
+                                  "id": "img-mxf108zx-4994",
+                                  "tag": "img",
+                                  "classes": [
+                                    "lightbox-content"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "",
+                                    "alt": "",
+                                    "decoding": "async"
+                                  }
+                                },
+                                {
+                                  "id": "video-mxf108zx-4995",
+                                  "tag": "video",
+                                  "classes": [
+                                    "lightbox-video"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "video",
+                                    "playsinline": "playsinline",
+                                    "controls": "controls"
+                                  }
+                                },
+                                {
+                                  "id": "iframe-mxf108zx-4996",
+                                  "tag": "iframe",
+                                  "classes": [
+                                    "lightbox-youtube"
+                                  ],
+                                  "attrs": {
+                                    "src": "",
+                                    "frameborder": "0",
+                                    "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+                                    "allowfullscreen": "allowfullscreen"
+                                  }
+                                }
+                              ],
+                              "attrs": {
+                                "builder-data-element": "div"
+                              },
+                              "classes": [
+                                "lightbox-media-wrapper"
+                              ]
+                            },
+                            {
+                              "id": "button-mxf108zx-4997",
+                              "tag": "button",
+                              "classes": [
+                                "nav",
+                                "prev"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Previous"
+                              },
+                              "children": [
+                                {
+                                  "id": "span-mxf108zx-4998",
+                                  "tag": "span",
+                                  "classes": [
+                                    "sr-only"
+                                  ],
+                                  "text": "Previous",
+                                  "attrs": {
+                                    "builder-data-element": "span"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "button-mxf108zx-4999",
+                              "tag": "button",
+                              "classes": [
+                                "nav",
+                                "next"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "button",
+                                "aria-label": "Next"
+                              },
+                              "children": [
+                                {
+                                  "id": "span-mxf108zx-5000",
+                                  "tag": "span",
+                                  "classes": [
+                                    "sr-only"
+                                  ],
+                                  "text": "Next",
+                                  "attrs": {
+                                    "builder-data-element": "span"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "classes": [
+                            "lightbox"
+                          ],
+                          "name": "Lightbox"
+                        }
+                      ],
+                      "classes": [
+                        "gallery-item-eleven",
+                        "gallery__grid--five",
+                        "gallery-panel"
+                      ],
+                      "name": "Gallery William /w Grid, CSS"
+                    }
+                  ],
+                  "name": "(11) Panel William",
+                  "classes": [
+                    "panel"
+                  ]
+                }
+              ]
+            }
+          ],
+          "classes": [
+            "filter-section"
+          ]
         }
       ],
       "stylesheets": [
@@ -2670,6 +5532,8 @@
   },
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
+    "src/components/Filter.astro": "60ea8d28d842370d",
+    "src/components/FilterNavigation.astro": "0c1f9ff73c48df21",
     "src/components/SchemeSwitch.astro": "03f03b46c99640aa",
     "src/components/ScrollToTop.astro": "0dd412fcf2201c7c",
     "src/components/sitereal/Image.astro": "ae0fdd096a0df7bf",
@@ -2678,7 +5542,7 @@
     "src/layouts/MainLayout.astro": "05447c10aab30e80",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
     "src/pages/cemeteries.astro": "aaa3f8c141d11397",
-    "src/pages/gallery.astro": "5d20b7f95b37d229",
+    "src/pages/gallery.astro": "0cbcdee239c40bc8",
     "src/pages/index.astro": "7e6b29d9def3644d",
     "src/pages/news/beat-the-heat.astro": "77664015034f08fd",
     "src/pages/news/christmas-gather.astro": "9d65116abb26bafa",
@@ -2689,7 +5553,7 @@
     "src/pages/news/quebec-2026.astro": "2d5693e982d9cbd4",
     "src/pages/news/theodores-college-graduation.astro": "1c75be7f5e4526dc",
     "src/styles/generated/framework.css": "af166c848ab7db89",
-    "src/styles/generated/global.css": "ee858d59165d80da",
+    "src/styles/generated/global.css": "c85c68bddda1d3d9",
     "src/styles/generated/templates/tpl-mxer7mgu-1.css": "ec0ca97b221b6b1a"
   }
 }
