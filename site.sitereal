@@ -113,7 +113,7 @@
       "headingFont": "system-ui, sans-serif",
       "textFont": "system-ui, sans-serif",
       "textSize": "var(--text-m)",
-      "textColor": "var(--base-400)",
+      "textColor": "var(--site-global-text-color)",
       "textWeight": 400,
       "textLineHeight": "1.6",
       "headingWeight": 700,
@@ -364,7 +364,7 @@
           }
         ]
       },
-      "bodyBg": "var(--white)",
+      "bodyBg": "var(--site-background-color)",
       "radius": "8px",
       "imageRadius": "0px",
       "shadowStrength": 0.18,
@@ -374,7 +374,12 @@
       "motionStagger": 90,
       "motionPerspective": "900px",
       "textures": [],
-      "themes": []
+      "themes": [],
+      "headingSteps": {
+        "h1": {
+          "font": "'DrawntasticBold', sans-serif"
+        }
+      }
     }
   },
   "variables": [
@@ -435,7 +440,17 @@
       "rules": []
     }
   ],
-  "fonts": [],
+  "fonts": [
+    {
+      "family": "DrawntasticBold",
+      "slug": "drawntasticbold",
+      "weights": [
+        "700"
+      ],
+      "files": 1,
+      "custom": true
+    }
+  ],
   "icons": [],
   "components": [
     {
@@ -1448,7 +1463,7 @@
     "src/layouts/MainLayout.astro": "05447c10aab30e80",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
     "src/pages/index.astro": "2f7ec904a69330c1",
-    "src/styles/generated/framework.css": "f43924b51d76b3a4",
+    "src/styles/generated/framework.css": "b7dec5be31c0c676",
     "src/styles/generated/templates/tpl-mxer7mgu-1.css": "ec0ca97b221b6b1a"
   }
 }
