@@ -2240,7 +2240,38 @@
     "enabled": true,
     "forms": []
   },
-  "snippets": [],
+  "snippets": [
+    {
+      "id": "snip-mxf6xw0n-1",
+      "name": "Leaflet Maps Header",
+      "lang": "html",
+      "code": " <link rel=\"stylesheet\"\n        href=\"https://unpkg.com/leaflet@1.9.4/dist/leaflet.css\"\n        integrity=\"sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=\"\n        crossorigin=\"\"/>",
+      "enabled": true,
+      "placement": "head",
+      "defer": true,
+      "applyTo": {
+        "all": false,
+        "routes": [
+          "cemeteries"
+        ]
+      }
+    },
+    {
+      "id": "snip-mxf79hol-2",
+      "name": "Leaflet Maps Footer",
+      "lang": "html",
+      "code": " <script src=\"https://unpkg.com/leaflet@1.9.4/dist/leaflet.js\"\n          integrity=\"sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=\"\n          crossorigin=\"\"></script>\n\n  <script>\n    /* ---------- helper ---------- */\n    function createMap(containerId, lat, lng) {\n      const map = L.map(containerId).setView([lat, lng], 15);\n      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {\n        attribution: '&copy; OpenStreetMap contributors'\n      }).addTo(map);\n      L.marker([lat, lng]).addTo(map);\n      return map;\n    }\n\n    /* ---------- initialise ---------- */\n    createMap('map1', 43.740158, -81.676826);\n    createMap('map2', 44.550371, -80.468394);\n  </script>",
+      "enabled": true,
+      "placement": "body-end",
+      "defer": false,
+      "applyTo": {
+        "all": false,
+        "routes": [
+          "cemeteries"
+        ]
+      }
+    }
+  ],
   "collections": {
     "collections": [],
     "taxonomies": []
@@ -2753,21 +2784,21 @@
               },
               "children": [
                 {
-                  "id": "div-mxf6g4nx-11212",
+                  "id": "div-mxf7c33x-11271",
                   "tag": "div",
                   "attrs": {
                     "builder-data-element": "div"
                   },
                   "children": [
                     {
-                      "id": "div-mxf6g4nx-11213",
+                      "id": "div-mxf7c33x-11272",
                       "tag": "div",
                       "attrs": {
                         "builder-data-element": "div"
                       },
                       "children": [
                         {
-                          "id": "div-mxf6g4nx-11214",
+                          "id": "div-mxf7c33x-11273",
                           "tag": "div",
                           "attrs": {
                             "builder-data-element": "div",
@@ -2780,14 +2811,14 @@
                           ]
                         },
                         {
-                          "id": "div-mxf6g4nx-11215",
+                          "id": "div-mxf7c33x-11274",
                           "tag": "div",
                           "attrs": {
                             "builder-data-element": "div"
                           },
                           "children": [
                             {
-                              "id": "p-mxf6izib-11225",
+                              "id": "p-mxf7c33x-11275",
                               "tag": "p",
                               "attrs": {
                                 "builder-data-element": "text"
@@ -2795,7 +2826,7 @@
                               "text": "St. Peter's Roman Catholic"
                             },
                             {
-                              "id": "p-mxf6j02o-11226",
+                              "id": "p-mxf7c33x-11276",
                               "tag": "p",
                               "attrs": {
                                 "builder-data-element": "text"
@@ -2803,7 +2834,7 @@
                               "text": "Cemetery, Goderich"
                             },
                             {
-                              "id": "p-mxf6j0jt-11227",
+                              "id": "p-mxf7c33x-11277",
                               "tag": "p",
                               "attrs": {
                                 "builder-data-element": "text"
@@ -2820,14 +2851,14 @@
                       ]
                     },
                     {
-                      "id": "div-mxf6g4nx-11216",
+                      "id": "div-mxf7c33x-11278",
                       "tag": "div",
                       "attrs": {
                         "builder-data-element": "div"
                       },
                       "children": [
                         {
-                          "id": "div-mxf6g4nx-11217",
+                          "id": "div-mxf7c33x-11279",
                           "tag": "div",
                           "attrs": {
                             "builder-data-element": "div",
@@ -2840,14 +2871,14 @@
                           ]
                         },
                         {
-                          "id": "div-mxf6g4nx-11218",
+                          "id": "div-mxf7c33x-11280",
                           "tag": "div",
                           "attrs": {
                             "builder-data-element": "div"
                           },
                           "children": [
                             {
-                              "id": "p-mxf6juyp-11228",
+                              "id": "p-mxf7c33x-11281",
                               "tag": "p",
                               "attrs": {
                                 "builder-data-element": "text"
@@ -2855,7 +2886,7 @@
                               "text": "St. Thornbury-Clarksburg"
                             },
                             {
-                              "id": "p-mxf6jvcm-11229",
+                              "id": "p-mxf7c33x-11282",
                               "tag": "p",
                               "attrs": {
                                 "builder-data-element": "text"
@@ -2863,7 +2894,7 @@
                               "text": "Union Cemetery"
                             },
                             {
-                              "id": "p-mxf6jvrw-11230",
+                              "id": "p-mxf7c33x-11283",
                               "tag": "p",
                               "attrs": {
                                 "builder-data-element": "text"
@@ -8164,6 +8195,8 @@
     "src/components/SchemeSwitch.astro": "03f03b46c99640aa",
     "src/components/ScrollToTop.astro": "0dd412fcf2201c7c",
     "src/components/sitereal/Image.astro": "ae0fdd096a0df7bf",
+    "src/components/snippets/LeafletMapsFooterSnippet.astro": "8a988cce5631beb2",
+    "src/components/snippets/LeafletMapsHeaderSnippet.astro": "124b99decfbb95c3",
     "src/data/sources/beat-the-heat.js": "f16ad4622be0805b",
     "src/data/sources/gallery-favourites.js": "ab66241d7974bcbf",
     "src/data/sources/may-walk-2024.js": "795e1d37f583c048",
@@ -8172,7 +8205,7 @@
     "src/data/sources/quebec2026.js": "bee156f057b7b29b",
     "src/layouts/MainLayout.astro": "05447c10aab30e80",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
-    "src/pages/cemeteries.astro": "c41dac57ba3473b9",
+    "src/pages/cemeteries.astro": "156061e28873caa9",
     "src/pages/gallery.astro": "e0e3d95ca05ea373",
     "src/pages/index.astro": "7e6b29d9def3644d",
     "src/pages/news/beat-the-heat.astro": "9277e7b226fa5420",
@@ -8183,6 +8216,8 @@
     "src/pages/news/prince-edward-island.astro": "854c920513ca9a53",
     "src/pages/news/quebec-2026.astro": "eb104a20b9be67bd",
     "src/pages/news/theodores-college-graduation.astro": "1c75be7f5e4526dc",
+    "src/snippets/snip-mxf6xw0n-1.html": "34efae3e4bf328ce",
+    "src/snippets/snip-mxf79hol-2.html": "1af2247d6885b22c",
     "src/styles/generated/framework.css": "af166c848ab7db89",
     "src/styles/generated/global.css": "9c0c9f09e76bab7f",
     "src/styles/generated/templates/tpl-mxer7mgu-1.css": "ec0ca97b221b6b1a"

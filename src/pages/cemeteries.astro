@@ -4,12 +4,15 @@ import MainLayout from '../layouts/MainLayout.astro';
 import '../styles/generated/framework.css';
 import '../styles/generated/global.css';
 import '../styles/generated/templates/tpl-mxer7mgu-1.css';
+import LeafletMapsHeaderSnippet from '../components/snippets/LeafletMapsHeaderSnippet.astro';
+import LeafletMapsFooterSnippet from '../components/snippets/LeafletMapsFooterSnippet.astro';
 ---
 <Base title="Cemeteries" siteName="builds" canonical="https://staging.natterings.ca/cemeteries" lang="en-CA">
   <Fragment slot="head">
     <link rel="icon" href="/favicon.svg?v=71b5bc0159" type="image/svg+xml" />
     <meta property="og:locale" content="en_CA" />
     <meta name="author" content="builds" />
+    <LeafletMapsHeaderSnippet />
   </Fragment>
   <MainLayout>
     <section class="site-page-upper__section" builder-data-element="section">
@@ -40,5 +43,6 @@ import '../styles/generated/templates/tpl-mxer7mgu-1.css';
       </div>
     </section>
   </MainLayout>
+  <LeafletMapsFooterSnippet />
   <script is:inline src="/scripts/nav.js" defer></script>
 </Base>
