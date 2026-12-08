@@ -271,3 +271,10 @@
   padding-block-start: var(--section-space-s);
   padding-block-end: var(--section-space-m);
 }
+
+.page-title {
+  font-size: var(--h2);
+  font-weight: var(--heading-weight);
+  line-height: var(--heading-line-height);
+  letter-spacing: var(--heading-letter-spacing);
+}
