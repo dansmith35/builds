@@ -1529,6 +1529,48 @@
           "type": "list"
         }
       ]
+    },
+    {
+      "id": "src58ez0oi",
+      "name": "Gallery Favourites",
+      "slug": "gallery-favourites",
+      "kind": "file",
+      "url": "",
+      "file": "src/data/gallery-favourites.json",
+      "fields": [
+        {
+          "key": "id",
+          "type": "text"
+        },
+        {
+          "key": "permalink",
+          "type": "image"
+        },
+        {
+          "key": "image_alt",
+          "type": "text"
+        },
+        {
+          "key": "description",
+          "type": "text"
+        },
+        {
+          "key": "crux",
+          "type": "text"
+        },
+        {
+          "key": "videoLink",
+          "type": "text"
+        },
+        {
+          "key": "ytLink",
+          "type": "text"
+        },
+        {
+          "key": "people",
+          "type": "text"
+        }
+      ]
     }
   ],
   "media": {
@@ -1556,6 +1598,10 @@
       {
         "id": "c-ve2yao",
         "name": "cemeteries"
+      },
+      {
+        "id": "c-m9n2hd",
+        "name": "favourites"
       }
     ],
     "assets": {
@@ -1681,6 +1727,21 @@
       },
       "uploads/2023-07-09-family-get-together007.jpg": {
         "collection": "c-1glfcu"
+      },
+      "uploads/favourites001.jpg": {
+        "collection": "c-m9n2hd"
+      },
+      "uploads/favourites002.jpg": {
+        "collection": "c-m9n2hd"
+      },
+      "uploads/favourites003.jpg": {
+        "collection": "c-m9n2hd"
+      },
+      "uploads/favourites004.jpg": {
+        "collection": "c-m9n2hd"
+      },
+      "uploads/favourites005.jpg": {
+        "collection": "c-m9n2hd"
       }
     }
   },
@@ -2572,6 +2633,7 @@
     "src/components/SchemeSwitch.astro": "03f03b46c99640aa",
     "src/components/ScrollToTop.astro": "0dd412fcf2201c7c",
     "src/components/sitereal/Image.astro": "ae0fdd096a0df7bf",
+    "src/data/sources/gallery-favourites.js": "ab66241d7974bcbf",
     "src/data/sources/news.js": "8afa465aede6f82b",
     "src/layouts/MainLayout.astro": "05447c10aab30e80",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
