@@ -147,7 +147,7 @@
   --link-color-hover: var(--primary-600);
   --surface: var(--base-100);
   --text-color: var(--site-global-text-color);
-  --heading-color: var(--base-400);
+  --heading-color: var(--site-global-text-color);
   --space-xxs: clamp(0.296rem, 0.244rem + 0.223vw, 0.444rem);
   --space-xs: clamp(0.444rem, 0.366rem + 0.334vw, 0.667rem);
   --space-s: clamp(0.667rem, 0.549rem + 0.501vw, 1rem);

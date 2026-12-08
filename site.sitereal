@@ -118,7 +118,7 @@
       "textLineHeight": "1.6",
       "headingWeight": 700,
       "headingLineHeight": "1.1",
-      "headingColor": "var(--base-400)",
+      "headingColor": "var(--site-global-text-color)",
       "spaceMinSize": 16,
       "spaceMinRatio": 1.5,
       "spaceMaxSize": 24,
@@ -2586,7 +2586,7 @@
     "src/pages/news/prince-edward-island.astro": "9897b4326a12136e",
     "src/pages/news/quebec-2026.astro": "2d5693e982d9cbd4",
     "src/pages/news/theodores-college-graduation.astro": "1c75be7f5e4526dc",
-    "src/styles/generated/framework.css": "b7dec5be31c0c676",
+    "src/styles/generated/framework.css": "063654d7a7897440",
     "src/styles/generated/global.css": "068374066b3af13f",
     "src/styles/generated/templates/tpl-mxer7mgu-1.css": "ec0ca97b221b6b1a"
   }
