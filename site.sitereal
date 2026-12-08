@@ -74,7 +74,7 @@
           "on": false
         },
         "danger": {
-          "hex": "#ea857899",
+          "hex": "#f46259",
           "on": false
         },
         "white": {
@@ -423,7 +423,7 @@
       "name": "site-global-hover-links",
       "slug": "site-global-hover-links",
       "type": "color",
-      "value": "light-dark(#ea8578, ea857899);"
+      "value": "light-dark(#f46259, var(--primary-600));"
     },
     {
       "id": "var-mxessrx2-7",
@@ -2586,7 +2586,7 @@
     "src/pages/news/prince-edward-island.astro": "9897b4326a12136e",
     "src/pages/news/quebec-2026.astro": "2d5693e982d9cbd4",
     "src/pages/news/theodores-college-graduation.astro": "1c75be7f5e4526dc",
-    "src/styles/generated/framework.css": "fda867194a97877e",
+    "src/styles/generated/framework.css": "01ffaf29886ec55b",
     "src/styles/generated/global.css": "7aa54d9631b740a3",
     "src/styles/generated/templates/tpl-mxer7mgu-1.css": "ec0ca97b221b6b1a"
   }

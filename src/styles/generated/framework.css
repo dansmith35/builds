@@ -16,7 +16,7 @@
   --site-page-max-width: 95%;
   --site-background-color: light-dark(#E1E1E1, var(--secondary));;
   --site-global-links: light-dark(#f23c30, var(--primary));;
-  --site-global-hover-links: light-dark(#ea8578, ea857899);;
+  --site-global-hover-links: light-dark(#f46259, var(--primary-600));;
   --site-global-text-color: light-dark(black, white);
 }
 
