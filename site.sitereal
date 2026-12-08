@@ -38,12 +38,12 @@
       "modules": {},
       "colors": {
         "primary": {
-          "hex": "#5b8cff",
+          "hex": "#eedabb",
           "on": true
         },
         "secondary": {
-          "hex": "#22c55e",
-          "on": false
+          "hex": "#688b9b",
+          "on": true
         },
         "tertiary": {
           "hex": "#a855f7",
@@ -377,7 +377,57 @@
       "themes": []
     }
   },
-  "variables": [],
+  "variables": [
+    {
+      "id": "var-mxesp9yd-1",
+      "name": "grid-1-3",
+      "slug": "grid-1-3",
+      "type": "color",
+      "value": "minmax(0, 1fr) minmax(0, 3fr);"
+    },
+    {
+      "id": "var-mxesq39g-2",
+      "name": "site-page-width",
+      "slug": "site-page-width",
+      "type": "color",
+      "value": "1206px"
+    },
+    {
+      "id": "var-mxesqsbb-3",
+      "name": "site-page-max-width",
+      "slug": "site-page-max-width",
+      "type": "color",
+      "value": "95%"
+    },
+    {
+      "id": "var-mxesqzrt-4",
+      "name": "site-background-color",
+      "slug": "site-background-color",
+      "type": "color",
+      "value": "light-dark(#E1E1E1, var(--secondary));"
+    },
+    {
+      "id": "var-mxesrms2-5",
+      "name": "site-global-links",
+      "slug": "site-global-links",
+      "type": "color",
+      "value": "light-dark(#f23c30, var(--primary));"
+    },
+    {
+      "id": "var-mxess614-6",
+      "name": "site-global-hover-links",
+      "slug": "site-global-hover-links",
+      "type": "color",
+      "value": "light-dark(#ea8578, var(--primary-600));"
+    },
+    {
+      "id": "var-mxessrx2-7",
+      "name": "site-global-text-color",
+      "slug": "site-global-text-color",
+      "type": "color",
+      "value": "light-dark(black, white)"
+    }
+  ],
   "styles": [
     {
       "id": "glob-sheet-mxer7w3c-1",
@@ -673,7 +723,7 @@
               },
               "children": [
                 {
-                  "id": "nav-mxerpcke-10",
+                  "id": "nav-mxes59cn-108",
                   "tag": "nav",
                   "attrs": {
                     "builder-data-element": "nav",
@@ -682,7 +732,7 @@
                   },
                   "children": [
                     {
-                      "id": "button-mxerpcke-11",
+                      "id": "button-mxes59cn-109",
                       "tag": "button",
                       "attrs": {
                         "builder-data-element": "nav-toggle",
@@ -693,7 +743,7 @@
                       },
                       "children": [
                         {
-                          "id": "span-mxerpcke-12",
+                          "id": "span-mxes59cn-110",
                           "tag": "span",
                           "attrs": {
                             "builder-data-element": "nav-burger",
@@ -710,7 +760,7 @@
                       ]
                     },
                     {
-                      "id": "div-mxerpcke-13",
+                      "id": "div-mxes59cn-111",
                       "tag": "div",
                       "attrs": {
                         "builder-data-element": "nav-scrim",
@@ -721,7 +771,7 @@
                       ]
                     },
                     {
-                      "id": "div-mxerpcke-14",
+                      "id": "div-mxes59cn-112",
                       "tag": "div",
                       "attrs": {
                         "builder-data-element": "nav-panel",
@@ -729,7 +779,7 @@
                       },
                       "children": [
                         {
-                          "id": "ul-mxerpcke-15",
+                          "id": "ul-mxes59cn-113",
                           "tag": "ul",
                           "attrs": {
                             "builder-data-element": "nav-list",
@@ -737,7 +787,7 @@
                           },
                           "children": [
                             {
-                              "id": "li-mxerpcke-16",
+                              "id": "li-mxes59cn-114",
                               "tag": "li",
                               "attrs": {
                                 "builder-data-element": "nav-item",
@@ -745,7 +795,7 @@
                               },
                               "children": [
                                 {
-                                  "id": "a-mxerpcke-17",
+                                  "id": "a-mxes59cn-115",
                                   "tag": "a",
                                   "attrs": {
                                     "builder-data-element": "nav-link",
@@ -765,7 +815,7 @@
                               ]
                             },
                             {
-                              "id": "li-mxerpcke-18",
+                              "id": "li-mxes59cn-116",
                               "tag": "li",
                               "attrs": {
                                 "builder-data-element": "nav-item",
@@ -773,7 +823,7 @@
                               },
                               "children": [
                                 {
-                                  "id": "a-mxerpcke-19",
+                                  "id": "a-mxes59cn-117",
                                   "tag": "a",
                                   "attrs": {
                                     "builder-data-element": "nav-link",
@@ -793,7 +843,7 @@
                               ]
                             },
                             {
-                              "id": "li-mxerpcke-20",
+                              "id": "li-mxes59cn-118",
                               "tag": "li",
                               "attrs": {
                                 "builder-data-element": "nav-dropdown",
@@ -801,7 +851,7 @@
                               },
                               "children": [
                                 {
-                                  "id": "button-mxerpcke-21",
+                                  "id": "button-mxes59cn-119",
                                   "tag": "button",
                                   "attrs": {
                                     "builder-data-element": "nav-trigger",
@@ -812,7 +862,7 @@
                                   "text": "Early",
                                   "children": [
                                     {
-                                      "id": "svg-mxerpcke-22",
+                                      "id": "svg-mxes59cn-120",
                                       "tag": "svg",
                                       "attrs": {
                                         "builder-data-element": "nav-caret",
@@ -838,7 +888,7 @@
                                   ]
                                 },
                                 {
-                                  "id": "ul-mxerpcke-23",
+                                  "id": "ul-mxes59cn-121",
                                   "tag": "ul",
                                   "attrs": {
                                     "builder-data-element": "nav-sub",
@@ -846,7 +896,7 @@
                                   },
                                   "children": [
                                     {
-                                      "id": "li-mxerpcke-24",
+                                      "id": "li-mxes59cn-122",
                                       "tag": "li",
                                       "attrs": {
                                         "builder-data-element": "nav-item",
@@ -854,7 +904,7 @@
                                       },
                                       "children": [
                                         {
-                                          "id": "a-mxerpcke-25",
+                                          "id": "a-mxes59cn-123",
                                           "tag": "a",
                                           "attrs": {
                                             "builder-data-element": "nav-link",
@@ -873,7 +923,7 @@
                                       ]
                                     },
                                     {
-                                      "id": "li-mxerpcke-26",
+                                      "id": "li-mxes59cn-124",
                                       "tag": "li",
                                       "attrs": {
                                         "builder-data-element": "nav-item",
@@ -881,7 +931,7 @@
                                       },
                                       "children": [
                                         {
-                                          "id": "a-mxerpcke-27",
+                                          "id": "a-mxes59cn-125",
                                           "tag": "a",
                                           "attrs": {
                                             "builder-data-element": "nav-link",
@@ -900,7 +950,7 @@
                                       ]
                                     },
                                     {
-                                      "id": "li-mxerpcke-28",
+                                      "id": "li-mxes59cn-126",
                                       "tag": "li",
                                       "attrs": {
                                         "builder-data-element": "nav-item",
@@ -908,7 +958,7 @@
                                       },
                                       "children": [
                                         {
-                                          "id": "a-mxerpcke-29",
+                                          "id": "a-mxes59cn-127",
                                           "tag": "a",
                                           "attrs": {
                                             "builder-data-element": "nav-link",
@@ -938,7 +988,7 @@
                               ]
                             },
                             {
-                              "id": "li-mxerpcke-30",
+                              "id": "li-mxes59cn-128",
                               "tag": "li",
                               "attrs": {
                                 "builder-data-element": "nav-item",
@@ -946,7 +996,7 @@
                               },
                               "children": [
                                 {
-                                  "id": "a-mxerpcke-31",
+                                  "id": "a-mxes59cn-129",
                                   "tag": "a",
                                   "attrs": {
                                     "builder-data-element": "nav-link",
@@ -966,7 +1016,7 @@
                               ]
                             },
                             {
-                              "id": "li-mxerpcke-32",
+                              "id": "li-mxes59cn-130",
                               "tag": "li",
                               "attrs": {
                                 "builder-data-element": "nav-dropdown",
@@ -974,7 +1024,7 @@
                               },
                               "children": [
                                 {
-                                  "id": "button-mxerpcke-33",
+                                  "id": "button-mxes59cn-131",
                                   "tag": "button",
                                   "attrs": {
                                     "builder-data-element": "nav-trigger",
@@ -985,7 +1035,7 @@
                                   "text": "Archived",
                                   "children": [
                                     {
-                                      "id": "svg-mxerpcke-34",
+                                      "id": "svg-mxes59cn-132",
                                       "tag": "svg",
                                       "attrs": {
                                         "builder-data-element": "nav-caret",
@@ -1011,7 +1061,7 @@
                                   ]
                                 },
                                 {
-                                  "id": "ul-mxerpcke-35",
+                                  "id": "ul-mxes59cn-133",
                                   "tag": "ul",
                                   "attrs": {
                                     "builder-data-element": "nav-sub",
@@ -1019,7 +1069,7 @@
                                   },
                                   "children": [
                                     {
-                                      "id": "li-mxerpcke-36",
+                                      "id": "li-mxes59cn-134",
                                       "tag": "li",
                                       "attrs": {
                                         "builder-data-element": "nav-item",
@@ -1027,7 +1077,7 @@
                                       },
                                       "children": [
                                         {
-                                          "id": "a-mxerpcke-37",
+                                          "id": "a-mxes59cn-135",
                                           "tag": "a",
                                           "attrs": {
                                             "builder-data-element": "nav-link",
@@ -1046,7 +1096,7 @@
                                       ]
                                     },
                                     {
-                                      "id": "li-mxerpcke-38",
+                                      "id": "li-mxes59cn-136",
                                       "tag": "li",
                                       "attrs": {
                                         "builder-data-element": "nav-item",
@@ -1054,7 +1104,7 @@
                                       },
                                       "children": [
                                         {
-                                          "id": "a-mxerpcke-39",
+                                          "id": "a-mxes59cn-137",
                                           "tag": "a",
                                           "attrs": {
                                             "builder-data-element": "nav-link",
@@ -1073,7 +1123,7 @@
                                       ]
                                     },
                                     {
-                                      "id": "li-mxerpcke-40",
+                                      "id": "li-mxes59cn-138",
                                       "tag": "li",
                                       "attrs": {
                                         "builder-data-element": "nav-item",
@@ -1081,7 +1131,7 @@
                                       },
                                       "children": [
                                         {
-                                          "id": "a-mxerpcke-41",
+                                          "id": "a-mxes59cn-139",
                                           "tag": "a",
                                           "attrs": {
                                             "builder-data-element": "nav-link",
@@ -1121,13 +1171,14 @@
                       ]
                     },
                     {
-                      "id": "div-mxerpcke-42",
+                      "id": "div-mxes59cn-140",
                       "tag": "div",
                       "component": "cmp-mx7k9uco-1"
                     }
                   ],
                   "classes": [
-                    "nav"
+                    "nav",
+                    "main-site__nav"
                   ]
                 }
               ],
@@ -1227,7 +1278,7 @@
             },
             {
               "selector": ".site-nav__wrapper",
-              "css": "background: oklch(32.1% 0 0); max-inline-size: 100%;"
+              "css": "background: oklch(32.1% 0 0);\nmax-inline-size: 100%;"
             },
             {
               "selector": ".nav__dropdown",
@@ -1256,6 +1307,14 @@
             {
               "selector": ".footer",
               "css": "padding-block: 0px;"
+            },
+            {
+              "selector": ".main-nav",
+              "css": "padding-block: 0px;\npadding-inline: 0px;\ngap: 0;"
+            },
+            {
+              "selector": ".main-site__nav",
+              "css": "block-size: 54px;\nbackground: oklch(32.1% 0 0);\ncolor: white;\nalign-self: center;\njustify-content: center;\nalign-items: center;"
             }
           ]
         }
@@ -1386,10 +1445,10 @@
     "public/scripts/nav.js": "a72c00765ce02ef4",
     "src/components/SchemeSwitch.astro": "03f03b46c99640aa",
     "src/components/ScrollToTop.astro": "0dd412fcf2201c7c",
-    "src/layouts/MainLayout.astro": "8afa2037a1dd3cbc",
+    "src/layouts/MainLayout.astro": "05447c10aab30e80",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
     "src/pages/index.astro": "2f7ec904a69330c1",
-    "src/styles/generated/framework.css": "50d00b795d5ba616",
-    "src/styles/generated/templates/tpl-mxer7mgu-1.css": "cd50690594e3a87a"
+    "src/styles/generated/framework.css": "f43924b51d76b3a4",
+    "src/styles/generated/templates/tpl-mxer7mgu-1.css": "ec0ca97b221b6b1a"
   }
 }

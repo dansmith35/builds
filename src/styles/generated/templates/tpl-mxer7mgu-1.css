@@ -54,7 +54,8 @@
 }
 
 .site-nav__wrapper {
-  background: oklch(32.1% 0 0); max-inline-size: 100%;
+  background: oklch(32.1% 0 0);
+  max-inline-size: 100%;
 }
 
 .nav__dropdown {
@@ -94,4 +95,19 @@
 
 .footer {
   padding-block: 0px;
+}
+
+.main-nav {
+  padding-block: 0px;
+  padding-inline: 0px;
+  gap: 0;
+}
+
+.main-site__nav {
+  block-size: 54px;
+  background: oklch(32.1% 0 0);
+  color: white;
+  align-self: center;
+  justify-content: center;
+  align-items: center;
 }
