@@ -580,3 +580,8 @@
     }
   }
 }
+
+.map-section {
+  padding-block-start: 20px;
+  padding-block-end: 0px;
+}

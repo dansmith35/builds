@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/PlainBase.astro';
 import MainLayout from '../layouts/MainLayout.astro';
+import Filter from '../components/Filter.astro';
 import SiterealImage from '../components/sitereal/Image.astro';
 import '../styles/generated/framework.css';
 import '../styles/generated/global.css';
@@ -23,7 +24,7 @@ let cemeteriesEntries: Record<string, any>[] = [...(await cemeteries())];
         <h1 class="page-title" builder-data-element="heading">Family Gallery</h1>
       </div>
     </section>
-    <section builder-data-element="section">
+    <section class="map-section" builder-data-element="section">
       <div class="maps-wrapper" builder-data-element="container">
         <div class="map-container" builder-data-element="div">
           <div class="map__map-adress-wrapper" builder-data-element="div">
@@ -45,8 +46,9 @@ let cemeteriesEntries: Record<string, any>[] = [...(await cemeteries())];
         </div>
       </div>
     </section>
-    <section builder-data-element="section">
-      <div builder-data-element="container">
+    <section class="filter-section" builder-data-element="section">
+      <div builder-data-element="container"></div>
+      <Filter>
         <div class="gallery-item-one gallery__grid--five gallery-panel" builder-data-element="div">
           {cemeteriesEntries.map((item) => (
             <li class="gallery-item__wrapper" builder-data-element="div">
@@ -71,7 +73,7 @@ let cemeteriesEntries: Record<string, any>[] = [...(await cemeteries())];
             </button>
           </div>
         </div>
-      </div>
+      </Filter>
     </section>
   </MainLayout>
   <LeafletMapsFooterSnippet />
