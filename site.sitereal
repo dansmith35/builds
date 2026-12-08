@@ -440,7 +440,7 @@
       "rules": [
         {
           "selector": ".categories__card",
-          "css": "will-change: transform;\nmax-inline-size: 95%;\ndisplay: grid;\npadding-block-end: 50px;\npadding-inline-start: 20px;\npadding-inline-end: 20px;\ngap: 0px;\n@media (width >= 481px) {\n  grid-template-columns: var(--grid-1-3);\n  gap: calc(var(--grid-gap) / 2);\n  flex-grow: 1;\n}\n/* Begin Clickable Parent - Ensure this is placed on the clickable parent element. */\nposition: relative;\n/* Configure your selector if you have more than one link */\na::after {\n  content: '';\n  position: absolute;\n  inset: 0;\n  z-index: 10;\n}\n/* End Clickable Parent */"
+          "css": "will-change: transform;\nmax-inline-size: 95%;\ndisplay: grid;\npadding-block-end: 50px;\npadding-inline-start: 20px;\npadding-inline-end: 20px;\ngap: 0px;\n& a:link {\n  color: var(--site-global-links);\n}\n& a:link:hover {\n  color: var(--site-global-hover-linkss);\n}\n@media (width >= 481px) {\n  grid-template-columns: var(--grid-1-3);\n  gap: calc(var(--grid-gap) / 2);\n  flex-grow: 1;\n}\n/* Begin Clickable Parent - Ensure this is placed on the clickable parent element. */\nposition: relative;\n/* Configure your selector if you have more than one link */\na::after {\n  content: '';\n  position: absolute;\n  inset: 0;\n  z-index: 10;\n}\n/* End Clickable Parent */"
         },
         {
           "selector": ".categories__card--newest",
@@ -512,7 +512,7 @@
         },
         {
           "selector": ".categories__card--oldies",
-          "css": "display: flex;\njustify-content: center;\nalign-content: start;\npadding: 10px;\nborder: 2px solid;\nborder-color: var(--site-global-text-color);\n;\nborder-radius: 10px;\nposition: relative;\n& .categories__date-cat-item {\n  flex-wrap: wrap;\n}\n&:hover {\n  transform: scale(0.98);\n}\n/* Begin Clickable Parent - Ensure this is placed on the clickable parent element. */\nposition: relative;\n/* Configure your selector if you have more than one link */\na::after {\n  content: '';\n  position: absolute;\n  inset: 0;\n  z-index: 10;\n}\n/* End Clickable Parent */"
+          "css": "display: flex;\njustify-content: center;\nalign-content: start;\npadding: 10px;\nborder: 2px solid;\nborder-color: var(--site-global-text-color);\n;\nborder-radius: 10px;\nposition: relative;\n& a:link {\n  color: var(--site-global-links);\n}\n& a:link:hover {\n  color: var(--site-global-hover-linkss);\n}\n& .categories__date-cat-item {\n  flex-wrap: wrap;\n}\n&:hover {\n  transform: scale(0.98);\n}\n/* Begin Clickable Parent - Ensure this is placed on the clickable parent element. */\nposition: relative;\n/* Configure your selector if you have more than one link */\na::after {\n  content: '';\n  position: absolute;\n  inset: 0;\n  z-index: 10;\n}\n/* End Clickable Parent */"
         },
         {
           "selector": ".gallery__grid--oldies",
@@ -2587,7 +2587,7 @@
     "src/pages/news/quebec-2026.astro": "2d5693e982d9cbd4",
     "src/pages/news/theodores-college-graduation.astro": "1c75be7f5e4526dc",
     "src/styles/generated/framework.css": "063654d7a7897440",
-    "src/styles/generated/global.css": "068374066b3af13f",
+    "src/styles/generated/global.css": "7aa54d9631b740a3",
     "src/styles/generated/templates/tpl-mxer7mgu-1.css": "ec0ca97b221b6b1a"
   }
 }
