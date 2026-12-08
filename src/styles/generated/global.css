@@ -549,3 +549,34 @@
 .news__description--wo {
   padding-block-end: calc(var(--container-spacing) / 4);
 }
+
+.maps-wrapper {
+  /* Center All */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  /* End Center All */
+}
+
+.map-box {
+  width: 340px;
+  height: 400px;
+  border: 1px solid #ccc;
+}
+
+.map-container {
+  max-inline-size: 800px;
+  display: grid;
+  gap: 10px;
+  & .map__map-adress-wrapper:first-child {
+    padding-bottom: 30px;
+  }
+  @media (width >= 730px) {
+    grid-template-columns: 1fr 1fr;
+    & .map__map-adress-wrapper:first-child {
+      padding-bottom: 0px;
+    }
+  }
+}
