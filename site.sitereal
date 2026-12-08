@@ -1378,7 +1378,70 @@
     "collections": [],
     "taxonomies": []
   },
-  "sources": [],
+  "sources": [
+    {
+      "id": "srcq9q0b7y",
+      "name": "News",
+      "slug": "news",
+      "kind": "file",
+      "url": "",
+      "file": "src/data/news.json",
+      "fields": [
+        {
+          "key": "id",
+          "type": "text"
+        },
+        {
+          "key": "slug",
+          "type": "text"
+        },
+        {
+          "key": "title",
+          "type": "text"
+        },
+        {
+          "key": "excerpt",
+          "type": "text"
+        },
+        {
+          "key": "permalink",
+          "type": "url"
+        },
+        {
+          "key": "featured_image",
+          "type": "image"
+        },
+        {
+          "key": "date",
+          "type": "date"
+        },
+        {
+          "key": "year",
+          "type": "text"
+        },
+        {
+          "key": "date_text",
+          "type": "text"
+        },
+        {
+          "key": "author",
+          "type": "text"
+        },
+        {
+          "key": "people",
+          "type": "list"
+        },
+        {
+          "key": "places",
+          "type": "list"
+        },
+        {
+          "key": "tags",
+          "type": "list"
+        }
+      ]
+    }
+  ],
   "media": {
     "collections": [
       {
@@ -1443,9 +1506,129 @@
     }
   },
   "pages": {
+    "cemeteries": {
+      "route": "cemeteries",
+      "title": "Cemeteries",
+      "root": [],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ]
+    },
+    "gallery": {
+      "route": "gallery",
+      "title": "Gallery",
+      "root": [],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ]
+    },
     "index": {
       "route": "index",
       "title": "Home",
+      "root": [],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ]
+    },
+    "news/beat-the-heat": {
+      "route": "news/beat-the-heat",
+      "title": "Beat the Heat",
+      "root": [],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ]
+    },
+    "news/christmas-gather": {
+      "route": "news/christmas-gather",
+      "title": "Christmas Gather",
+      "root": [],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ]
+    },
+    "news/christmas-hike-plus": {
+      "route": "news/christmas-hike-plus",
+      "title": "Christmas Hike Plus",
+      "root": [],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ]
+    },
+    "news/family-get-together": {
+      "route": "news/family-get-together",
+      "title": "Family Get Together",
+      "root": [],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ]
+    },
+    "news/may-walk-in-arrowhead-park": {
+      "route": "news/may-walk-in-arrowhead-park",
+      "title": "May Walk in Arrowhead Park",
+      "root": [],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ]
+    },
+    "news/prince-edward-island": {
+      "route": "news/prince-edward-island",
+      "title": "Prince Edward Island",
+      "root": [],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ]
+    },
+    "news/quebec-2026": {
+      "route": "news/quebec-2026",
+      "title": "Quebec 2026",
+      "root": [],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ]
+    },
+    "news/theodores-college-graduation": {
+      "route": "news/theodores-college-graduation",
+      "title": "Theodore's College Graduation",
       "root": [],
       "stylesheets": [
         {
@@ -1460,9 +1643,20 @@
     "public/scripts/nav.js": "a72c00765ce02ef4",
     "src/components/SchemeSwitch.astro": "03f03b46c99640aa",
     "src/components/ScrollToTop.astro": "0dd412fcf2201c7c",
+    "src/data/sources/news.js": "8afa465aede6f82b",
     "src/layouts/MainLayout.astro": "05447c10aab30e80",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
+    "src/pages/cemeteries.astro": "109bf595adee37da",
+    "src/pages/gallery.astro": "5bf5a58cb3d7f3fd",
     "src/pages/index.astro": "2f7ec904a69330c1",
+    "src/pages/news/beat-the-heat.astro": "43316bc7750c6506",
+    "src/pages/news/christmas-gather.astro": "9d49ef9d50f50c86",
+    "src/pages/news/christmas-hike-plus.astro": "3f57be84b6ccffa4",
+    "src/pages/news/family-get-together.astro": "601fa8bc3ee88707",
+    "src/pages/news/may-walk-in-arrowhead-park.astro": "42487ee1567f4b29",
+    "src/pages/news/prince-edward-island.astro": "bbae0f78dfa2a1cb",
+    "src/pages/news/quebec-2026.astro": "801568b4b8adaad5",
+    "src/pages/news/theodores-college-graduation.astro": "bf1449918085b7cc",
     "src/styles/generated/framework.css": "b7dec5be31c0c676",
     "src/styles/generated/templates/tpl-mxer7mgu-1.css": "ec0ca97b221b6b1a"
   }
