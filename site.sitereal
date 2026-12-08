@@ -561,6 +561,14 @@
         {
           "selector": ".filter-section",
           "css": "padding-block-start: 0px;"
+        },
+        {
+          "selector": ".gallery-item",
+          "css": "position: relative;\ninline-size: 100%;"
+        },
+        {
+          "selector": ".gallery-item__media",
+          "css": "inset: 0;\nwidth: 100%;\nheight: 100%;\nobject-fit: cover;\noverflow: hidden;\nobject-position: 50% 50%;"
         }
       ]
     }
@@ -2281,7 +2289,9 @@
                                   "id": "figure-mxf108zw-4818",
                                   "tag": "figure",
                                   "attrs": {
-                                    "builder-data-element": "figure"
+                                    "builder-data-element": "figure",
+                                    "data-videolink": "{item.videoLink}",
+                                    "data-ytubelink": "{item.ytLink}"
                                   },
                                   "children": [
                                     {
@@ -2289,12 +2299,20 @@
                                       "tag": "img",
                                       "attrs": {
                                         "builder-data-element": "image",
-                                        "src": "/placeholder.svg",
-                                        "alt": "",
+                                        "src": "{item.permalink}",
+                                        "alt": "{item.image_alt}",
                                         "data-image-widths": "auto",
-                                        "sizes": "100vw"
-                                      }
+                                        "sizes": "100vw",
+                                        "data-description": "{item.description}",
+                                        "data-crux": "{item.crux}"
+                                      },
+                                      "classes": [
+                                        "gallery-item__media"
+                                      ]
                                     }
+                                  ],
+                                  "classes": [
+                                    "gallery-item"
                                   ]
                                 }
                               ],
@@ -5554,7 +5572,7 @@
     "src/layouts/MainLayout.astro": "05447c10aab30e80",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
     "src/pages/cemeteries.astro": "aaa3f8c141d11397",
-    "src/pages/gallery.astro": "7314c9eaa5b7d6f9",
+    "src/pages/gallery.astro": "31098b3d5e71294f",
     "src/pages/index.astro": "7e6b29d9def3644d",
     "src/pages/news/beat-the-heat.astro": "77664015034f08fd",
     "src/pages/news/christmas-gather.astro": "9d65116abb26bafa",
@@ -5565,7 +5583,7 @@
     "src/pages/news/quebec-2026.astro": "2d5693e982d9cbd4",
     "src/pages/news/theodores-college-graduation.astro": "1c75be7f5e4526dc",
     "src/styles/generated/framework.css": "af166c848ab7db89",
-    "src/styles/generated/global.css": "c85c68bddda1d3d9",
+    "src/styles/generated/global.css": "f4fe32df5c151a3b",
     "src/styles/generated/templates/tpl-mxer7mgu-1.css": "ec0ca97b221b6b1a"
   }
 }

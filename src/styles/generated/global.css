@@ -500,3 +500,17 @@
 .filter-section {
   padding-block-start: 0px;
 }
+
+.gallery-item {
+  position: relative;
+  inline-size: 100%;
+}
+
+.gallery-item__media {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  overflow: hidden;
+  object-position: 50% 50%;
+}
