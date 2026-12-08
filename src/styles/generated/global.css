@@ -9,11 +9,11 @@
   padding-inline-start: 20px;
   padding-inline-end: 20px;
   gap: 0px;
-  & a:link {
+  & a:link, & a:visited {
     color: var(--site-global-links);
   }
-  & a:link:hover {
-    color: var(--site-global-hover-linkss);
+  a:hover {
+    color: var(--site-global-hover-links);
   }
   @media (width >= 481px) {
     grid-template-columns: var(--grid-1-3);
@@ -221,11 +221,11 @@
   ;
   border-radius: 10px;
   position: relative;
-  & a:link {
+  & a:link, & a:visited {
     color: var(--site-global-links);
   }
-  & a:link:hover {
-    color: var(--site-global-hover-linkss);
+  a:hover {
+    color: var(--site-global-hover-links);
   }
   & .categories__date-cat-item {
     flex-wrap: wrap;
