@@ -568,7 +568,7 @@
         },
         {
           "selector": ".gallery-item__media",
-          "css": "inset: 0;\nwidth: 100%;\nheight: 100%;\nobject-fit: cover;\noverflow: hidden;\nobject-position: 50% 50%;"
+          "css": "inset: 0;\nwidth: 100%;\nheight: 100%;\nobject-fit: cover;\noverflow: hidden;\nobject-position: 50% 50%;\n&[data-crux=\"top\"] {\n  object-position: 50% 0%;\n}\n&[data-crux=\"bottom\"] {\n  object-position: 50% 100%;\n}\n&[data-crux=\"left\"] {\n  object-position: 0% 50%;\n}\n&[data-crux=\"right\"] {\n  object-position: 100% 50%;\n}"
         }
       ]
     }
@@ -2279,14 +2279,14 @@
                           },
                           "children": [
                             {
-                              "id": "div-mxf14qfa-5825",
+                              "id": "li-mxf1vvbs-8513",
                               "tag": "li",
                               "attrs": {
                                 "builder-data-element": "div"
                               },
                               "children": [
                                 {
-                                  "id": "figure-mxf108zw-4818",
+                                  "id": "figure-mxf1vvbs-8514",
                                   "tag": "figure",
                                   "attrs": {
                                     "builder-data-element": "figure",
@@ -2295,7 +2295,7 @@
                                   },
                                   "children": [
                                     {
-                                      "id": "img-mxf108zw-4819",
+                                      "id": "img-mxf1vvbs-8515",
                                       "tag": "img",
                                       "attrs": {
                                         "builder-data-element": "image",
@@ -2318,7 +2318,8 @@
                               ],
                               "classes": [
                                 "gallery-item__wrapper"
-                              ]
+                              ],
+                              "name": "Gallery List Item"
                             }
                           ],
                           "loop": {
@@ -2516,24 +2517,47 @@
                               },
                               "children": [
                                 {
-                                  "id": "figure-mxf108zw-4835",
-                                  "tag": "figure",
+                                  "id": "li-mxf1wtiz-8636",
+                                  "tag": "li",
                                   "attrs": {
-                                    "builder-data-element": "figure"
+                                    "builder-data-element": "div"
                                   },
                                   "children": [
                                     {
-                                      "id": "img-mxf108zw-4836",
-                                      "tag": "img",
+                                      "id": "figure-mxf1wtiz-8637",
+                                      "tag": "figure",
                                       "attrs": {
-                                        "builder-data-element": "image",
-                                        "src": "/placeholder.svg",
-                                        "alt": "",
-                                        "data-image-widths": "auto",
-                                        "sizes": "100vw"
-                                      }
+                                        "builder-data-element": "figure",
+                                        "data-videolink": "{item.videoLink}",
+                                        "data-ytubelink": "{item.ytLink}"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "img-mxf1wtiz-8638",
+                                          "tag": "img",
+                                          "attrs": {
+                                            "builder-data-element": "image",
+                                            "src": "{item.permalink}",
+                                            "alt": "{item.image_alt}",
+                                            "data-image-widths": "auto",
+                                            "sizes": "100vw",
+                                            "data-description": "{item.description}",
+                                            "data-crux": "{item.crux}"
+                                          },
+                                          "classes": [
+                                            "gallery-item__media"
+                                          ]
+                                        }
+                                      ],
+                                      "classes": [
+                                        "gallery-item"
+                                      ]
                                     }
-                                  ]
+                                  ],
+                                  "classes": [
+                                    "gallery-item__wrapper"
+                                  ],
+                                  "name": "Gallery List Item"
                                 }
                               ],
                               "cond": {
@@ -2736,24 +2760,47 @@
                               },
                               "children": [
                                 {
-                                  "id": "figure-mxf108zw-4852",
-                                  "tag": "figure",
+                                  "id": "li-mxf1x9fb-8743",
+                                  "tag": "li",
                                   "attrs": {
-                                    "builder-data-element": "figure"
+                                    "builder-data-element": "div"
                                   },
                                   "children": [
                                     {
-                                      "id": "img-mxf108zw-4853",
-                                      "tag": "img",
+                                      "id": "figure-mxf1x9fb-8744",
+                                      "tag": "figure",
                                       "attrs": {
-                                        "builder-data-element": "image",
-                                        "src": "/placeholder.svg",
-                                        "alt": "",
-                                        "data-image-widths": "auto",
-                                        "sizes": "100vw"
-                                      }
+                                        "builder-data-element": "figure",
+                                        "data-videolink": "{item.videoLink}",
+                                        "data-ytubelink": "{item.ytLink}"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "img-mxf1x9fb-8745",
+                                          "tag": "img",
+                                          "attrs": {
+                                            "builder-data-element": "image",
+                                            "src": "{item.permalink}",
+                                            "alt": "{item.image_alt}",
+                                            "data-image-widths": "auto",
+                                            "sizes": "100vw",
+                                            "data-description": "{item.description}",
+                                            "data-crux": "{item.crux}"
+                                          },
+                                          "classes": [
+                                            "gallery-item__media"
+                                          ]
+                                        }
+                                      ],
+                                      "classes": [
+                                        "gallery-item"
+                                      ]
                                     }
-                                  ]
+                                  ],
+                                  "classes": [
+                                    "gallery-item__wrapper"
+                                  ],
+                                  "name": "Gallery List Item"
                                 }
                               ],
                               "cond": {
@@ -2956,24 +3003,47 @@
                               },
                               "children": [
                                 {
-                                  "id": "figure-mxf108zw-4869",
-                                  "tag": "figure",
+                                  "id": "li-mxf1yo0j-8882",
+                                  "tag": "li",
                                   "attrs": {
-                                    "builder-data-element": "figure"
+                                    "builder-data-element": "div"
                                   },
                                   "children": [
                                     {
-                                      "id": "img-mxf108zw-4870",
-                                      "tag": "img",
+                                      "id": "figure-mxf1yo0j-8883",
+                                      "tag": "figure",
                                       "attrs": {
-                                        "builder-data-element": "image",
-                                        "src": "/placeholder.svg",
-                                        "alt": "",
-                                        "data-image-widths": "auto",
-                                        "sizes": "100vw"
-                                      }
+                                        "builder-data-element": "figure",
+                                        "data-videolink": "{item.videoLink}",
+                                        "data-ytubelink": "{item.ytLink}"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "img-mxf1yo0j-8884",
+                                          "tag": "img",
+                                          "attrs": {
+                                            "builder-data-element": "image",
+                                            "src": "{item.permalink}",
+                                            "alt": "{item.image_alt}",
+                                            "data-image-widths": "auto",
+                                            "sizes": "100vw",
+                                            "data-description": "{item.description}",
+                                            "data-crux": "{item.crux}"
+                                          },
+                                          "classes": [
+                                            "gallery-item__media"
+                                          ]
+                                        }
+                                      ],
+                                      "classes": [
+                                        "gallery-item"
+                                      ]
                                     }
-                                  ]
+                                  ],
+                                  "classes": [
+                                    "gallery-item__wrapper"
+                                  ],
+                                  "name": "Gallery List Item"
                                 }
                               ],
                               "cond": {
@@ -3176,24 +3246,47 @@
                               },
                               "children": [
                                 {
-                                  "id": "figure-mxf108zw-4886",
-                                  "tag": "figure",
+                                  "id": "li-mxf1yy4k-8981",
+                                  "tag": "li",
                                   "attrs": {
-                                    "builder-data-element": "figure"
+                                    "builder-data-element": "div"
                                   },
                                   "children": [
                                     {
-                                      "id": "img-mxf108zw-4887",
-                                      "tag": "img",
+                                      "id": "figure-mxf1yy4k-8982",
+                                      "tag": "figure",
                                       "attrs": {
-                                        "builder-data-element": "image",
-                                        "src": "/placeholder.svg",
-                                        "alt": "",
-                                        "data-image-widths": "auto",
-                                        "sizes": "100vw"
-                                      }
+                                        "builder-data-element": "figure",
+                                        "data-videolink": "{item.videoLink}",
+                                        "data-ytubelink": "{item.ytLink}"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "img-mxf1yy4k-8983",
+                                          "tag": "img",
+                                          "attrs": {
+                                            "builder-data-element": "image",
+                                            "src": "{item.permalink}",
+                                            "alt": "{item.image_alt}",
+                                            "data-image-widths": "auto",
+                                            "sizes": "100vw",
+                                            "data-description": "{item.description}",
+                                            "data-crux": "{item.crux}"
+                                          },
+                                          "classes": [
+                                            "gallery-item__media"
+                                          ]
+                                        }
+                                      ],
+                                      "classes": [
+                                        "gallery-item"
+                                      ]
                                     }
-                                  ]
+                                  ],
+                                  "classes": [
+                                    "gallery-item__wrapper"
+                                  ],
+                                  "name": "Gallery List Item"
                                 }
                               ],
                               "cond": {
@@ -3396,24 +3489,47 @@
                               },
                               "children": [
                                 {
-                                  "id": "figure-mxf108zx-4903",
-                                  "tag": "figure",
+                                  "id": "li-mxf1z6lk-9088",
+                                  "tag": "li",
                                   "attrs": {
-                                    "builder-data-element": "figure"
+                                    "builder-data-element": "div"
                                   },
                                   "children": [
                                     {
-                                      "id": "img-mxf108zx-4904",
-                                      "tag": "img",
+                                      "id": "figure-mxf1z6lk-9089",
+                                      "tag": "figure",
                                       "attrs": {
-                                        "builder-data-element": "image",
-                                        "src": "/placeholder.svg",
-                                        "alt": "",
-                                        "data-image-widths": "auto",
-                                        "sizes": "100vw"
-                                      }
+                                        "builder-data-element": "figure",
+                                        "data-videolink": "{item.videoLink}",
+                                        "data-ytubelink": "{item.ytLink}"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "img-mxf1z6lk-9090",
+                                          "tag": "img",
+                                          "attrs": {
+                                            "builder-data-element": "image",
+                                            "src": "{item.permalink}",
+                                            "alt": "{item.image_alt}",
+                                            "data-image-widths": "auto",
+                                            "sizes": "100vw",
+                                            "data-description": "{item.description}",
+                                            "data-crux": "{item.crux}"
+                                          },
+                                          "classes": [
+                                            "gallery-item__media"
+                                          ]
+                                        }
+                                      ],
+                                      "classes": [
+                                        "gallery-item"
+                                      ]
                                     }
-                                  ]
+                                  ],
+                                  "classes": [
+                                    "gallery-item__wrapper"
+                                  ],
+                                  "name": "Gallery List Item"
                                 }
                               ],
                               "cond": {
@@ -3616,24 +3732,47 @@
                               },
                               "children": [
                                 {
-                                  "id": "figure-mxf108zx-4920",
-                                  "tag": "figure",
+                                  "id": "li-mxf1zeb1-9187",
+                                  "tag": "li",
                                   "attrs": {
-                                    "builder-data-element": "figure"
+                                    "builder-data-element": "div"
                                   },
                                   "children": [
                                     {
-                                      "id": "img-mxf108zx-4921",
-                                      "tag": "img",
+                                      "id": "figure-mxf1zeb1-9188",
+                                      "tag": "figure",
                                       "attrs": {
-                                        "builder-data-element": "image",
-                                        "src": "/placeholder.svg",
-                                        "alt": "",
-                                        "data-image-widths": "auto",
-                                        "sizes": "100vw"
-                                      }
+                                        "builder-data-element": "figure",
+                                        "data-videolink": "{item.videoLink}",
+                                        "data-ytubelink": "{item.ytLink}"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "img-mxf1zeb1-9189",
+                                          "tag": "img",
+                                          "attrs": {
+                                            "builder-data-element": "image",
+                                            "src": "{item.permalink}",
+                                            "alt": "{item.image_alt}",
+                                            "data-image-widths": "auto",
+                                            "sizes": "100vw",
+                                            "data-description": "{item.description}",
+                                            "data-crux": "{item.crux}"
+                                          },
+                                          "classes": [
+                                            "gallery-item__media"
+                                          ]
+                                        }
+                                      ],
+                                      "classes": [
+                                        "gallery-item"
+                                      ]
                                     }
-                                  ]
+                                  ],
+                                  "classes": [
+                                    "gallery-item__wrapper"
+                                  ],
+                                  "name": "Gallery List Item"
                                 }
                               ],
                               "cond": {
@@ -3836,24 +3975,47 @@
                               },
                               "children": [
                                 {
-                                  "id": "figure-mxf108zx-4937",
-                                  "tag": "figure",
+                                  "id": "li-mxf1zlxn-9294",
+                                  "tag": "li",
                                   "attrs": {
-                                    "builder-data-element": "figure"
+                                    "builder-data-element": "div"
                                   },
                                   "children": [
                                     {
-                                      "id": "img-mxf108zx-4938",
-                                      "tag": "img",
+                                      "id": "figure-mxf1zlxn-9295",
+                                      "tag": "figure",
                                       "attrs": {
-                                        "builder-data-element": "image",
-                                        "src": "/placeholder.svg",
-                                        "alt": "",
-                                        "data-image-widths": "auto",
-                                        "sizes": "100vw"
-                                      }
+                                        "builder-data-element": "figure",
+                                        "data-videolink": "{item.videoLink}",
+                                        "data-ytubelink": "{item.ytLink}"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "img-mxf1zlxn-9296",
+                                          "tag": "img",
+                                          "attrs": {
+                                            "builder-data-element": "image",
+                                            "src": "{item.permalink}",
+                                            "alt": "{item.image_alt}",
+                                            "data-image-widths": "auto",
+                                            "sizes": "100vw",
+                                            "data-description": "{item.description}",
+                                            "data-crux": "{item.crux}"
+                                          },
+                                          "classes": [
+                                            "gallery-item__media"
+                                          ]
+                                        }
+                                      ],
+                                      "classes": [
+                                        "gallery-item"
+                                      ]
                                     }
-                                  ]
+                                  ],
+                                  "classes": [
+                                    "gallery-item__wrapper"
+                                  ],
+                                  "name": "Gallery List Item"
                                 }
                               ],
                               "cond": {
@@ -4056,24 +4218,47 @@
                               },
                               "children": [
                                 {
-                                  "id": "figure-mxf108zx-4954",
-                                  "tag": "figure",
+                                  "id": "li-mxf1zv7s-9409",
+                                  "tag": "li",
                                   "attrs": {
-                                    "builder-data-element": "figure"
+                                    "builder-data-element": "div"
                                   },
                                   "children": [
                                     {
-                                      "id": "img-mxf108zx-4955",
-                                      "tag": "img",
+                                      "id": "figure-mxf1zv7s-9410",
+                                      "tag": "figure",
                                       "attrs": {
-                                        "builder-data-element": "image",
-                                        "src": "/placeholder.svg",
-                                        "alt": "",
-                                        "data-image-widths": "auto",
-                                        "sizes": "100vw"
-                                      }
+                                        "builder-data-element": "figure",
+                                        "data-videolink": "{item.videoLink}",
+                                        "data-ytubelink": "{item.ytLink}"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "img-mxf1zv7s-9411",
+                                          "tag": "img",
+                                          "attrs": {
+                                            "builder-data-element": "image",
+                                            "src": "{item.permalink}",
+                                            "alt": "{item.image_alt}",
+                                            "data-image-widths": "auto",
+                                            "sizes": "100vw",
+                                            "data-description": "{item.description}",
+                                            "data-crux": "{item.crux}"
+                                          },
+                                          "classes": [
+                                            "gallery-item__media"
+                                          ]
+                                        }
+                                      ],
+                                      "classes": [
+                                        "gallery-item"
+                                      ]
                                     }
-                                  ]
+                                  ],
+                                  "classes": [
+                                    "gallery-item__wrapper"
+                                  ],
+                                  "name": "Gallery List Item"
                                 }
                               ],
                               "cond": {
@@ -4276,24 +4461,47 @@
                               },
                               "children": [
                                 {
-                                  "id": "figure-mxf108zx-4971",
-                                  "tag": "figure",
+                                  "id": "li-mxf202lf-9516",
+                                  "tag": "li",
                                   "attrs": {
-                                    "builder-data-element": "figure"
+                                    "builder-data-element": "div"
                                   },
                                   "children": [
                                     {
-                                      "id": "img-mxf108zx-4972",
-                                      "tag": "img",
+                                      "id": "figure-mxf202lf-9517",
+                                      "tag": "figure",
                                       "attrs": {
-                                        "builder-data-element": "image",
-                                        "src": "/placeholder.svg",
-                                        "alt": "",
-                                        "data-image-widths": "auto",
-                                        "sizes": "100vw"
-                                      }
+                                        "builder-data-element": "figure",
+                                        "data-videolink": "{item.videoLink}",
+                                        "data-ytubelink": "{item.ytLink}"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "img-mxf202lf-9518",
+                                          "tag": "img",
+                                          "attrs": {
+                                            "builder-data-element": "image",
+                                            "src": "{item.permalink}",
+                                            "alt": "{item.image_alt}",
+                                            "data-image-widths": "auto",
+                                            "sizes": "100vw",
+                                            "data-description": "{item.description}",
+                                            "data-crux": "{item.crux}"
+                                          },
+                                          "classes": [
+                                            "gallery-item__media"
+                                          ]
+                                        }
+                                      ],
+                                      "classes": [
+                                        "gallery-item"
+                                      ]
                                     }
-                                  ]
+                                  ],
+                                  "classes": [
+                                    "gallery-item__wrapper"
+                                  ],
+                                  "name": "Gallery List Item"
                                 }
                               ],
                               "cond": {
@@ -4496,24 +4704,47 @@
                               },
                               "children": [
                                 {
-                                  "id": "figure-mxf108zx-4988",
-                                  "tag": "figure",
+                                  "id": "li-mxf20bnr-9623",
+                                  "tag": "li",
                                   "attrs": {
-                                    "builder-data-element": "figure"
+                                    "builder-data-element": "div"
                                   },
                                   "children": [
                                     {
-                                      "id": "img-mxf108zx-4989",
-                                      "tag": "img",
+                                      "id": "figure-mxf20bnr-9624",
+                                      "tag": "figure",
                                       "attrs": {
-                                        "builder-data-element": "image",
-                                        "src": "/placeholder.svg",
-                                        "alt": "",
-                                        "data-image-widths": "auto",
-                                        "sizes": "100vw"
-                                      }
+                                        "builder-data-element": "figure",
+                                        "data-videolink": "{item.videoLink}",
+                                        "data-ytubelink": "{item.ytLink}"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "img-mxf20bnr-9625",
+                                          "tag": "img",
+                                          "attrs": {
+                                            "builder-data-element": "image",
+                                            "src": "{item.permalink}",
+                                            "alt": "{item.image_alt}",
+                                            "data-image-widths": "auto",
+                                            "sizes": "100vw",
+                                            "data-description": "{item.description}",
+                                            "data-crux": "{item.crux}"
+                                          },
+                                          "classes": [
+                                            "gallery-item__media"
+                                          ]
+                                        }
+                                      ],
+                                      "classes": [
+                                        "gallery-item"
+                                      ]
                                     }
-                                  ]
+                                  ],
+                                  "classes": [
+                                    "gallery-item__wrapper"
+                                  ],
+                                  "name": "Gallery List Item"
                                 }
                               ],
                               "cond": {
@@ -5572,7 +5803,7 @@
     "src/layouts/MainLayout.astro": "05447c10aab30e80",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
     "src/pages/cemeteries.astro": "aaa3f8c141d11397",
-    "src/pages/gallery.astro": "31098b3d5e71294f",
+    "src/pages/gallery.astro": "e0e3d95ca05ea373",
     "src/pages/index.astro": "7e6b29d9def3644d",
     "src/pages/news/beat-the-heat.astro": "77664015034f08fd",
     "src/pages/news/christmas-gather.astro": "9d65116abb26bafa",
@@ -5583,7 +5814,7 @@
     "src/pages/news/quebec-2026.astro": "2d5693e982d9cbd4",
     "src/pages/news/theodores-college-graduation.astro": "1c75be7f5e4526dc",
     "src/styles/generated/framework.css": "af166c848ab7db89",
-    "src/styles/generated/global.css": "f4fe32df5c151a3b",
+    "src/styles/generated/global.css": "5531a5fdd418a381",
     "src/styles/generated/templates/tpl-mxer7mgu-1.css": "ec0ca97b221b6b1a"
   }
 }

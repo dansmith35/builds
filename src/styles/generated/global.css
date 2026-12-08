@@ -513,4 +513,16 @@
   object-fit: cover;
   overflow: hidden;
   object-position: 50% 50%;
+  &[data-crux="top"] {
+    object-position: 50% 0%;
+  }
+  &[data-crux="bottom"] {
+    object-position: 50% 100%;
+  }
+  &[data-crux="left"] {
+    object-position: 0% 50%;
+  }
+  &[data-crux="right"] {
+    object-position: 100% 50%;
+  }
 }

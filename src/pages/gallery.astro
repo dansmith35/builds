@@ -67,9 +67,11 @@ let galleryfavourites11Entries: Record<string, any>[] = [...(await galleryFavour
               <>
                 {(item.people.includes('benji')) && (
                   <>
-                    <figure builder-data-element="figure">
-                      <img builder-data-element="image" src="/placeholder.svg" alt="" sizes="100vw" />
-                    </figure>
+                    <li class="gallery-item__wrapper" builder-data-element="div">
+                      <figure class="gallery-item" builder-data-element="figure" data-videolink={item.videoLink} data-ytubelink={item.ytLink}>
+                        <SiterealImage src={item.permalink} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={item?.permalink_resolution} remoteSrcset={item?.permalink_srcset || undefined} remoteWidth={item?.permalink_width || undefined} remoteHeight={item?.permalink_height || undefined} class="gallery-item__media" builder-data-element="image" alt={item.image_alt} sizes="100vw" data-description={item.description} data-crux={item.crux} style={item?.permalink_focus ? `object-position: ${item?.permalink_focus}` : undefined} />
+                      </figure>
+                    </li>
                   </>
                 )}
               </>
@@ -97,9 +99,11 @@ let galleryfavourites11Entries: Record<string, any>[] = [...(await galleryFavour
               <>
                 {(item.people.includes('cora')) && (
                   <>
-                    <figure builder-data-element="figure">
-                      <img builder-data-element="image" src="/placeholder.svg" alt="" sizes="100vw" />
-                    </figure>
+                    <li class="gallery-item__wrapper" builder-data-element="div">
+                      <figure class="gallery-item" builder-data-element="figure" data-videolink={item.videoLink} data-ytubelink={item.ytLink}>
+                        <SiterealImage src={item.permalink} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={item?.permalink_resolution} remoteSrcset={item?.permalink_srcset || undefined} remoteWidth={item?.permalink_width || undefined} remoteHeight={item?.permalink_height || undefined} class="gallery-item__media" builder-data-element="image" alt={item.image_alt} sizes="100vw" data-description={item.description} data-crux={item.crux} style={item?.permalink_focus ? `object-position: ${item?.permalink_focus}` : undefined} />
+                      </figure>
+                    </li>
                   </>
                 )}
               </>
@@ -127,9 +131,11 @@ let galleryfavourites11Entries: Record<string, any>[] = [...(await galleryFavour
               <>
                 {(item.people.includes('dan')) && (
                   <>
-                    <figure builder-data-element="figure">
-                      <img builder-data-element="image" src="/placeholder.svg" alt="" sizes="100vw" />
-                    </figure>
+                    <li class="gallery-item__wrapper" builder-data-element="div">
+                      <figure class="gallery-item" builder-data-element="figure" data-videolink={item.videoLink} data-ytubelink={item.ytLink}>
+                        <SiterealImage src={item.permalink} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={item?.permalink_resolution} remoteSrcset={item?.permalink_srcset || undefined} remoteWidth={item?.permalink_width || undefined} remoteHeight={item?.permalink_height || undefined} class="gallery-item__media" builder-data-element="image" alt={item.image_alt} sizes="100vw" data-description={item.description} data-crux={item.crux} style={item?.permalink_focus ? `object-position: ${item?.permalink_focus}` : undefined} />
+                      </figure>
+                    </li>
                   </>
                 )}
               </>
@@ -157,9 +163,11 @@ let galleryfavourites11Entries: Record<string, any>[] = [...(await galleryFavour
               <>
                 {(item.people.includes('johnny')) && (
                   <>
-                    <figure builder-data-element="figure">
-                      <img builder-data-element="image" src="/placeholder.svg" alt="" sizes="100vw" />
-                    </figure>
+                    <li class="gallery-item__wrapper" builder-data-element="div">
+                      <figure class="gallery-item" builder-data-element="figure" data-videolink={item.videoLink} data-ytubelink={item.ytLink}>
+                        <SiterealImage src={item.permalink} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={item?.permalink_resolution} remoteSrcset={item?.permalink_srcset || undefined} remoteWidth={item?.permalink_width || undefined} remoteHeight={item?.permalink_height || undefined} class="gallery-item__media" builder-data-element="image" alt={item.image_alt} sizes="100vw" data-description={item.description} data-crux={item.crux} style={item?.permalink_focus ? `object-position: ${item?.permalink_focus}` : undefined} />
+                      </figure>
+                    </li>
                   </>
                 )}
               </>
@@ -187,9 +195,11 @@ let galleryfavourites11Entries: Record<string, any>[] = [...(await galleryFavour
               <>
                 {(item.people.includes('judy')) && (
                   <>
-                    <figure builder-data-element="figure">
-                      <img builder-data-element="image" src="/placeholder.svg" alt="" sizes="100vw" />
-                    </figure>
+                    <li class="gallery-item__wrapper" builder-data-element="div">
+                      <figure class="gallery-item" builder-data-element="figure" data-videolink={item.videoLink} data-ytubelink={item.ytLink}>
+                        <SiterealImage src={item.permalink} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={item?.permalink_resolution} remoteSrcset={item?.permalink_srcset || undefined} remoteWidth={item?.permalink_width || undefined} remoteHeight={item?.permalink_height || undefined} class="gallery-item__media" builder-data-element="image" alt={item.image_alt} sizes="100vw" data-description={item.description} data-crux={item.crux} style={item?.permalink_focus ? `object-position: ${item?.permalink_focus}` : undefined} />
+                      </figure>
+                    </li>
                   </>
                 )}
               </>
@@ -217,9 +227,11 @@ let galleryfavourites11Entries: Record<string, any>[] = [...(await galleryFavour
               <>
                 {(item.people.includes('meeda')) && (
                   <>
-                    <figure builder-data-element="figure">
-                      <img builder-data-element="image" src="/placeholder.svg" alt="" sizes="100vw" />
-                    </figure>
+                    <li class="gallery-item__wrapper" builder-data-element="div">
+                      <figure class="gallery-item" builder-data-element="figure" data-videolink={item.videoLink} data-ytubelink={item.ytLink}>
+                        <SiterealImage src={item.permalink} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={item?.permalink_resolution} remoteSrcset={item?.permalink_srcset || undefined} remoteWidth={item?.permalink_width || undefined} remoteHeight={item?.permalink_height || undefined} class="gallery-item__media" builder-data-element="image" alt={item.image_alt} sizes="100vw" data-description={item.description} data-crux={item.crux} style={item?.permalink_focus ? `object-position: ${item?.permalink_focus}` : undefined} />
+                      </figure>
+                    </li>
                   </>
                 )}
               </>
@@ -247,9 +259,11 @@ let galleryfavourites11Entries: Record<string, any>[] = [...(await galleryFavour
               <>
                 {(item.people.includes('odessa')) && (
                   <>
-                    <figure builder-data-element="figure">
-                      <img builder-data-element="image" src="/placeholder.svg" alt="" sizes="100vw" />
-                    </figure>
+                    <li class="gallery-item__wrapper" builder-data-element="div">
+                      <figure class="gallery-item" builder-data-element="figure" data-videolink={item.videoLink} data-ytubelink={item.ytLink}>
+                        <SiterealImage src={item.permalink} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={item?.permalink_resolution} remoteSrcset={item?.permalink_srcset || undefined} remoteWidth={item?.permalink_width || undefined} remoteHeight={item?.permalink_height || undefined} class="gallery-item__media" builder-data-element="image" alt={item.image_alt} sizes="100vw" data-description={item.description} data-crux={item.crux} style={item?.permalink_focus ? `object-position: ${item?.permalink_focus}` : undefined} />
+                      </figure>
+                    </li>
                   </>
                 )}
               </>
@@ -277,9 +291,11 @@ let galleryfavourites11Entries: Record<string, any>[] = [...(await galleryFavour
               <>
                 {(item.people.includes('scenery')) && (
                   <>
-                    <figure builder-data-element="figure">
-                      <img builder-data-element="image" src="/placeholder.svg" alt="" sizes="100vw" />
-                    </figure>
+                    <li class="gallery-item__wrapper" builder-data-element="div">
+                      <figure class="gallery-item" builder-data-element="figure" data-videolink={item.videoLink} data-ytubelink={item.ytLink}>
+                        <SiterealImage src={item.permalink} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={item?.permalink_resolution} remoteSrcset={item?.permalink_srcset || undefined} remoteWidth={item?.permalink_width || undefined} remoteHeight={item?.permalink_height || undefined} class="gallery-item__media" builder-data-element="image" alt={item.image_alt} sizes="100vw" data-description={item.description} data-crux={item.crux} style={item?.permalink_focus ? `object-position: ${item?.permalink_focus}` : undefined} />
+                      </figure>
+                    </li>
                   </>
                 )}
               </>
@@ -307,9 +323,11 @@ let galleryfavourites11Entries: Record<string, any>[] = [...(await galleryFavour
               <>
                 {(item.people.includes('theodore')) && (
                   <>
-                    <figure builder-data-element="figure">
-                      <img builder-data-element="image" src="/placeholder.svg" alt="" sizes="100vw" />
-                    </figure>
+                    <li class="gallery-item__wrapper" builder-data-element="div">
+                      <figure class="gallery-item" builder-data-element="figure" data-videolink={item.videoLink} data-ytubelink={item.ytLink}>
+                        <SiterealImage src={item.permalink} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={item?.permalink_resolution} remoteSrcset={item?.permalink_srcset || undefined} remoteWidth={item?.permalink_width || undefined} remoteHeight={item?.permalink_height || undefined} class="gallery-item__media" builder-data-element="image" alt={item.image_alt} sizes="100vw" data-description={item.description} data-crux={item.crux} style={item?.permalink_focus ? `object-position: ${item?.permalink_focus}` : undefined} />
+                      </figure>
+                    </li>
                   </>
                 )}
               </>
@@ -337,9 +355,11 @@ let galleryfavourites11Entries: Record<string, any>[] = [...(await galleryFavour
               <>
                 {(item.people.includes('william')) && (
                   <>
-                    <figure builder-data-element="figure">
-                      <img builder-data-element="image" src="/placeholder.svg" alt="" sizes="100vw" />
-                    </figure>
+                    <li class="gallery-item__wrapper" builder-data-element="div">
+                      <figure class="gallery-item" builder-data-element="figure" data-videolink={item.videoLink} data-ytubelink={item.ytLink}>
+                        <SiterealImage src={item.permalink} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={item?.permalink_resolution} remoteSrcset={item?.permalink_srcset || undefined} remoteWidth={item?.permalink_width || undefined} remoteHeight={item?.permalink_height || undefined} class="gallery-item__media" builder-data-element="image" alt={item.image_alt} sizes="100vw" data-description={item.description} data-crux={item.crux} style={item?.permalink_focus ? `object-position: ${item?.permalink_focus}` : undefined} />
+                      </figure>
+                    </li>
                   </>
                 )}
               </>

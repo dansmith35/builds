@@ -274,7 +274,7 @@
     "permalink": "/family/recents/favourites067.jpg",
     "image_alt": "Family Photo",
     "description": "",
-    "crux": "center",
+    "crux": "top",
     "videoLink": "",
     "ytLink": "",
     "people": "dan"
@@ -374,7 +374,7 @@
     "permalink": "/family/recents/favourites057.jpg",
     "image_alt": "Family Photo",
     "description": "",
-    "crux": "center",
+    "crux": "bottom",
     "videoLink": "",
     "ytLink": "",
     "people": "dan, judy"
@@ -384,7 +384,7 @@
     "permalink": "/family/recents/favourites056.jpg",
     "image_alt": "Family Photo",
     "description": "",
-    "crux": "center",
+    "crux": "bottom",
     "videoLink": "",
     "ytLink": "",
     "people": "dan, judy"
@@ -464,7 +464,7 @@
     "permalink": "/family/recents/favourites048.jpg",
     "image_alt": "Family Photo",
     "description": "",
-    "crux": "center",
+    "crux": "bottom",
     "videoLink": "",
     "ytLink": "",
     "people": "dan, judy"
@@ -803,7 +803,7 @@
     "permalink": "/family/recents/favourites014.jpg",
     "image_alt": "Family Photo",
     "description": "",
-    "crux": "center",
+    "crux": "bottom",
     "videoLink": "",
     "ytLink": "",
     "people": "odessa"
@@ -823,7 +823,7 @@
     "permalink": "/family/recents/favourites012.jpg",
     "image_alt": "Family Photo",
     "description": "",
-    "crux": "center",
+    "crux": "bottom",
     "videoLink": "",
     "ytLink": "",
     "people": "odessa"
@@ -833,7 +833,7 @@
     "permalink": "/family/recents/favourites011.jpg",
     "image_alt": "Family Photo",
     "description": "",
-    "crux": "center",
+    "crux": "top",
     "videoLink": "",
     "ytLink": "",
     "people": "benji, dan"
@@ -843,7 +843,7 @@
     "permalink": "/family/recents/favourites010.jpg",
     "image_alt": "Family Photo",
     "description": "",
-    "crux": "center",
+    "crux": "top",
     "videoLink": "",
     "ytLink": "",
     "people": "benji, dan"
@@ -863,7 +863,7 @@
     "permalink": "/family/recents/favourites008.jpg",
     "image_alt": "Family Photo",
     "description": "",
-    "crux": "center",
+    "crux": "top",
     "videoLink": "/family/recents/favourites008.mp4",
     "ytLink": "",
     "people": "odessa"
@@ -932,8 +932,8 @@
     "id": "image001",
     "permalink": "/uploads/favourites001.jpg",
     "image_alt": "Family Photo",
-    "description": "",
-    "crux": "center",
+    "description": "March 15, 2023<br />Odessa, first time standing on her own!",
+    "crux": "top",
     "videoLink": "/family/recents/favourites001.mp4",
     "ytLink": "",
     "people": "odessa"
