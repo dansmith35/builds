@@ -2499,6 +2499,48 @@
           "type": "text"
         }
       ]
+    },
+    {
+      "id": "srcyjkzliq",
+      "name": "Cora's Photos Pg 2",
+      "slug": "coras-photos-002",
+      "kind": "file",
+      "url": "",
+      "file": "src/data/coraPhotos002.json",
+      "fields": [
+        {
+          "key": "id",
+          "type": "text"
+        },
+        {
+          "key": "group",
+          "type": "text"
+        },
+        {
+          "key": "permalink",
+          "type": "image"
+        },
+        {
+          "key": "image_alt",
+          "type": "text"
+        },
+        {
+          "key": "description",
+          "type": "text"
+        },
+        {
+          "key": "videoLink",
+          "type": "text"
+        },
+        {
+          "key": "ytLink",
+          "type": "text"
+        },
+        {
+          "key": "focal",
+          "type": "text"
+        }
+      ]
     }
   ],
   "media": {
@@ -3236,7 +3278,7 @@
                                   "tag": "a",
                                   "attrs": {
                                     "builder-data-element": "nav-link",
-                                    "href": "coras/coras-photos002",
+                                    "href": "../coras/coras-photos002",
                                     "data-nav-part": "link"
                                   },
                                   "text": "Page 2"
@@ -3256,7 +3298,7 @@
                                   "tag": "a",
                                   "attrs": {
                                     "builder-data-element": "nav-link",
-                                    "href": "coras/coras-photos003",
+                                    "href": "../coras/coras-photos00",
                                     "data-nav-part": "link"
                                   },
                                   "text": "Page 3"
@@ -3276,7 +3318,7 @@
                                   "tag": "a",
                                   "attrs": {
                                     "builder-data-element": "nav-link",
-                                    "href": "coras/coras-photos004",
+                                    "href": "../coras/coras-photos00",
                                     "data-nav-part": "link"
                                   },
                                   "text": "Page 4"
@@ -3296,7 +3338,7 @@
                                   "tag": "a",
                                   "attrs": {
                                     "builder-data-element": "nav-link",
-                                    "href": "coras/coras-flipbook",
+                                    "href": "#",
                                     "data-nav-part": "link"
                                   },
                                   "text": "Flipbook"
@@ -3420,6 +3462,448 @@
                         "sortDir": "desc",
                         "api": "srcltu34po",
                         "apiSlug": "coras-photos-001"
+                      }
+                    },
+                    {
+                      "id": "div-mxhugfjh-34",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div",
+                        "role": "dialog",
+                        "aria-label": "Lightbox"
+                      },
+                      "children": [
+                        {
+                          "id": "div-mxhugfjh-35",
+                          "tag": "div",
+                          "classes": [
+                            "lightbox-description"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "div",
+                            "id": "lightbox-description",
+                            "aria-live": "polite"
+                          },
+                          "name": "Description"
+                        },
+                        {
+                          "id": "button-mxhugfjh-36",
+                          "tag": "button",
+                          "classes": [
+                            "close",
+                            "lightbox-close"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "button",
+                            "aria-label": "Close lightbox"
+                          },
+                          "text": "×"
+                        },
+                        {
+                          "id": "div-mxhugfjh-37",
+                          "tag": "div",
+                          "children": [
+                            {
+                              "id": "img-mxhugfjh-38",
+                              "tag": "img",
+                              "classes": [
+                                "lightbox-content"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "image",
+                                "src": "",
+                                "alt": "",
+                                "decoding": "async"
+                              }
+                            },
+                            {
+                              "id": "video-mxhugfjh-39",
+                              "tag": "video",
+                              "classes": [
+                                "lightbox-video"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "video",
+                                "playsinline": "playsinline",
+                                "controls": "controls"
+                              }
+                            },
+                            {
+                              "id": "iframe-mxhugfjh-40",
+                              "tag": "iframe",
+                              "classes": [
+                                "lightbox-youtube"
+                              ],
+                              "attrs": {
+                                "src": "",
+                                "frameborder": "0",
+                                "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+                                "allowfullscreen": "allowfullscreen"
+                              }
+                            }
+                          ],
+                          "attrs": {
+                            "builder-data-element": "div"
+                          },
+                          "classes": [
+                            "lightbox-media-wrapper"
+                          ]
+                        },
+                        {
+                          "id": "button-mxhugfjh-41",
+                          "tag": "button",
+                          "classes": [
+                            "nav",
+                            "prev"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "button",
+                            "aria-label": "Previous"
+                          },
+                          "children": [
+                            {
+                              "id": "span-mxhugfjh-42",
+                              "tag": "span",
+                              "classes": [
+                                "sr-only"
+                              ],
+                              "text": "Previous",
+                              "attrs": {
+                                "builder-data-element": "span"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "button-mxhugfjh-43",
+                          "tag": "button",
+                          "classes": [
+                            "nav",
+                            "next"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "button",
+                            "aria-label": "Next"
+                          },
+                          "children": [
+                            {
+                              "id": "span-mxhugfjh-44",
+                              "tag": "span",
+                              "classes": [
+                                "sr-only"
+                              ],
+                              "text": "Next",
+                              "attrs": {
+                                "builder-data-element": "span"
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      "classes": [
+                        "lightbox"
+                      ],
+                      "name": "Lightbox"
+                    }
+                  ],
+                  "classes": [
+                    "gallery-item-one",
+                    "gallery__grid--five",
+                    "gallery-panel"
+                  ],
+                  "name": "Gallery All /w Grid, CSS"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            "filter-section"
+          ]
+        }
+      ],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ]
+    },
+    "coras/coras-photos002": {
+      "route": "coras/coras-photos002",
+      "title": "Coras Photos PG 2",
+      "root": [
+        {
+          "id": "section-mxhufk0a-4",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-mxhufk0a-5",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "h1-mxhufk0a-6",
+                  "tag": "h1",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Cora's Archived Photos",
+                  "classes": [
+                    "page-title"
+                  ]
+                },
+                {
+                  "id": "nav-mxhyyeod-208",
+                  "tag": "nav",
+                  "attrs": {
+                    "builder-data-element": "nav",
+                    "aria-label": "Main",
+                    "data-nav-part": "nav"
+                  },
+                  "children": [
+                    {
+                      "id": "div-mxhyyeod-209",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "id": "ul-mxhyyeod-210",
+                          "tag": "ul",
+                          "attrs": {
+                            "builder-data-element": "nav-list",
+                            "data-nav-part": "list"
+                          },
+                          "children": [
+                            {
+                              "id": "li-mxhyyeod-211",
+                              "tag": "li",
+                              "attrs": {
+                                "builder-data-element": "nav-item",
+                                "data-nav-part": "item"
+                              },
+                              "children": [
+                                {
+                                  "id": "a-mxhyyeod-212",
+                                  "tag": "a",
+                                  "attrs": {
+                                    "builder-data-element": "nav-link",
+                                    "href": "/coras-photos",
+                                    "data-nav-part": "link",
+                                    "aria-current": "page"
+                                  },
+                                  "text": "Page 1",
+                                  "classes": []
+                                }
+                              ]
+                            },
+                            {
+                              "id": "li-mxhyyeod-213",
+                              "tag": "li",
+                              "attrs": {
+                                "builder-data-element": "nav-item",
+                                "data-nav-part": "item"
+                              },
+                              "children": [
+                                {
+                                  "id": "a-mxhyyeod-214",
+                                  "tag": "a",
+                                  "attrs": {
+                                    "builder-data-element": "nav-link",
+                                    "href": "../coras/coras-photos002",
+                                    "data-nav-part": "link"
+                                  },
+                                  "text": "Page 2",
+                                  "classes": [
+                                    "active-page"
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "li-mxhyyeod-215",
+                              "tag": "li",
+                              "attrs": {
+                                "builder-data-element": "nav-item",
+                                "data-nav-part": "item"
+                              },
+                              "children": [
+                                {
+                                  "id": "a-mxhyyeod-216",
+                                  "tag": "a",
+                                  "attrs": {
+                                    "builder-data-element": "nav-link",
+                                    "href": "../coras/coras-photos003",
+                                    "data-nav-part": "link"
+                                  },
+                                  "text": "Page 3"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "li-mxhyyeod-217",
+                              "tag": "li",
+                              "attrs": {
+                                "builder-data-element": "nav-item",
+                                "data-nav-part": "item"
+                              },
+                              "children": [
+                                {
+                                  "id": "a-mxhyyeod-218",
+                                  "tag": "a",
+                                  "attrs": {
+                                    "builder-data-element": "nav-link",
+                                    "href": "../coras/coras-photos004",
+                                    "data-nav-part": "link"
+                                  },
+                                  "text": "Page 4"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "li-mxhyyeod-219",
+                              "tag": "li",
+                              "attrs": {
+                                "builder-data-element": "nav-item",
+                                "data-nav-part": "item"
+                              },
+                              "children": [
+                                {
+                                  "id": "a-mxhyyeod-220",
+                                  "tag": "a",
+                                  "attrs": {
+                                    "builder-data-element": "nav-link",
+                                    "href": "#",
+                                    "data-nav-part": "link"
+                                  },
+                                  "text": "Flipbook"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "div-mxhyyeod-221",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "nav-panel",
+                        "data-nav-part": "panel"
+                      },
+                      "children": [],
+                      "classes": [
+                        "archived-sub-menu__wrapper"
+                      ]
+                    }
+                  ],
+                  "classes": [
+                    "archived-sub-menu"
+                  ]
+                }
+              ],
+              "classes": [
+                "site-page-upper__container"
+              ]
+            }
+          ],
+          "classes": [
+            "site-page-upper__section"
+          ],
+          "name": "Upper Section"
+        },
+        {
+          "id": "section-mxhugfjh-26",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-mxhugfjh-27",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": []
+            },
+            {
+              "id": "div-mxhugfjh-28",
+              "tag": "div",
+              "component": "cmp-mxc80o8f-2",
+              "children": [
+                {
+                  "id": "div-mxhugfjh-29",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "loop-mxhugfjh-30",
+                      "tag": "loop",
+                      "attrs": {
+                        "builder-data-element": "loop"
+                      },
+                      "children": [
+                        {
+                          "id": "li-mxhugfjh-31",
+                          "tag": "li",
+                          "attrs": {
+                            "builder-data-element": "div"
+                          },
+                          "children": [
+                            {
+                              "id": "figure-mxhugfjh-32",
+                              "tag": "figure",
+                              "attrs": {
+                                "builder-data-element": "figure",
+                                "data-videolink": "{item.videoLink}",
+                                "data-ytubelink": "{item.ytLink}"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxhugfjh-33",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "{item.permalink}",
+                                    "alt": "{item.image_alt}",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw",
+                                    "data-description": "{item.description}",
+                                    "data-crux": "{item.crux}"
+                                  },
+                                  "classes": [
+                                    "gallery-item__media"
+                                  ]
+                                }
+                              ],
+                              "classes": [
+                                "gallery-item"
+                              ]
+                            }
+                          ],
+                          "classes": [
+                            "gallery-item__wrapper"
+                          ],
+                          "name": "Gallery List Item"
+                        }
+                      ],
+                      "loop": {
+                        "source": "api",
+                        "collection": "",
+                        "itemName": "item",
+                        "sortDir": "desc",
+                        "api": "srcyjkzliq",
+                        "apiSlug": "coras-photos-002"
                       }
                     },
                     {
@@ -8853,6 +9337,7 @@
     "src/data/sources/beat-the-heat.js": "f16ad4622be0805b",
     "src/data/sources/cemeteries.js": "f5a907bf84cbc9be",
     "src/data/sources/coras-photos-001.js": "0923146f4ea0e225",
+    "src/data/sources/coras-photos-002.js": "175ffd4ee6759c85",
     "src/data/sources/gallery-favourites.js": "ab66241d7974bcbf",
     "src/data/sources/may-walk-2024.js": "795e1d37f583c048",
     "src/data/sources/news.js": "8afa465aede6f82b",
@@ -8861,7 +9346,8 @@
     "src/layouts/MainLayout.astro": "e392390a6e549db3",
     "src/layouts/Template404Layout.astro": "ae088b9e70092dc2",
     "src/pages/cemeteries.astro": "0e2043eaaefa61cc",
-    "src/pages/coras-photos.astro": "b64f2d7f0f77271e",
+    "src/pages/coras-photos.astro": "f53a99bd9a7f3c57",
+    "src/pages/coras/coras-photos002.astro": "c62aa6f223baa17d",
     "src/pages/gallery.astro": "e0e3d95ca05ea373",
     "src/pages/index.astro": "7e6b29d9def3644d",
     "src/pages/news/beat-the-heat.astro": "9277e7b226fa5420",
