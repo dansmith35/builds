@@ -1,0 +1,77 @@
+---
+import Base from '../layouts/PlainBase.astro';
+import MainLayout from '../layouts/MainLayout.astro';
+import Filter from '../components/Filter.astro';
+import SiterealImage from '../components/sitereal/Image.astro';
+import '../styles/generated/framework.css';
+import '../styles/generated/global.css';
+import '../styles/generated/templates/tpl-mxer7mgu-1.css';
+import { corasPhotos001 } from "../data/sources/coras-photos-001.js";
+let corasphotos001Entries: Record<string, any>[] = [...(await corasPhotos001())];
+---
+<Base title="Coras Photos" siteName="builds" canonical="https://staging.natterings.ca/coras-photos" lang="en-CA">
+  <Fragment slot="head">
+    <link rel="icon" href="/favicon.svg?v=71b5bc0159" type="image/svg+xml" />
+    <meta property="og:locale" content="en_CA" />
+    <meta name="author" content="builds" />
+  </Fragment>
+  <MainLayout>
+    <section class="site-page-upper__section" builder-data-element="section">
+      <div class="site-page-upper__container" builder-data-element="container">
+        <h1 class="page-title" builder-data-element="heading">Cora's Archived Photos</h1>
+        <nav class="archived-sub-menu" builder-data-element="nav" aria-label="Main" data-nav-part="nav">
+          <div builder-data-element="div">
+            <ul builder-data-element="nav-list" data-nav-part="list">
+              <li builder-data-element="nav-item" data-nav-part="item">
+                <a class="active-page" builder-data-element="nav-link" href="/coras-photos" data-nav-part="link" aria-current="page">Page 1</a>
+              </li>
+              <li builder-data-element="nav-item" data-nav-part="item">
+                <a builder-data-element="nav-link" href="coras/coras-photos002" data-nav-part="link">Page 2</a>
+              </li>
+              <li builder-data-element="nav-item" data-nav-part="item">
+                <a builder-data-element="nav-link" href="coras/coras-photos003" data-nav-part="link">Page 3</a>
+              </li>
+              <li builder-data-element="nav-item" data-nav-part="item">
+                <a builder-data-element="nav-link" href="coras/coras-photos004" data-nav-part="link">Page 4</a>
+              </li>
+              <li builder-data-element="nav-item" data-nav-part="item">
+                <a builder-data-element="nav-link" href="coras/coras-flipbook" data-nav-part="link">Flipbook</a>
+              </li>
+            </ul>
+          </div>
+          <div class="archived-sub-menu__wrapper" builder-data-element="nav-panel" data-nav-part="panel"></div>
+        </nav>
+      </div>
+    </section>
+    <section class="filter-section" builder-data-element="section">
+      <div builder-data-element="container"></div>
+      <Filter>
+        <div class="gallery-item-one gallery__grid--five gallery-panel" builder-data-element="div">
+          {corasphotos001Entries.map((item) => (
+            <li class="gallery-item__wrapper" builder-data-element="div">
+              <figure class="gallery-item" builder-data-element="figure" data-videolink={item.videoLink} data-ytubelink={item.ytLink}>
+                <SiterealImage src={item.permalink} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={item?.permalink_resolution} remoteSrcset={item?.permalink_srcset || undefined} remoteWidth={item?.permalink_width || undefined} remoteHeight={item?.permalink_height || undefined} class="gallery-item__media" builder-data-element="image" alt={item.image_alt} sizes="100vw" data-description={item.description} data-crux={item.crux} style={item?.permalink_focus ? `object-position: ${item?.permalink_focus}` : undefined} />
+              </figure>
+            </li>
+          ))}
+          <div class="lightbox" builder-data-element="div" role="dialog" aria-label="Lightbox">
+            <div class="lightbox-description" builder-data-element="div" id="lightbox-description" aria-live="polite"></div>
+            <button class="close lightbox-close" builder-data-element="button" aria-label="Close lightbox">×</button>
+            <div class="lightbox-media-wrapper" builder-data-element="div">
+              <img class="lightbox-content" builder-data-element="image" src="" alt="" decoding="async" />
+              <video class="lightbox-video" builder-data-element="video" playsinline="playsinline" controls="controls"></video>
+              <iframe class="lightbox-youtube" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen"></iframe>
+            </div>
+            <button class="nav prev" builder-data-element="button" aria-label="Previous">
+              <span class="sr-only" builder-data-element="span">Previous</span>
+            </button>
+            <button class="nav next" builder-data-element="button" aria-label="Next">
+              <span class="sr-only" builder-data-element="span">Next</span>
+            </button>
+          </div>
+        </div>
+      </Filter>
+    </section>
+  </MainLayout>
+  <script is:inline src="/scripts/nav.js" defer></script>
+</Base>

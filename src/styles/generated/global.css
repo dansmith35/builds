@@ -149,6 +149,8 @@
   text-align: center;
   inline-size: var(--site-page-width);
   max-inline-size: var(--site-page-max-width);
+  align-items: center;
+  justify-content: center;
   & ul {
     margin-block: 0;
     padding-inline-start: 0px;
@@ -584,4 +586,34 @@
 .map-section {
   padding-block-start: 20px;
   padding-block-end: 0px;
+}
+
+.archived-sub-menu {
+  background-color: #F43F5E;
+  border-radius: 15px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  max-inline-size: 98%;
+  inline-size: 400px;
+  block-size: 60px;
+  max-block-size: 60px;
+  & a:link, & a:visited {
+    color: #ffffff;
+  }
+  & a:hover {
+    color: #cccccc!important;
+  }
+  & a:active {
+    color: blue!important;
+  }
+  & ul li a.active-page {
+    text-decoration-line: underline;
+    text-underline-offset: 10px;
+    text-decoration-thickness: 1.8px;
+  }
+}
+
+[builder-data-element="nav-list"] {
+  flex-direction: row; justify-content: center; align-items: center;
 }
