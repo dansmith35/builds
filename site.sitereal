@@ -8142,7 +8142,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras/coras-photos002",
+                                        "href": "../gibbs/gibbs-photos002",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Page 2"
@@ -8162,7 +8162,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras/coras-photos003",
+                                        "href": "../gibbs/gibbs-photos003",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Page 3"
@@ -8182,7 +8182,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras/coras-photos004",
+                                        "href": "../gibbs/gibbs-photos004",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Page 4"
@@ -8202,7 +8202,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "#",
+                                        "href": "../gibbs/gibbs-photos005",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Flipbook"
@@ -8330,8 +8330,8 @@
                         "collection": "",
                         "itemName": "item",
                         "sortDir": "desc",
-                        "api": "srcltu34po",
-                        "apiSlug": "coras-photos-001"
+                        "api": "src1rj4crx",
+                        "apiSlug": "gibbs-photos-001"
                       }
                     },
                     {
@@ -8523,7 +8523,7 @@
                   "attrs": {
                     "builder-data-element": "heading"
                   },
-                  "text": "Cora's Archived Photos (2)",
+                  "text": "Gibbs' Archived Photos (2)",
                   "classes": [
                     "page-title"
                   ]
@@ -8594,7 +8594,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos002",
+                                        "href": "../gibbs/gibbs-photos002",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Page 2",
@@ -8617,7 +8617,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos003",
+                                        "href": "../gibbs/gibbs-photos003",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Page 3"
@@ -8637,7 +8637,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos004",
+                                        "href": "../gibbs/gibbs-photos004",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Page 4"
@@ -8657,7 +8657,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "#",
+                                        "href": "../gibbs/gibbs-photos005",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Flipbook"
@@ -8785,8 +8785,8 @@
                         "collection": "",
                         "itemName": "item",
                         "sortDir": "desc",
-                        "api": "srcyjkzliq",
-                        "apiSlug": "coras-photos-002"
+                        "api": "srcb4tlccn",
+                        "apiSlug": "gibbs-photos-002"
                       }
                     },
                     {
@@ -8978,7 +8978,7 @@
                   "attrs": {
                     "builder-data-element": "heading"
                   },
-                  "text": "Cora's Archived Photos (3)",
+                  "text": "Gibbs' Archived Photos (3)",
                   "classes": [
                     "page-title"
                   ]
@@ -9049,7 +9049,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos002",
+                                        "href": "../gibbs/gibbs-photos002",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Page 2",
@@ -9070,7 +9070,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos003",
+                                        "href": "../gibbs/gibbs-photos003",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Page 3",
@@ -9093,7 +9093,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos004",
+                                        "href": "../gibbs/gibbs-photos004",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Page 4"
@@ -9113,7 +9113,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "#",
+                                        "href": "../gibbs/gibbs-photos005",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Flipbook"
@@ -9241,8 +9241,8 @@
                         "collection": "",
                         "itemName": "item",
                         "sortDir": "desc",
-                        "api": "srcvncqpj2",
-                        "apiSlug": "coras-photos-003"
+                        "api": "srcfpucjmn",
+                        "apiSlug": "gibbs-photos-003"
                       }
                     },
                     {
@@ -9434,7 +9434,7 @@
                   "attrs": {
                     "builder-data-element": "heading"
                   },
-                  "text": "Cora's Archived Photos (4)",
+                  "text": "Gibbs' Archived Photos (4)",
                   "classes": [
                     "page-title"
                   ]
@@ -9505,7 +9505,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos002",
+                                        "href": "../gibbs/gibbs-photos002",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Page 2",
@@ -9526,7 +9526,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos003",
+                                        "href": "../gibbs/gibbs-photos003",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Page 3"
@@ -9546,7 +9546,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos004",
+                                        "href": "../gibbs/gibbs-photos004",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Page 4",
@@ -9569,7 +9569,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "#",
+                                        "href": "../gibbs/gibbs-photos005",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Flipbook"
@@ -9697,8 +9697,8 @@
                         "collection": "",
                         "itemName": "item",
                         "sortDir": "desc",
-                        "api": "srctcqzzto",
-                        "apiSlug": "coras-photos-004"
+                        "api": "srcvnb1qnh",
+                        "apiSlug": "gibbs-photos-004"
                       }
                     },
                     {
@@ -9890,7 +9890,7 @@
                   "attrs": {
                     "builder-data-element": "heading"
                   },
-                  "text": "Cora's Archived Photos (4)",
+                  "text": "Gibbs' Archived Photos (5)",
                   "classes": [
                     "page-title"
                   ]
@@ -9961,7 +9961,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos002",
+                                        "href": "../gibbs/gibbs-photos002",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Page 2",
@@ -9982,7 +9982,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos003",
+                                        "href": "../gibbs/gibbs-photos003",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Page 3"
@@ -10002,7 +10002,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos004",
+                                        "href": "../gibbs/gibbs-photos004",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Page 4",
@@ -10025,7 +10025,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "#",
+                                        "href": "../gibbs/gibbs-photos005",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Flipbook"
@@ -10153,8 +10153,8 @@
                         "collection": "",
                         "itemName": "item",
                         "sortDir": "desc",
-                        "api": "srctcqzzto",
-                        "apiSlug": "coras-photos-004"
+                        "api": "src934c4y9",
+                        "apiSlug": "gibbs-photos-005"
                       }
                     },
                     {
@@ -13330,11 +13330,11 @@
     "src/pages/coras/coras-photos003.astro": "8e8c01ea5b72191c",
     "src/pages/coras/coras-photos004.astro": "fdd7d6ecbea15b00",
     "src/pages/gallery.astro": "48cb9f718107d424",
-    "src/pages/gibbs-photos.astro": "8fdd08e1b5644368",
-    "src/pages/gibbs/gibbs-photos002.astro": "0391b26548085f5d",
-    "src/pages/gibbs/gibbs-photos003.astro": "c2a734f9dd7a0690",
-    "src/pages/gibbs/gibbs-photos004.astro": "7c91c696e69e9b7d",
-    "src/pages/gibbs/gibbs-photos005.astro": "611fa719adbac5e9",
+    "src/pages/gibbs-photos.astro": "bc59318116ae6630",
+    "src/pages/gibbs/gibbs-photos002.astro": "9434c314ec8c48e0",
+    "src/pages/gibbs/gibbs-photos003.astro": "d9c321d6590bb72f",
+    "src/pages/gibbs/gibbs-photos004.astro": "a78063de02aa8a3a",
+    "src/pages/gibbs/gibbs-photos005.astro": "dc30cc3b86d99c8c",
     "src/pages/index.astro": "81689ff09456395d",
     "src/pages/news/beat-the-heat.astro": "6db68b7a0e42bf6e",
     "src/pages/news/christmas-gather.astro": "7e39779f0c3f143f",
