@@ -37,6 +37,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://staging.natterings.ca/gibbs-photos</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://staging.natterings.ca/news/beat-the-heat</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.7</priority>
@@ -73,6 +78,11 @@
   </url>
   <url>
     <loc>https://staging.natterings.ca/news/theodores-college-graduation</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://staging.natterings.ca/smiths-photos</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.7</priority>
   </url>
