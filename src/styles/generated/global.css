@@ -90,7 +90,7 @@
   align-items: center;
   inline-size: 100%;
   gap: 0px;
-  & span, & a {
+  & p, span, & a {
     font-size: clamp(0.6rem, 0.306vw + 0.539rem, 0.8rem);
     text-decoration: none;
   }
@@ -148,10 +148,9 @@
 
 .site-page-upper__container {
   flex-direction: column;
-  text-align: center;
   inline-size: var(--site-page-width);
   max-inline-size: var(--site-page-max-width);
-  justify-content: center;
+  text-align: center;
   & ul {
     margin-block: 0;
     padding-inline-start: 0px;
@@ -622,6 +621,7 @@
 
 .news__description {
   text-align: left;
+  padding-block-end: calc(var(--container-spacing) / 4);
 }
 
 .archived-sub-menu__wrapper {
