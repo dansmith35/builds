@@ -12914,7 +12914,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "/coras-photos",
+                                        "href": "/smiths-photos",
                                         "data-nav-part": "link",
                                         "aria-current": "page"
                                       },
@@ -12938,7 +12938,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras/coras-photos002",
+                                        "href": "../smiths/smiths-photos002",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Page 2"
@@ -12958,7 +12958,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras/coras-photos003",
+                                        "href": "../smiths/smiths-photos003",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Page 3"
@@ -12978,30 +12978,10 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras/coras-photos004",
+                                        "href": "../smiths/smiths-photos004",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Page 4"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "id": "li-mxhyyeod-219",
-                                  "tag": "li",
-                                  "attrs": {
-                                    "builder-data-element": "nav-item",
-                                    "data-nav-part": "item"
-                                  },
-                                  "children": [
-                                    {
-                                      "id": "a-mxhyyeod-220",
-                                      "tag": "a",
-                                      "attrs": {
-                                        "builder-data-element": "nav-link",
-                                        "href": "#",
-                                        "data-nav-part": "link"
-                                      },
-                                      "text": "Flipbook"
                                     }
                                   ]
                                 }
@@ -13294,6 +13274,1313 @@
           "rules": []
         }
       ]
+    },
+    "smiths/smiths-photos002": {
+      "route": "smiths/smiths-photos002",
+      "title": "Smiths Photos PG 2",
+      "root": [
+        {
+          "id": "section-mxhufk0a-4",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-mxhufk0a-5",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "h1-mxhufk0a-6",
+                  "tag": "h1",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Cora's Archived Photos (2)",
+                  "classes": [
+                    "page-title"
+                  ]
+                },
+                {
+                  "id": "div-mxid8osa-3986",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "nav-mxhyyeod-208",
+                      "tag": "nav",
+                      "attrs": {
+                        "builder-data-element": "nav",
+                        "aria-label": "Main",
+                        "data-nav-part": "nav"
+                      },
+                      "children": [
+                        {
+                          "id": "div-mxhyyeod-209",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "div"
+                          },
+                          "children": [
+                            {
+                              "id": "ul-mxhyyeod-210",
+                              "tag": "ul",
+                              "attrs": {
+                                "builder-data-element": "nav-list",
+                                "data-nav-part": "list"
+                              },
+                              "children": [
+                                {
+                                  "id": "li-mxhyyeod-211",
+                                  "tag": "li",
+                                  "attrs": {
+                                    "builder-data-element": "nav-item",
+                                    "data-nav-part": "item"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "a-mxhyyeod-212",
+                                      "tag": "a",
+                                      "attrs": {
+                                        "builder-data-element": "nav-link",
+                                        "href": "/smiths-photos",
+                                        "data-nav-part": "link",
+                                        "aria-current": "page"
+                                      },
+                                      "text": "Page 1",
+                                      "classes": []
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "li-mxhyyeod-213",
+                                  "tag": "li",
+                                  "attrs": {
+                                    "builder-data-element": "nav-item",
+                                    "data-nav-part": "item"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "a-mxhyyeod-214",
+                                      "tag": "a",
+                                      "attrs": {
+                                        "builder-data-element": "nav-link",
+                                        "href": "../smiths-photos002",
+                                        "data-nav-part": "link"
+                                      },
+                                      "text": "Page 2",
+                                      "classes": [
+                                        "active-page"
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "li-mxhyyeod-215",
+                                  "tag": "li",
+                                  "attrs": {
+                                    "builder-data-element": "nav-item",
+                                    "data-nav-part": "item"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "a-mxhyyeod-216",
+                                      "tag": "a",
+                                      "attrs": {
+                                        "builder-data-element": "nav-link",
+                                        "href": "../smiths-photos003",
+                                        "data-nav-part": "link"
+                                      },
+                                      "text": "Page 3"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "li-mxhyyeod-217",
+                                  "tag": "li",
+                                  "attrs": {
+                                    "builder-data-element": "nav-item",
+                                    "data-nav-part": "item"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "a-mxhyyeod-218",
+                                      "tag": "a",
+                                      "attrs": {
+                                        "builder-data-element": "nav-link",
+                                        "href": "../smiths-photos004",
+                                        "data-nav-part": "link"
+                                      },
+                                      "text": "Page 4"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "div-mxhyyeod-221",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "nav-panel",
+                            "data-nav-part": "panel"
+                          },
+                          "children": [],
+                          "classes": [
+                            "archived-sub-menu__wrapper"
+                          ]
+                        }
+                      ],
+                      "classes": [
+                        "archived-sub-menu"
+                      ]
+                    }
+                  ],
+                  "classes": [
+                    "archived-sub-menu__wrapper"
+                  ],
+                  "name": "Navigation Wrapper"
+                }
+              ],
+              "classes": [
+                "site-page-upper__container"
+              ]
+            }
+          ],
+          "classes": [
+            "site-page-upper__section"
+          ],
+          "name": "Upper Section"
+        },
+        {
+          "id": "section-mxhugfjh-26",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-mxhugfjh-27",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": []
+            },
+            {
+              "id": "div-mxhugfjh-28",
+              "tag": "div",
+              "component": "cmp-mxc80o8f-2",
+              "children": [
+                {
+                  "id": "div-mxhugfjh-29",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "loop-mxhugfjh-30",
+                      "tag": "loop",
+                      "attrs": {
+                        "builder-data-element": "loop"
+                      },
+                      "children": [
+                        {
+                          "id": "li-mxhugfjh-31",
+                          "tag": "li",
+                          "attrs": {
+                            "builder-data-element": "div"
+                          },
+                          "children": [
+                            {
+                              "id": "figure-mxhugfjh-32",
+                              "tag": "figure",
+                              "attrs": {
+                                "builder-data-element": "figure",
+                                "data-videolink": "{item.videoLink}",
+                                "data-ytubelink": "{item.ytLink}"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxhugfjh-33",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "{item.permalink}",
+                                    "alt": "{item.image_alt}",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw",
+                                    "data-description": "{item.description}",
+                                    "data-crux": "{item.focal}"
+                                  },
+                                  "classes": [
+                                    "gallery-item__media"
+                                  ]
+                                }
+                              ],
+                              "classes": [
+                                "gallery-item"
+                              ]
+                            }
+                          ],
+                          "classes": [
+                            "gallery-item__wrapper"
+                          ],
+                          "name": "Gallery List Item"
+                        }
+                      ],
+                      "loop": {
+                        "source": "api",
+                        "collection": "",
+                        "itemName": "item",
+                        "sortDir": "desc",
+                        "api": "srcyjkzliq",
+                        "apiSlug": "coras-photos-002"
+                      }
+                    },
+                    {
+                      "id": "div-mxhugfjh-34",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div",
+                        "role": "dialog",
+                        "aria-label": "Lightbox"
+                      },
+                      "children": [
+                        {
+                          "id": "div-mxhugfjh-35",
+                          "tag": "div",
+                          "classes": [
+                            "lightbox-description"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "div",
+                            "id": "lightbox-description",
+                            "aria-live": "polite"
+                          },
+                          "name": "Description"
+                        },
+                        {
+                          "id": "button-mxhugfjh-36",
+                          "tag": "button",
+                          "classes": [
+                            "close",
+                            "lightbox-close"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "button",
+                            "aria-label": "Close lightbox"
+                          },
+                          "text": "×"
+                        },
+                        {
+                          "id": "div-mxhugfjh-37",
+                          "tag": "div",
+                          "children": [
+                            {
+                              "id": "img-mxhugfjh-38",
+                              "tag": "img",
+                              "classes": [
+                                "lightbox-content"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "image",
+                                "src": "",
+                                "alt": "",
+                                "decoding": "async"
+                              }
+                            },
+                            {
+                              "id": "video-mxhugfjh-39",
+                              "tag": "video",
+                              "classes": [
+                                "lightbox-video"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "video",
+                                "playsinline": "playsinline",
+                                "controls": "controls"
+                              }
+                            },
+                            {
+                              "id": "iframe-mxhugfjh-40",
+                              "tag": "iframe",
+                              "classes": [
+                                "lightbox-youtube"
+                              ],
+                              "attrs": {
+                                "src": "",
+                                "frameborder": "0",
+                                "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+                                "allowfullscreen": "allowfullscreen"
+                              }
+                            }
+                          ],
+                          "attrs": {
+                            "builder-data-element": "div"
+                          },
+                          "classes": [
+                            "lightbox-media-wrapper"
+                          ]
+                        },
+                        {
+                          "id": "button-mxhugfjh-41",
+                          "tag": "button",
+                          "classes": [
+                            "nav",
+                            "prev"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "button",
+                            "aria-label": "Previous"
+                          },
+                          "children": [
+                            {
+                              "id": "span-mxhugfjh-42",
+                              "tag": "span",
+                              "classes": [
+                                "sr-only"
+                              ],
+                              "text": "Previous",
+                              "attrs": {
+                                "builder-data-element": "span"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "button-mxhugfjh-43",
+                          "tag": "button",
+                          "classes": [
+                            "nav",
+                            "next"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "button",
+                            "aria-label": "Next"
+                          },
+                          "children": [
+                            {
+                              "id": "span-mxhugfjh-44",
+                              "tag": "span",
+                              "classes": [
+                                "sr-only"
+                              ],
+                              "text": "Next",
+                              "attrs": {
+                                "builder-data-element": "span"
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      "classes": [
+                        "lightbox"
+                      ],
+                      "name": "Lightbox"
+                    }
+                  ],
+                  "classes": [
+                    "gallery-item-one",
+                    "gallery__grid--five",
+                    "gallery-panel"
+                  ],
+                  "name": "Gallery All /w Grid, CSS"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            "filter-section"
+          ]
+        }
+      ],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ]
+    },
+    "smiths/smiths-photos003": {
+      "route": "smiths/smiths-photos003",
+      "title": "Smiths Photos PG 3",
+      "root": [
+        {
+          "id": "section-mxhufk0a-4",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-mxhufk0a-5",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "h1-mxhufk0a-6",
+                  "tag": "h1",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Gibbs' Archived Photos (3)",
+                  "classes": [
+                    "page-title"
+                  ]
+                },
+                {
+                  "id": "div-mxidc0wc-3987",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "nav-mxhyyeod-208",
+                      "tag": "nav",
+                      "attrs": {
+                        "builder-data-element": "nav",
+                        "aria-label": "Main",
+                        "data-nav-part": "nav"
+                      },
+                      "children": [
+                        {
+                          "id": "div-mxhyyeod-209",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "div"
+                          },
+                          "children": [
+                            {
+                              "id": "ul-mxhyyeod-210",
+                              "tag": "ul",
+                              "attrs": {
+                                "builder-data-element": "nav-list",
+                                "data-nav-part": "list"
+                              },
+                              "children": [
+                                {
+                                  "id": "li-mxhyyeod-211",
+                                  "tag": "li",
+                                  "attrs": {
+                                    "builder-data-element": "nav-item",
+                                    "data-nav-part": "item"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "a-mxhyyeod-212",
+                                      "tag": "a",
+                                      "attrs": {
+                                        "builder-data-element": "nav-link",
+                                        "href": "/smiths-photos",
+                                        "data-nav-part": "link",
+                                        "aria-current": "page"
+                                      },
+                                      "text": "Page 1",
+                                      "classes": []
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "li-mxhyyeod-213",
+                                  "tag": "li",
+                                  "attrs": {
+                                    "builder-data-element": "nav-item",
+                                    "data-nav-part": "item"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "a-mxhyyeod-214",
+                                      "tag": "a",
+                                      "attrs": {
+                                        "builder-data-element": "nav-link",
+                                        "href": "../smiths-photos002",
+                                        "data-nav-part": "link"
+                                      },
+                                      "text": "Page 2",
+                                      "classes": []
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "li-mxhyyeod-215",
+                                  "tag": "li",
+                                  "attrs": {
+                                    "builder-data-element": "nav-item",
+                                    "data-nav-part": "item"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "a-mxhyyeod-216",
+                                      "tag": "a",
+                                      "attrs": {
+                                        "builder-data-element": "nav-link",
+                                        "href": "../smiths-photos003",
+                                        "data-nav-part": "link"
+                                      },
+                                      "text": "Page 3",
+                                      "classes": [
+                                        "active-page"
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "li-mxhyyeod-217",
+                                  "tag": "li",
+                                  "attrs": {
+                                    "builder-data-element": "nav-item",
+                                    "data-nav-part": "item"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "a-mxhyyeod-218",
+                                      "tag": "a",
+                                      "attrs": {
+                                        "builder-data-element": "nav-link",
+                                        "href": "../smiths-photos004",
+                                        "data-nav-part": "link"
+                                      },
+                                      "text": "Page 4"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "div-mxhyyeod-221",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "nav-panel",
+                            "data-nav-part": "panel"
+                          },
+                          "children": [],
+                          "classes": [
+                            "archived-sub-menu__wrapper"
+                          ]
+                        }
+                      ],
+                      "classes": [
+                        "archived-sub-menu"
+                      ]
+                    }
+                  ],
+                  "name": "Navigation Wrapper",
+                  "classes": [
+                    "archived-sub-menu__wrapper"
+                  ]
+                }
+              ],
+              "classes": [
+                "site-page-upper__container"
+              ]
+            }
+          ],
+          "classes": [
+            "site-page-upper__section"
+          ],
+          "name": "Upper Section"
+        },
+        {
+          "id": "section-mxhugfjh-26",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-mxhugfjh-27",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": []
+            },
+            {
+              "id": "div-mxhugfjh-28",
+              "tag": "div",
+              "component": "cmp-mxc80o8f-2",
+              "children": [
+                {
+                  "id": "div-mxhugfjh-29",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "loop-mxhugfjh-30",
+                      "tag": "loop",
+                      "attrs": {
+                        "builder-data-element": "loop"
+                      },
+                      "children": [
+                        {
+                          "id": "li-mxhugfjh-31",
+                          "tag": "li",
+                          "attrs": {
+                            "builder-data-element": "div"
+                          },
+                          "children": [
+                            {
+                              "id": "figure-mxhugfjh-32",
+                              "tag": "figure",
+                              "attrs": {
+                                "builder-data-element": "figure",
+                                "data-videolink": "{item.videoLink}",
+                                "data-ytubelink": "{item.ytLink}"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxhugfjh-33",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "{item.permalink}",
+                                    "alt": "{item.image_alt}",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw",
+                                    "data-description": "{item.description}",
+                                    "data-crux": "{item.focal}"
+                                  },
+                                  "classes": [
+                                    "gallery-item__media"
+                                  ]
+                                }
+                              ],
+                              "classes": [
+                                "gallery-item"
+                              ]
+                            }
+                          ],
+                          "classes": [
+                            "gallery-item__wrapper"
+                          ],
+                          "name": "Gallery List Item"
+                        }
+                      ],
+                      "loop": {
+                        "source": "api",
+                        "collection": "",
+                        "itemName": "item",
+                        "sortDir": "desc",
+                        "api": "srcfpucjmn",
+                        "apiSlug": "gibbs-photos-003"
+                      }
+                    },
+                    {
+                      "id": "div-mxhugfjh-34",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div",
+                        "role": "dialog",
+                        "aria-label": "Lightbox"
+                      },
+                      "children": [
+                        {
+                          "id": "div-mxhugfjh-35",
+                          "tag": "div",
+                          "classes": [
+                            "lightbox-description"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "div",
+                            "id": "lightbox-description",
+                            "aria-live": "polite"
+                          },
+                          "name": "Description"
+                        },
+                        {
+                          "id": "button-mxhugfjh-36",
+                          "tag": "button",
+                          "classes": [
+                            "close",
+                            "lightbox-close"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "button",
+                            "aria-label": "Close lightbox"
+                          },
+                          "text": "×"
+                        },
+                        {
+                          "id": "div-mxhugfjh-37",
+                          "tag": "div",
+                          "children": [
+                            {
+                              "id": "img-mxhugfjh-38",
+                              "tag": "img",
+                              "classes": [
+                                "lightbox-content"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "image",
+                                "src": "",
+                                "alt": "",
+                                "decoding": "async"
+                              }
+                            },
+                            {
+                              "id": "video-mxhugfjh-39",
+                              "tag": "video",
+                              "classes": [
+                                "lightbox-video"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "video",
+                                "playsinline": "playsinline",
+                                "controls": "controls"
+                              }
+                            },
+                            {
+                              "id": "iframe-mxhugfjh-40",
+                              "tag": "iframe",
+                              "classes": [
+                                "lightbox-youtube"
+                              ],
+                              "attrs": {
+                                "src": "",
+                                "frameborder": "0",
+                                "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+                                "allowfullscreen": "allowfullscreen"
+                              }
+                            }
+                          ],
+                          "attrs": {
+                            "builder-data-element": "div"
+                          },
+                          "classes": [
+                            "lightbox-media-wrapper"
+                          ]
+                        },
+                        {
+                          "id": "button-mxhugfjh-41",
+                          "tag": "button",
+                          "classes": [
+                            "nav",
+                            "prev"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "button",
+                            "aria-label": "Previous"
+                          },
+                          "children": [
+                            {
+                              "id": "span-mxhugfjh-42",
+                              "tag": "span",
+                              "classes": [
+                                "sr-only"
+                              ],
+                              "text": "Previous",
+                              "attrs": {
+                                "builder-data-element": "span"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "button-mxhugfjh-43",
+                          "tag": "button",
+                          "classes": [
+                            "nav",
+                            "next"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "button",
+                            "aria-label": "Next"
+                          },
+                          "children": [
+                            {
+                              "id": "span-mxhugfjh-44",
+                              "tag": "span",
+                              "classes": [
+                                "sr-only"
+                              ],
+                              "text": "Next",
+                              "attrs": {
+                                "builder-data-element": "span"
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      "classes": [
+                        "lightbox"
+                      ],
+                      "name": "Lightbox"
+                    }
+                  ],
+                  "classes": [
+                    "gallery-item-one",
+                    "gallery__grid--five",
+                    "gallery-panel"
+                  ],
+                  "name": "Gallery All /w Grid, CSS"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            "filter-section"
+          ]
+        }
+      ],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ]
+    },
+    "smiths/smiths-photos004": {
+      "route": "smiths/smiths-photos004",
+      "title": "Smiths Photos PG 4",
+      "root": [
+        {
+          "id": "section-mxhufk0a-4",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-mxhufk0a-5",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "h1-mxhufk0a-6",
+                  "tag": "h1",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Gibbs' Archived Photos (4)",
+                  "classes": [
+                    "page-title"
+                  ]
+                },
+                {
+                  "id": "div-mxidcijz-3988",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "nav-mxhyyeod-208",
+                      "tag": "nav",
+                      "attrs": {
+                        "builder-data-element": "nav",
+                        "aria-label": "Main",
+                        "data-nav-part": "nav"
+                      },
+                      "children": [
+                        {
+                          "id": "div-mxhyyeod-209",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "div"
+                          },
+                          "children": [
+                            {
+                              "id": "ul-mxhyyeod-210",
+                              "tag": "ul",
+                              "attrs": {
+                                "builder-data-element": "nav-list",
+                                "data-nav-part": "list"
+                              },
+                              "children": [
+                                {
+                                  "id": "li-mxhyyeod-211",
+                                  "tag": "li",
+                                  "attrs": {
+                                    "builder-data-element": "nav-item",
+                                    "data-nav-part": "item"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "a-mxhyyeod-212",
+                                      "tag": "a",
+                                      "attrs": {
+                                        "builder-data-element": "nav-link",
+                                        "href": "/smiths-photos",
+                                        "data-nav-part": "link",
+                                        "aria-current": "page"
+                                      },
+                                      "text": "Page 1",
+                                      "classes": []
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "li-mxhyyeod-213",
+                                  "tag": "li",
+                                  "attrs": {
+                                    "builder-data-element": "nav-item",
+                                    "data-nav-part": "item"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "a-mxhyyeod-214",
+                                      "tag": "a",
+                                      "attrs": {
+                                        "builder-data-element": "nav-link",
+                                        "href": "../smiths-photos002",
+                                        "data-nav-part": "link"
+                                      },
+                                      "text": "Page 2",
+                                      "classes": []
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "li-mxhyyeod-215",
+                                  "tag": "li",
+                                  "attrs": {
+                                    "builder-data-element": "nav-item",
+                                    "data-nav-part": "item"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "a-mxhyyeod-216",
+                                      "tag": "a",
+                                      "attrs": {
+                                        "builder-data-element": "nav-link",
+                                        "href": "../smiths-photos003",
+                                        "data-nav-part": "link"
+                                      },
+                                      "text": "Page 3"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "li-mxhyyeod-217",
+                                  "tag": "li",
+                                  "attrs": {
+                                    "builder-data-element": "nav-item",
+                                    "data-nav-part": "item"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "a-mxhyyeod-218",
+                                      "tag": "a",
+                                      "attrs": {
+                                        "builder-data-element": "nav-link",
+                                        "href": "../smiths-photos004",
+                                        "data-nav-part": "link"
+                                      },
+                                      "text": "Page 4",
+                                      "classes": [
+                                        "active-page"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "div-mxhyyeod-221",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "nav-panel",
+                            "data-nav-part": "panel"
+                          },
+                          "children": [],
+                          "classes": [
+                            "archived-sub-menu__wrapper"
+                          ]
+                        }
+                      ],
+                      "classes": [
+                        "archived-sub-menu"
+                      ]
+                    }
+                  ],
+                  "name": "Navigation Wrapper",
+                  "classes": [
+                    "archived-sub-menu__wrapper"
+                  ]
+                }
+              ],
+              "classes": [
+                "site-page-upper__container"
+              ]
+            }
+          ],
+          "classes": [
+            "site-page-upper__section"
+          ],
+          "name": "Upper Section"
+        },
+        {
+          "id": "section-mxhugfjh-26",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-mxhugfjh-27",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": []
+            },
+            {
+              "id": "div-mxhugfjh-28",
+              "tag": "div",
+              "component": "cmp-mxc80o8f-2",
+              "children": [
+                {
+                  "id": "div-mxhugfjh-29",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "loop-mxhugfjh-30",
+                      "tag": "loop",
+                      "attrs": {
+                        "builder-data-element": "loop"
+                      },
+                      "children": [
+                        {
+                          "id": "li-mxhugfjh-31",
+                          "tag": "li",
+                          "attrs": {
+                            "builder-data-element": "div"
+                          },
+                          "children": [
+                            {
+                              "id": "figure-mxhugfjh-32",
+                              "tag": "figure",
+                              "attrs": {
+                                "builder-data-element": "figure",
+                                "data-videolink": "{item.videoLink}",
+                                "data-ytubelink": "{item.ytLink}"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxhugfjh-33",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "{item.permalink}",
+                                    "alt": "{item.image_alt}",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw",
+                                    "data-description": "{item.description}",
+                                    "data-crux": "{item.focal}"
+                                  },
+                                  "classes": [
+                                    "gallery-item__media"
+                                  ]
+                                }
+                              ],
+                              "classes": [
+                                "gallery-item"
+                              ]
+                            }
+                          ],
+                          "classes": [
+                            "gallery-item__wrapper"
+                          ],
+                          "name": "Gallery List Item"
+                        }
+                      ],
+                      "loop": {
+                        "source": "api",
+                        "collection": "",
+                        "itemName": "item",
+                        "sortDir": "desc",
+                        "api": "srcvnb1qnh",
+                        "apiSlug": "gibbs-photos-004"
+                      }
+                    },
+                    {
+                      "id": "div-mxhugfjh-34",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div",
+                        "role": "dialog",
+                        "aria-label": "Lightbox"
+                      },
+                      "children": [
+                        {
+                          "id": "div-mxhugfjh-35",
+                          "tag": "div",
+                          "classes": [
+                            "lightbox-description"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "div",
+                            "id": "lightbox-description",
+                            "aria-live": "polite"
+                          },
+                          "name": "Description"
+                        },
+                        {
+                          "id": "button-mxhugfjh-36",
+                          "tag": "button",
+                          "classes": [
+                            "close",
+                            "lightbox-close"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "button",
+                            "aria-label": "Close lightbox"
+                          },
+                          "text": "×"
+                        },
+                        {
+                          "id": "div-mxhugfjh-37",
+                          "tag": "div",
+                          "children": [
+                            {
+                              "id": "img-mxhugfjh-38",
+                              "tag": "img",
+                              "classes": [
+                                "lightbox-content"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "image",
+                                "src": "",
+                                "alt": "",
+                                "decoding": "async"
+                              }
+                            },
+                            {
+                              "id": "video-mxhugfjh-39",
+                              "tag": "video",
+                              "classes": [
+                                "lightbox-video"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "video",
+                                "playsinline": "playsinline",
+                                "controls": "controls"
+                              }
+                            },
+                            {
+                              "id": "iframe-mxhugfjh-40",
+                              "tag": "iframe",
+                              "classes": [
+                                "lightbox-youtube"
+                              ],
+                              "attrs": {
+                                "src": "",
+                                "frameborder": "0",
+                                "allow": "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+                                "allowfullscreen": "allowfullscreen"
+                              }
+                            }
+                          ],
+                          "attrs": {
+                            "builder-data-element": "div"
+                          },
+                          "classes": [
+                            "lightbox-media-wrapper"
+                          ]
+                        },
+                        {
+                          "id": "button-mxhugfjh-41",
+                          "tag": "button",
+                          "classes": [
+                            "nav",
+                            "prev"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "button",
+                            "aria-label": "Previous"
+                          },
+                          "children": [
+                            {
+                              "id": "span-mxhugfjh-42",
+                              "tag": "span",
+                              "classes": [
+                                "sr-only"
+                              ],
+                              "text": "Previous",
+                              "attrs": {
+                                "builder-data-element": "span"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "button-mxhugfjh-43",
+                          "tag": "button",
+                          "classes": [
+                            "nav",
+                            "next"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "button",
+                            "aria-label": "Next"
+                          },
+                          "children": [
+                            {
+                              "id": "span-mxhugfjh-44",
+                              "tag": "span",
+                              "classes": [
+                                "sr-only"
+                              ],
+                              "text": "Next",
+                              "attrs": {
+                                "builder-data-element": "span"
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      "classes": [
+                        "lightbox"
+                      ],
+                      "name": "Lightbox"
+                    }
+                  ],
+                  "classes": [
+                    "gallery-item-one",
+                    "gallery__grid--five",
+                    "gallery-panel"
+                  ],
+                  "name": "Gallery All /w Grid, CSS"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            "filter-section"
+          ]
+        }
+      ],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ]
     }
   },
   "emitted": {
@@ -13345,7 +14632,10 @@
     "src/pages/news/prince-edward-island.astro": "7ae69ff069b0e9ac",
     "src/pages/news/quebec-2026.astro": "0bb4bdc82ebd5fc3",
     "src/pages/news/theodores-college-graduation.astro": "f6c4672d1c3c3293",
-    "src/pages/smiths-photos.astro": "bec997e6a9b04b7c",
+    "src/pages/smiths-photos.astro": "37243359c886a780",
+    "src/pages/smiths/smiths-photos002.astro": "ec91ec7098af0e43",
+    "src/pages/smiths/smiths-photos003.astro": "12a4acb8f0552293",
+    "src/pages/smiths/smiths-photos004.astro": "e25e75aee05f35fd",
     "src/snippets/snip-mxf6xw0n-1.html": "34efae3e4bf328ce",
     "src/snippets/snip-mxf79hol-2.html": "1af2247d6885b22c",
     "src/styles/generated/framework.css": "af166c848ab7db89",
