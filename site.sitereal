@@ -13913,7 +13913,7 @@
                               "component": "cmp-mx8zz775-2",
                               "props": {
                                 "src": "{item.permalink}",
-                                "focal": "{item.focal}bottom",
+                                "focal": "{item.focal}",
                                 "alt": "{item.image_alt}",
                                 "description": "{item.description}",
                                 "videoLink": "{item.videoLink}",
@@ -13979,7 +13979,7 @@
                               "component": "cmp-mx8zz775-2",
                               "props": {
                                 "src": "{item.permalink}",
-                                "focal": "{item.focal}bottom",
+                                "focal": "{item.focal}",
                                 "alt": "{item.image_alt}",
                                 "description": "{item.description}",
                                 "videoLink": "{item.videoLink}",
@@ -14045,7 +14045,7 @@
                               "component": "cmp-mx8zz775-2",
                               "props": {
                                 "src": "{item.permalink}",
-                                "focal": "{item.focal}bottom",
+                                "focal": "{item.focal}",
                                 "alt": "{item.image_alt}",
                                 "description": "{item.description}",
                                 "videoLink": "{item.videoLink}",
@@ -14111,7 +14111,7 @@
                               "component": "cmp-mx8zz775-2",
                               "props": {
                                 "src": "{item.permalink}",
-                                "focal": "{item.focal}bottom",
+                                "focal": "{item.focal}",
                                 "alt": "{item.image_alt}",
                                 "description": "{item.description}",
                                 "videoLink": "{item.videoLink}",
@@ -14420,7 +14420,7 @@
                               "component": "cmp-mx8zz775-2",
                               "props": {
                                 "src": "{item.permalink}",
-                                "focal": "{item.focal}bottom",
+                                "focal": "{item.focal}",
                                 "alt": "{item.image_alt}",
                                 "description": "{item.description}",
                                 "videoLink": "{item.videoLink}",
@@ -14729,7 +14729,7 @@
                               "component": "cmp-mx8zz775-2",
                               "props": {
                                 "src": "{item.permalink}",
-                                "focal": "{item.focal}bottom",
+                                "focal": "{item.focal}",
                                 "alt": "{item.image_alt}",
                                 "description": "{item.description}",
                                 "videoLink": "{item.videoLink}",
@@ -14795,7 +14795,7 @@
                               "component": "cmp-mx8zz775-2",
                               "props": {
                                 "src": "{item.permalink}",
-                                "focal": "{item.focal}bottom",
+                                "focal": "{item.focal}",
                                 "alt": "{item.image_alt}",
                                 "description": "{item.description}",
                                 "videoLink": "{item.videoLink}",
@@ -15115,7 +15115,7 @@
                               "component": "cmp-mx8zz775-2",
                               "props": {
                                 "src": "{item.permalink}",
-                                "focal": "{item.focal}bottom",
+                                "focal": "{item.focal}",
                                 "alt": "{item.image_alt}",
                                 "description": "{item.description}",
                                 "videoLink": "{item.videoLink}",
@@ -15181,7 +15181,7 @@
                               "component": "cmp-mx8zz775-2",
                               "props": {
                                 "src": "{item.permalink}",
-                                "focal": "{item.focal}bottom",
+                                "focal": "{item.focal}",
                                 "alt": "{item.image_alt}",
                                 "description": "{item.description}",
                                 "videoLink": "{item.videoLink}",
@@ -15247,7 +15247,7 @@
                               "component": "cmp-mx8zz775-2",
                               "props": {
                                 "src": "{item.permalink}",
-                                "focal": "{item.focal}bottom",
+                                "focal": "{item.focal}",
                                 "alt": "{item.image_alt}",
                                 "description": "{item.description}",
                                 "videoLink": "{item.videoLink}",
@@ -15313,7 +15313,7 @@
                               "component": "cmp-mx8zz775-2",
                               "props": {
                                 "src": "{item.permalink}",
-                                "focal": "{item.focal}bottom",
+                                "focal": "{item.focal}",
                                 "alt": "{item.image_alt}",
                                 "description": "{item.description}",
                                 "videoLink": "{item.videoLink}",
@@ -15379,7 +15379,7 @@
                               "component": "cmp-mx8zz775-2",
                               "props": {
                                 "src": "{item.permalink}",
-                                "focal": "{item.focal}bottom",
+                                "focal": "{item.focal}",
                                 "alt": "{item.image_alt}",
                                 "description": "{item.description}",
                                 "videoLink": "{item.videoLink}",
@@ -15445,7 +15445,7 @@
                               "component": "cmp-mx8zz775-2",
                               "props": {
                                 "src": "{item.permalink}",
-                                "focal": "{item.focal}bottom",
+                                "focal": "{item.focal}",
                                 "alt": "{item.image_alt}",
                                 "description": "{item.description}",
                                 "videoLink": "{item.videoLink}",
@@ -17611,10 +17611,10 @@
     "src/pages/news/beat-the-heat.astro": "6db68b7a0e42bf6e",
     "src/pages/news/christmas-gather.astro": "cc52846372f8f8d3",
     "src/pages/news/christmas-hike-plus.astro": "d51be786f570dcd4",
-    "src/pages/news/family-get-together.astro": "febe65b12f604143",
-    "src/pages/news/may-walk-in-arrowhead-park.astro": "688cf76b6b722094",
-    "src/pages/news/prince-edward-island.astro": "7ae69ff069b0e9ac",
-    "src/pages/news/quebec-2026.astro": "0bb4bdc82ebd5fc3",
+    "src/pages/news/family-get-together.astro": "ff82e6e3af6a9533",
+    "src/pages/news/may-walk-in-arrowhead-park.astro": "91dce239517d44e8",
+    "src/pages/news/prince-edward-island.astro": "44670d5422d3cc47",
+    "src/pages/news/quebec-2026.astro": "38fd8e5521d4abea",
     "src/pages/news/theodores-college-graduation.astro": "f991a2d2ea07be58",
     "src/pages/smiths/smiths-photos.astro": "eb84c90a6c93cd9e",
     "src/pages/smiths/smiths-photos002.astro": "e2d64d95a2fbcb4c",

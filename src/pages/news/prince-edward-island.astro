@@ -51,7 +51,7 @@ let princeedwardisland2Entries: Record<string, any>[] = [...(await princeEdwardI
           <>
             {((item.group) === 'group001') && (
               <>
-                <GalleryItemSimple src={item.permalink} alt={item.image_alt} description={item.description} videoLink={item.videoLink} ytLink={item.ytLink} focal={`${item.focal}bottom`} />
+                <GalleryItemSimple src={item.permalink} alt={item.image_alt} description={item.description} videoLink={item.videoLink} ytLink={item.ytLink} focal={item.focal} />
               </>
             )}
           </>
@@ -63,7 +63,7 @@ let princeedwardisland2Entries: Record<string, any>[] = [...(await princeEdwardI
           <>
             {((item.group) === 'group002') && (
               <>
-                <GalleryItemSimple src={item.permalink} alt={item.image_alt} description={item.description} videoLink={item.videoLink} ytLink={item.ytLink} focal={`${item.focal}bottom`} />
+                <GalleryItemSimple src={item.permalink} alt={item.image_alt} description={item.description} videoLink={item.videoLink} ytLink={item.ytLink} focal={item.focal} />
               </>
             )}
           </>
