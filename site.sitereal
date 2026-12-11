@@ -621,6 +621,38 @@
         {
           "selector": ".archived-sub-menu__wrapper",
           "css": "display: flex;\nflex-wrap: wrap;\nflex-direction: column;\nalign-items: center;\njustify-content: center;"
+        },
+        {
+          "selector": ".flipbook-wrapper",
+          "css": "width: 1280px;\nmax-width: 98%;"
+        },
+        {
+          "selector": ".flipbook-wrapper__content",
+          "css": "display: flex;\nflex-direction: row;\njustify-content: space-between;"
+        },
+        {
+          "selector": ".flipbook-wrapper__button-wrapper",
+          "css": "display: flex;\nflex-direction: row;\njustify-content: space-between;\nmargin-bottom: 16px;"
+        },
+        {
+          "selector": ".is-relative",
+          "css": "position: relative;\nheight: 450px;\n@cmedia (width <= 600px) {\n  height: 7rem;\n}"
+        },
+        {
+          "selector": ".flipbook-wrapper__media-content",
+          "css": "margin: 0 auto 32px;\nwidth: 100%;\nmax-width: 1200px;"
+        },
+        {
+          "selector": ".c-flipbook",
+          "css": "width: 100%;\nperspective: 2200px;\ntransform-style: preserve-3d;\nopacity: 1;\nposition: absolute;\nleft: 0;\ntransition: left 0.7s;\ntop: 0;\n.c-flipbook.at-front-cover {\n  left: -25%;\n}\n.c-flipbook.at-rear-cover {\n  left: 25%;\n}\n.c-flipbook:not(.is-ready) * {\n  transition: none !important;\n}\n.c-flipbook:after {\n  content: '';\n  display: table;\n  clear: both;\n}\n.c-flipbook[data-useragent*='MSIE 10.0'] .c-flipbook__page {\n  opacity: 0;\n}\n.c-flipbook[data-useragent*='MSIE 10.0'] .c-flipbook__page.is-active {\n  transition: opacity 0.9s ease,\n      transform 0.9s ease;\n  opacity: 1;\n}\n.c-flipbook[data-useragent*='MSIE 10.0'] .c-flipbook__page.was-active {\n  transition-delay: 2s;\n  transition: opacity 0.9s ease,\n      transform 0.9s ease;\n  opacity: 0;\n}\n.is-calling {\n  transform: rotateY(-20deg) !important;\n}\n.c-flipbook__page {\n  cursor: pointer;\n  overflow: hidden;\n  position: absolute;\n  width: 50%;\n  background: #efeef4;\n  backface-visibility: hidden;\n  transform: rotateY(0);\n  user-select: none;\n  transition: transform 0.9s ease;\n}\n.c-flipbook__page.is-active {\n  z-index: 2;\n}\n.c-flipbook__page.was-active {\n  z-index: 1;\n}\n.c-flipbook__page.is-animating:nth-child(odd) {\n  z-index: 4;\n}\n.c-flipbook__page.is-animating:nth-child(odd) ~ .c-flipbook__page.is-animating {\n  z-index: 3;\n}\n.c-flipbook__page.is-animating + .c-flipbook__page:not(.is-animating):nth-child(odd) {\n  z-index: 1;\n}\n.c-flipbook__page:nth-child(2n) {\n  transform-origin: 100%;\n  left: 0;\n  border-radius: 6px 0 0 6px;\n}\n.c-flipbook__page:nth-child(2n).is-active {\n  transform: rotateY(10deg);\n}\n.c-flipbook__page:nth-child(2n).is-active:hover {\n  transform: rotateY(15deg);\n}\n.c-flipbook__page:nth-child(2n):not(.last-page) {\n  border-right: none;\n}\n.c-flipbook__page:nth-child(2n).is-active:hover {\n  transform: rotateY(5deg);\n}\n.c-flipbook__page:nth-child(odd) {\n  transform-origin: 0;\n  right: 0;\n  transform: rotateY(-180deg);\n  border-radius: 0 6px 6px 0;\n}\n.c-flipbook__page:nth-child(odd).is-active {\n  transform: rotateY(-10deg);\n}\n.c-flipbook__page:nth-child(odd).is-active:hover {\n  transform: rotateY(-15deg);\n}\n.c-flipbook__page:nth-child(odd):not(.first-page) {\n  border-left: none;\n}\n.c-flipbook__page:nth-child(odd).is-active ~ .c-flipbook__page:nth-child(2n) {\n  transform: rotateY(180deg);\n}\n.c-flipbook__page:nth-child(odd).is-active ~ .c-flipbook__page:nth-child(odd) {\n  transform: rotateY(0);\n}\n.c-flipbook__page:nth-child(odd).is-active:hover {\n  transform: rotateY(-5deg);\n}\n.c-flipbook__page.is-active:not(:hover) {\n  transform: rotateY(0deg);\n}\n.c-flipbook__page:before {\n  content: '';\n  position: absolute;\n  z-index: 3;\n  right: 0;\n  width: 100%;\n  height: 100%;\n  background-size: 100% 100%;\n}\n.no-csstransforms3d .c-flipbook__page {\n  display: none;\n}\n.no-csstransforms3d .c-flipbook__page.is-active {\n  display: block;\n  position: relative;\n  float: left;\n}\n.c-flipbook-image {\n  position: relative;\n  z-index: 2;\n  height: auto;\n  width: 100%;\n  display: block;\n  pointer-events: none;\n}\n.c-flipbook__page .ss-loading {\n  font-size: 2rem;\n  position: absolute;\n  z-index: 1;\n  top: 0;\n  bottom: 0;\n  width: 100%;\n  display: flex;\n}\n.c-flipbook__page .ss-loading:before {\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  width: 100%;\n}\n@supports (transition: transform 0.9s ease) and (not (-ms-ime-align: auto)) {\n  .c-flipbook__page {\n    transition: transform 0.9s ease;\n  }\n}"
+        },
+        {
+          "selector": ".image",
+          "css": "object-fit: fill;"
+        },
+        {
+          "selector": ".flipbook-section",
+          "css": "padding-block-start: 0px;"
         }
       ]
     }
@@ -2145,6 +2177,36 @@
           "cemeteries"
         ]
       }
+    },
+    {
+      "id": "snip-mxizb16d-1",
+      "name": "Cora's Flipbook - Footer",
+      "lang": "js",
+      "code": "// from https://flipbook-js.vercel.app\n// https://github.com/taufiqelrahman/flipbook-js\n//\nwindow.flipBook4 = new FlipBook('FlipBook4', {\n\tnextButton: document.getElementById('next-button'),\n\tpreviousButton: document.getElementById('prev-button'),\n\tinitialActivePage: 0, // index of initial page that is opened\n\theight: '450px', // define height\n\tonPageTurn: (_, els) => {\n\t  console.log(els);\n\t},\n});",
+      "enabled": true,
+      "placement": "body-end",
+      "defer": true,
+      "applyTo": {
+        "all": false,
+        "routes": [
+          "coras/coras-flipbook"
+        ]
+      }
+    },
+    {
+      "id": "snip-mxizhaqn-2",
+      "name": "Cora's Flipbook - Header",
+      "lang": "js",
+      "code": "!(function (e, s) {\n  \"object\" == typeof exports && \"undefined\" != typeof module\n    ? (module.exports = s())\n    : \"function\" == typeof define && define.amd\n    ? define(s)\n    : ((e =\n        \"undefined\" != typeof globalThis\n          ? globalThis\n          : e || self).FlipBook = s());\n})(this, function () {\n  \"use strict\";\n  function e(e) {\n    return e &&\n      e.__esModule &&\n      Object.prototype.hasOwnProperty.call(e, \"default\")\n      ? e.default\n      : e;\n  }\n  var s,\n    t = { exports: {} };\n  var i =\n    (s ||\n      ((s = 1),\n      (function (e) {\n        class s {\n          constructor(e, t = {}) {\n            if (!(this instanceof s)) return new s(e, t);\n            (this.options = {\n              nextButton: null,\n              previousButton: null,\n              canClose: !1,\n              arrowKeys: !0,\n              initialActivePage: 0,\n              onPageTurn: () => {},\n              initialCall: !1,\n              width: \"100%\",\n              // height: \"100%\",\n              ...t,\n            }),\n              (this.classNames = {\n                page: \"c-flipbook__page\",\n                hiddenCover: \"hidden-cover\",\n                atFrontCover: \"at-front-cover\",\n                atBackCover: \"at-rear-cover\",\n                firstPage: \"first-page\",\n                lastPage: \"last-page\",\n                isReady: \"is-ready\",\n                isActive: \"is-active\",\n                isCalling: \"is-calling\",\n                isAnimating: \"is-animating\",\n                wasActive: \"was-active\",\n              }),\n              (this.Modernizr = window.Modernizr || { csstransforms3d: !0 }),\n              \"boolean\" != typeof this.Modernizr.preserve3d &&\n                (this.Modernizr.preserve3d = !0),\n              (this.el = \"string\" == typeof e ? document.getElementById(e) : e),\n              (this.el.style.width = this.options.width),\n              (this.el.style.height = this.options.height),\n              this.el.setAttribute(\"data-useragent\", navigator.userAgent),\n              (this.pages = this.el.querySelectorAll(\n                `.${this.classNames.page}, .${this.classNames.hiddenCover}`\n              )),\n              this.options.canClose &&\n                (0 === this.options.initialActivePage &&\n                  this.el.classList.add(this.classNames.atFrontCover),\n                this.pages.item(0).classList.add(this.classNames.firstPage),\n                this.pages\n                  .item(this.pages.length - 1)\n                  .classList.add(this.classNames.lastPage)),\n              this.init();\n          }\n          getActivePages() {\n            return (\n              (this.pages = this.el.querySelectorAll(\n                `.${this.classNames.page}, .${this.classNames.hiddenCover}`\n              )),\n              Array.from(this.pages).reduce(\n                (e, s, t) => (\n                  s.classList.contains(this.classNames.isActive) && e.push(t), e\n                ),\n                []\n              )\n            );\n          }\n          init() {\n            const { el: e, options: t, classNames: i } = this;\n            e.classList.add(i.isReady);\n            const a = t.canClose ? \"even\" : \"odd\",\n              n = t.canClose ? \"odd\" : \"even\";\n            let r,\n              o = Array.from(e.querySelectorAll(`.${i.page}:nth-child(${a})`)),\n              l = Array.from(e.querySelectorAll(`.${i.page}:nth-child(${n})`)),\n              c = t.initialActivePage;\n            if ((1 & c && (c -= 1), t.canClose))\n              0 === t.initialActivePage &&\n                this.pages.item(0).classList.add(i.isActive);\n            else {\n              const s = document.createElement(\"div\");\n              s.classList.add(i.hiddenCover),\n                e.prepend(s.cloneNode()),\n                e.append(s.cloneNode());\n            }\n            ((0 !== t.initialActivePage && t.canClose) || !t.canClose) &&\n              Array.from(this.pages).forEach((e, s) => {\n                (s !== c && s !== c + 1) || e.classList.add(i.isActive);\n              }),\n              t.initialCall && l[0] && (r = s.setupPageCalls(l, i, r)),\n              t.previousButton && (o = [...o, t.previousButton]),\n              t.nextButton && (l = [...l, t.nextButton]),\n              o.forEach((e) =>\n                e.addEventListener(\"click\", () => this.turnPage(\"back\"))\n              ),\n              l.forEach((e) =>\n                e.addEventListener(\"click\", () => {\n                  this.turnPage(\"forward\"), t.initialCall && clearInterval(r);\n                })\n              ),\n              t.arrowKeys &&\n                s.handleArrowKeys(\n                  t,\n                  r,\n                  this.turnPage.bind(this),\n                  this.Modernizr\n                );\n          }\n          isLastPage() {\n            const e = this.getActivePages()[0];\n            return this.pages.length - 1 === e;\n          }\n          isFirstPage() {\n            return 0 === this.getActivePages()[0];\n          }\n          turnPage(e) {\n            const { el: t, options: i, classNames: a, Modernizr: n } = this,\n              r = t.querySelectorAll(`.${a.page}.${a.isActive}`);\n            let o = t.querySelectorAll(`.${a.page}.${a.isAnimating}`);\n            const l = t.querySelectorAll(`.${a.page}, .${a.hiddenCover}`);\n            if (!n.preserve3d && o.length > 2) return;\n            const c = this.getActivePages()[0],\n              d = c + 1,\n              h = c === (i.canClose ? 0 : 1) && \"back\" === e,\n              g =\n                d ===\n                  (i.canClose\n                    ? this.pages.length - 1\n                    : this.pages.length - 2) && \"forward\" === e;\n            if (h || g) return;\n            let v, f;\n            if (\"number\" == typeof e) {\n              const s = 1 & e,\n                t = (i.canClose ? s : !s) ? e : e + 1,\n                a = t - 1;\n              if (a === c) return;\n              a > d\n                ? ((e = \"forward\"), (v = a), (f = v + 1))\n                : ((e = \"back\"), (v = t), (f = v - 1));\n            } else\n              (v = \"forward\" === e ? d + 1 : c - 1),\n                (f = \"forward\" === e ? d + 2 : c - 2);\n            \"forward\" === e && 2 === v && ((v = 1), (f = 2));\n            const p = \"back\" === e ? r.item(0) : r.item(1);\n            let u = l.item(v),\n              m = [u];\n            -1 !== f && (m = [...m, l.item(f)]),\n              (o = [u, p]),\n              r.forEach((e) => {\n                e.classList.remove(a.isActive), e.classList.add(a.wasActive);\n              }),\n              m.forEach((e) => {\n                e && e.classList.add(a.isActive);\n              }),\n              n.csstransforms3d &&\n                o.forEach((e) => {\n                  e && e.classList.add(a.isAnimating);\n                }),\n              s.handleAnimationEnd(o, r, this),\n              i.canClose && s.handleAtCovers(m, a, e, t),\n              i.onPageTurn(t, { pagesActive: r, children: l });\n          }\n          static setupPageCalls(e, s, t) {\n            const i = () => {\n              e[0].classList.add(s.isCalling),\n                setTimeout(() => {\n                  e[0].classList.remove(s.isCalling);\n                }, 900);\n            };\n            return setTimeout(i, 500), setInterval(i, 3e3);\n          }\n          static handleArrowKeys(e, s, t, i) {\n            document.addEventListener(\"keydown\", ({ keyCode: a }) => {\n              const n = i.csstransforms3d ? 39 : 37;\n              a === (i.csstransforms3d ? 37 : 39) && t(\"back\"),\n                a === n && (t(\"forward\"), e.initialCall && clearInterval(s));\n            });\n          }\n          static handleAnimationEnd(e, s, t) {\n            e.forEach((i) => {\n              i &&\n                [\n                  \"webkitTransitionEnd\",\n                  \"oTransitionEnd\",\n                  \"msTransitionEnd\",\n                  \"transitionend\",\n                ].forEach((a) => {\n                  i.addEventListener(a, () => {\n                    e.forEach((e) => {\n                      e && e.classList.remove(t.classNames.isAnimating);\n                    }),\n                      s.forEach((e) => {\n                        e.classList.remove(t.classNames.wasActive);\n                      });\n                  });\n                });\n            });\n          }\n          static handleAtCovers(e, s, t, i) {\n            const a = e[e.length - 1],\n              n = e[0] && e[0].classList.contains(s.lastPage),\n              r = a && a.classList.contains(s.firstPage);\n            \"back\" === t && r\n              ? (i.classList.remove(s.atBackCover),\n                i.classList.add(s.atFrontCover))\n              : \"forward\" === t && n\n              ? (i.classList.remove(s.atFrontCover),\n                i.classList.add(s.atBackCover))\n              : (i.classList.remove(s.atBackCover),\n                i.classList.remove(s.atFrontCover));\n          }\n        }\n        \"undefined\" != typeof self && self, (e.exports = s);\n      })(t)),\n    t.exports);\n  return e(i);\n});\n",
+      "enabled": true,
+      "placement": "head",
+      "defer": true,
+      "applyTo": {
+        "all": false,
+        "routes": [
+          "coras/coras-flipbook"
+        ]
+      }
     }
   ],
   "files": "astro",
@@ -2844,6 +2906,28 @@
           "type": "text"
         }
       ]
+    },
+    {
+      "id": "srcq3oxwk8",
+      "name": "Cora's Flipbook",
+      "slug": "coras-flipbook",
+      "kind": "file",
+      "url": "",
+      "file": "src/data/coras-flipbook.json",
+      "fields": [
+        {
+          "key": "id",
+          "type": "text"
+        },
+        {
+          "key": "permalink",
+          "type": "image"
+        },
+        {
+          "key": "image_alt",
+          "type": "text"
+        }
+      ]
     }
   ],
   "media": {
@@ -2875,6 +2959,10 @@
       {
         "id": "c-m9n2hd",
         "name": "favourites"
+      },
+      {
+        "id": "c-0w8z97",
+        "name": "Flipbook"
       }
     ],
     "assets": {
@@ -3036,6 +3124,81 @@
       },
       "uploads/cemetery005.jpg": {
         "collection": "c-ve2yao"
+      },
+      "uploads/coras-flipbook-images025.jpg": {
+        "collection": "c-0w8z97"
+      },
+      "uploads/coras-flipbook-images024.jpg": {
+        "collection": "c-0w8z97"
+      },
+      "uploads/coras-flipbook-images023.jpg": {
+        "collection": "c-0w8z97"
+      },
+      "uploads/coras-flipbook-images022.jpg": {
+        "collection": "c-0w8z97"
+      },
+      "uploads/coras-flipbook-images021.jpg": {
+        "collection": "c-0w8z97"
+      },
+      "uploads/coras-flipbook-images020.jpg": {
+        "collection": "c-0w8z97"
+      },
+      "uploads/coras-flipbook-images019.jpg": {
+        "collection": "c-0w8z97"
+      },
+      "uploads/coras-flipbook-images018.jpg": {
+        "collection": "c-0w8z97"
+      },
+      "uploads/coras-flipbook-images017.jpg": {
+        "collection": "c-0w8z97"
+      },
+      "uploads/coras-flipbook-images016.jpg": {
+        "collection": "c-0w8z97"
+      },
+      "uploads/coras-flipbook-images015.jpg": {
+        "collection": "c-0w8z97"
+      },
+      "uploads/coras-flipbook-images014.jpg": {
+        "collection": "c-0w8z97"
+      },
+      "uploads/coras-flipbook-images013.jpg": {
+        "collection": "c-0w8z97"
+      },
+      "uploads/coras-flipbook-images012.jpg": {
+        "collection": "c-0w8z97"
+      },
+      "uploads/coras-flipbook-images011.jpg": {
+        "collection": "c-0w8z97"
+      },
+      "uploads/coras-flipbook-images010.jpg": {
+        "collection": "c-0w8z97"
+      },
+      "uploads/coras-flipbook-images009.jpg": {
+        "collection": "c-0w8z97"
+      },
+      "uploads/coras-flipbook-images008.jpg": {
+        "collection": "c-0w8z97"
+      },
+      "uploads/coras-flipbook-images007.jpg": {
+        "collection": "c-0w8z97"
+      },
+      "uploads/coras-flipbook-images006.jpg": {
+        "collection": "c-0w8z97"
+      },
+      "uploads/coras-flipbook-images005.jpg": {
+        "collection": "c-0w8z97"
+      },
+      "uploads/coras-flipbook-images004.jpg": {
+        "collection": "c-0w8z97"
+      },
+      "uploads/coras-flipbook-images003.jpg": {
+        "collection": "c-0w8z97"
+      },
+      "uploads/coras-flipbook-images002.jpg": {
+        "collection": "c-0w8z97"
+      },
+      "uploads/coras-flipbook-images001.jpg": {
+        "collection": "c-0w8z97"
       }
     }
   },
@@ -3648,7 +3811,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "#",
+                                        "href": "../coras/coras-flipbook",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Flipbook"
@@ -3945,6 +4108,783 @@
         }
       ]
     },
+    "coras/coras-flipbook": {
+      "route": "coras/coras-flipbook",
+      "title": "Cora's Flipbook",
+      "root": [
+        {
+          "id": "section-mxizczsu-3665",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-mxizczsu-3666",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "h1-mxizczsu-3667",
+                  "tag": "h1",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Cora's Flipbook",
+                  "classes": [
+                    "page-title"
+                  ]
+                },
+                {
+                  "id": "div-mxizczsu-3668",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "nav-mxizczsu-3669",
+                      "tag": "nav",
+                      "attrs": {
+                        "builder-data-element": "nav",
+                        "aria-label": "Main",
+                        "data-nav-part": "nav"
+                      },
+                      "children": [
+                        {
+                          "id": "div-mxizczsu-3670",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "div"
+                          },
+                          "children": [
+                            {
+                              "id": "ul-mxizczsu-3671",
+                              "tag": "ul",
+                              "attrs": {
+                                "builder-data-element": "nav-list",
+                                "data-nav-part": "list"
+                              },
+                              "children": [
+                                {
+                                  "id": "li-mxizczsu-3672",
+                                  "tag": "li",
+                                  "attrs": {
+                                    "builder-data-element": "nav-item",
+                                    "data-nav-part": "item"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "a-mxizczsu-3673",
+                                      "tag": "a",
+                                      "attrs": {
+                                        "builder-data-element": "nav-link",
+                                        "href": "/coras-photos",
+                                        "data-nav-part": "link",
+                                        "aria-current": "page"
+                                      },
+                                      "text": "Page 1",
+                                      "classes": []
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "li-mxizczsu-3674",
+                                  "tag": "li",
+                                  "attrs": {
+                                    "builder-data-element": "nav-item",
+                                    "data-nav-part": "item"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "a-mxizczsu-3675",
+                                      "tag": "a",
+                                      "attrs": {
+                                        "builder-data-element": "nav-link",
+                                        "href": "../coras-photos002",
+                                        "data-nav-part": "link"
+                                      },
+                                      "text": "Page 2",
+                                      "classes": []
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "li-mxizczsu-3676",
+                                  "tag": "li",
+                                  "attrs": {
+                                    "builder-data-element": "nav-item",
+                                    "data-nav-part": "item"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "a-mxizczsu-3677",
+                                      "tag": "a",
+                                      "attrs": {
+                                        "builder-data-element": "nav-link",
+                                        "href": "../coras-photos003",
+                                        "data-nav-part": "link"
+                                      },
+                                      "text": "Page 3"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "li-mxizczsu-3678",
+                                  "tag": "li",
+                                  "attrs": {
+                                    "builder-data-element": "nav-item",
+                                    "data-nav-part": "item"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "a-mxizczsu-3679",
+                                      "tag": "a",
+                                      "attrs": {
+                                        "builder-data-element": "nav-link",
+                                        "href": "../coras-photos004",
+                                        "data-nav-part": "link"
+                                      },
+                                      "text": "Page 4",
+                                      "classes": []
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "li-mxizczsu-3680",
+                                  "tag": "li",
+                                  "attrs": {
+                                    "builder-data-element": "nav-item",
+                                    "data-nav-part": "item"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "a-mxizczsu-3681",
+                                      "tag": "a",
+                                      "attrs": {
+                                        "builder-data-element": "nav-link",
+                                        "href": "../coras-flipbook",
+                                        "data-nav-part": "link"
+                                      },
+                                      "text": "Flipbook",
+                                      "classes": [
+                                        "active-page"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "div-mxizczsu-3682",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "nav-panel",
+                            "data-nav-part": "panel"
+                          },
+                          "children": [],
+                          "classes": [
+                            "archived-sub-menu__wrapper"
+                          ]
+                        }
+                      ],
+                      "classes": [
+                        "archived-sub-menu"
+                      ]
+                    }
+                  ],
+                  "name": "Navigation Wrapper",
+                  "classes": [
+                    "archived-sub-menu__wrapper"
+                  ]
+                }
+              ],
+              "classes": [
+                "site-page-upper__container"
+              ]
+            }
+          ],
+          "classes": [
+            "site-page-upper__section"
+          ],
+          "name": "Upper Section"
+        },
+        {
+          "id": "section-mxize2og-9152",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-mxize2og-9153",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "div-mxizelsv-9154",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "flex"
+                  },
+                  "children": [
+                    {
+                      "id": "div-mxizisge-14625",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "flex"
+                      },
+                      "children": [
+                        {
+                          "id": "button-mxizj2jd-20095",
+                          "tag": "button",
+                          "classes": [
+                            "flipbook-wrapper__prev-button",
+                            "btn--primary",
+                            "button"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "button",
+                            "id": "prev-button"
+                          },
+                          "text": "prev",
+                          "name": "Flipbook Prev Button"
+                        },
+                        {
+                          "id": "button-mxizj302-20096",
+                          "tag": "button",
+                          "classes": [
+                            "flipbook-wrapper__next-button",
+                            "btn--primary",
+                            "button"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "button",
+                            "id": "next-button"
+                          },
+                          "text": "next",
+                          "name": "Flipbook Next Button"
+                        }
+                      ],
+                      "name": "Flipbook Button Wrapper",
+                      "classes": [
+                        "flipbook-wrapper__button-wrapper",
+                        "level"
+                      ]
+                    },
+                    {
+                      "id": "div-mxizirqh-14624",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "flex"
+                      },
+                      "children": [
+                        {
+                          "id": "div-mxizl77j-25566",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "flex",
+                            "id": "FlipBook4"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mxizlhko-31036",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxizpg7t-36513",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "/uploads/coras-flipbook-images001.jpg",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "name": "Flipbook Page Media",
+                                  "classes": [
+                                    "flipbook-wrapper__page-media",
+                                    "image"
+                                  ]
+                                }
+                              ],
+                              "name": "(1) Flipbook Media Page",
+                              "classes": [
+                                "flipbook-wrapper__media-page",
+                                "c-flipbook__page"
+                              ]
+                            },
+                            {
+                              "id": "div-mxj16lo1-36518",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxj16lo1-36520",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "/uploads/coras-flipbook-images002.jpg",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "name": "Flipbook Page Media",
+                                  "classes": [
+                                    "flipbook-wrapper__page-media",
+                                    "image"
+                                  ]
+                                }
+                              ],
+                              "name": "(2) Flipbook Media Page",
+                              "classes": [
+                                "flipbook-wrapper__media-page",
+                                "c-flipbook__page"
+                              ]
+                            },
+                            {
+                              "id": "div-mxj178e3-36523",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxj178e3-36525",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "/uploads/coras-flipbook-images003.jpg",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "name": "Flipbook Page Media",
+                                  "classes": [
+                                    "flipbook-wrapper__page-media",
+                                    "image"
+                                  ]
+                                }
+                              ],
+                              "name": "(3) Flipbook Media Page",
+                              "classes": [
+                                "flipbook-wrapper__media-page",
+                                "c-flipbook__page"
+                              ]
+                            },
+                            {
+                              "id": "div-mxj17b48-36527",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxj17b48-36530",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "/uploads/coras-flipbook-images004.jpg",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "name": "Flipbook Page Media",
+                                  "classes": [
+                                    "flipbook-wrapper__page-media",
+                                    "image"
+                                  ]
+                                }
+                              ],
+                              "name": "(4) Flipbook Media Page",
+                              "classes": [
+                                "flipbook-wrapper__media-page",
+                                "c-flipbook__page"
+                              ]
+                            },
+                            {
+                              "id": "div-mxj1aq33-36531",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxj1aq33-36532",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "/uploads/coras-flipbook-images005.jpg",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "name": "Flipbook Page Media",
+                                  "classes": [
+                                    "flipbook-wrapper__page-media",
+                                    "image"
+                                  ]
+                                }
+                              ],
+                              "name": "(5) Flipbook Media Page",
+                              "classes": [
+                                "flipbook-wrapper__media-page",
+                                "c-flipbook__page"
+                              ]
+                            },
+                            {
+                              "id": "div-mxj1b0g7-36533",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxj1b0g7-36534",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "/uploads/coras-flipbook-images006.jpg",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "name": "Flipbook Page Media",
+                                  "classes": [
+                                    "flipbook-wrapper__page-media",
+                                    "image"
+                                  ]
+                                }
+                              ],
+                              "name": "(6) Flipbook Media Page",
+                              "classes": [
+                                "flipbook-wrapper__media-page",
+                                "c-flipbook__page"
+                              ]
+                            },
+                            {
+                              "id": "div-mxj1bee2-36535",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxj1bee2-36536",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "/uploads/coras-flipbook-images007.jpg",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "name": "Flipbook Page Media",
+                                  "classes": [
+                                    "flipbook-wrapper__page-media",
+                                    "image"
+                                  ]
+                                }
+                              ],
+                              "name": "(7) Flipbook Media Page",
+                              "classes": [
+                                "flipbook-wrapper__media-page",
+                                "c-flipbook__page"
+                              ]
+                            },
+                            {
+                              "id": "div-mxj1bpiz-36537",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxj1bpiz-36538",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "/uploads/coras-flipbook-images008.jpg",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "name": "Flipbook Page Media",
+                                  "classes": [
+                                    "flipbook-wrapper__page-media",
+                                    "image"
+                                  ]
+                                }
+                              ],
+                              "name": "(8) Flipbook Media Page",
+                              "classes": [
+                                "flipbook-wrapper__media-page",
+                                "c-flipbook__page"
+                              ]
+                            },
+                            {
+                              "id": "div-mxj20bs5-36959",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxj20bs5-36960",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "/uploads/coras-flipbook-images009.jpg",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "name": "Flipbook Page Media",
+                                  "classes": [
+                                    "flipbook-wrapper__page-media",
+                                    "image"
+                                  ]
+                                }
+                              ],
+                              "name": "(9) Flipbook Media Page",
+                              "classes": [
+                                "flipbook-wrapper__media-page",
+                                "c-flipbook__page"
+                              ]
+                            },
+                            {
+                              "id": "div-mxj20el2-36961",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxj20el2-36962",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "/uploads/coras-flipbook-images010.jpg",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "name": "Flipbook Page Media",
+                                  "classes": [
+                                    "flipbook-wrapper__page-media",
+                                    "image"
+                                  ]
+                                }
+                              ],
+                              "name": "(10) Flipbook Media Page",
+                              "classes": [
+                                "flipbook-wrapper__media-page",
+                                "c-flipbook__page"
+                              ]
+                            },
+                            {
+                              "id": "div-mxj20him-36963",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxj20him-36964",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "/uploads/coras-flipbook-images011.jpg",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "name": "Flipbook Page Media",
+                                  "classes": [
+                                    "flipbook-wrapper__page-media",
+                                    "image"
+                                  ]
+                                }
+                              ],
+                              "name": "(11) Flipbook Media Page",
+                              "classes": [
+                                "flipbook-wrapper__media-page",
+                                "c-flipbook__page"
+                              ]
+                            },
+                            {
+                              "id": "div-mxj20kgn-36965",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxj20kgn-36966",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "/uploads/coras-flipbook-images012.jpg",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "name": "Flipbook Page Media",
+                                  "classes": [
+                                    "flipbook-wrapper__page-media",
+                                    "image"
+                                  ]
+                                }
+                              ],
+                              "name": "(12) Flipbook Media Page",
+                              "classes": [
+                                "flipbook-wrapper__media-page",
+                                "c-flipbook__page"
+                              ]
+                            },
+                            {
+                              "id": "div-mxj20n18-36967",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxj20n18-36968",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "/uploads/coras-flipbook-images013.jpg",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "name": "Flipbook Page Media",
+                                  "classes": [
+                                    "flipbook-wrapper__page-media",
+                                    "image"
+                                  ]
+                                }
+                              ],
+                              "name": "(13) Flipbook Media Page",
+                              "classes": [
+                                "flipbook-wrapper__media-page",
+                                "c-flipbook__page"
+                              ]
+                            },
+                            {
+                              "id": "div-mxj20pw0-36969",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxj20pw0-36970",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "/uploads/coras-flipbook-images014.jpg",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "name": "Flipbook Page Media",
+                                  "classes": [
+                                    "flipbook-wrapper__page-media",
+                                    "image"
+                                  ]
+                                }
+                              ],
+                              "name": "(14) Flipbook Media Page",
+                              "classes": [
+                                "flipbook-wrapper__media-page",
+                                "c-flipbook__page"
+                              ]
+                            },
+                            {
+                              "id": "div-mxj207uy-36957",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxj207uy-36958",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "/uploads/coras-flipbook-images015.jpg",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "name": "Flipbook Page Media",
+                                  "classes": [
+                                    "flipbook-wrapper__page-media",
+                                    "image"
+                                  ]
+                                }
+                              ],
+                              "name": "(15) Flipbook Media Page",
+                              "classes": [
+                                "flipbook-wrapper__media-page",
+                                "c-flipbook__page"
+                              ]
+                            }
+                          ],
+                          "name": "Flipbook Media Wrapper",
+                          "classes": [
+                            "flipbook-wrapper__media-wrapper",
+                            "c-flipbook"
+                          ]
+                        }
+                      ],
+                      "name": "Flipbook Media Content",
+                      "classes": [
+                        "flipbook-wrapper__media-content",
+                        "is-relative",
+                        "is-flex"
+                      ]
+                    }
+                  ],
+                  "name": "Flipbook Content",
+                  "classes": [
+                    "flipbook-wrapper__content",
+                    "content"
+                  ]
+                }
+              ],
+              "name": "Flipbook Wrapper",
+              "classes": [
+                "flipbook-wrapper"
+              ]
+            }
+          ],
+          "classes": [
+            "flipbook-section"
+          ]
+        }
+      ],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ]
+    },
     "coras/coras-photos002": {
       "route": "coras/coras-photos002",
       "title": "Coras Photos PG 2",
@@ -4103,7 +5043,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "#",
+                                        "href": "../coras-flipbook",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Flipbook"
@@ -4559,7 +5499,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "#",
+                                        "href": "../coras-flipbook",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Flipbook"
@@ -5015,7 +5955,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "#",
+                                        "href": "../coras-flipbook",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Flipbook"
@@ -14585,6 +15525,8 @@
   },
   "emitted": {
     "public/scripts/nav.js": "a72c00765ce02ef4",
+    "public/scripts/snippets/snip-mxizb16d-1.js": "b193a97589c0018b",
+    "public/scripts/snippets/snip-mxizhaqn-2.js": "ff670d6e5c05648c",
     "src/components/Filter.astro": "60ea8d28d842370d",
     "src/components/FilterNavigation.astro": "0c1f9ff73c48df21",
     "src/components/GalleryItemSimple.astro": "5267a576f1b5fc61",
@@ -14596,6 +15538,7 @@
     "src/components/snippets/LeafletMapsHeaderSnippet.astro": "124b99decfbb95c3",
     "src/data/sources/beat-the-heat.js": "f16ad4622be0805b",
     "src/data/sources/cemeteries.js": "f5a907bf84cbc9be",
+    "src/data/sources/coras-flipbook.js": "56d8e64da7673c51",
     "src/data/sources/coras-photos-001.js": "0923146f4ea0e225",
     "src/data/sources/coras-photos-002.js": "175ffd4ee6759c85",
     "src/data/sources/coras-photos-003.js": "7232dd1d7f5087e9",
@@ -14613,10 +15556,11 @@
     "src/layouts/Base.astro": "6faed40e96f7ea8c",
     "src/layouts/NotFound.astro": "b5da293840b4c942",
     "src/pages/cemeteries.astro": "35c9d04530bee947",
-    "src/pages/coras-photos.astro": "205b04ab21bb3ec4",
-    "src/pages/coras/coras-photos002.astro": "3c5c83642f846fec",
-    "src/pages/coras/coras-photos003.astro": "8e8c01ea5b72191c",
-    "src/pages/coras/coras-photos004.astro": "fdd7d6ecbea15b00",
+    "src/pages/coras-photos.astro": "54de77d62120fb41",
+    "src/pages/coras/coras-flipbook.astro": "c9853d0340636682",
+    "src/pages/coras/coras-photos002.astro": "d854407de50f1d4c",
+    "src/pages/coras/coras-photos003.astro": "37b43e5f4342cfd4",
+    "src/pages/coras/coras-photos004.astro": "2e9703b6e09fcc03",
     "src/pages/gallery.astro": "48cb9f718107d424",
     "src/pages/gibbs-photos.astro": "f1f4181d72b0c934",
     "src/pages/gibbs/gibbs-photos002.astro": "38c3dbf5eaae2d6c",
@@ -14639,7 +15583,7 @@
     "src/snippets/snip-mxf6xw0n-1.html": "34efae3e4bf328ce",
     "src/snippets/snip-mxf79hol-2.html": "1af2247d6885b22c",
     "src/styles/generated/framework.css": "af166c848ab7db89",
-    "src/styles/generated/global.css": "f1d5a8ff6a36008b",
+    "src/styles/generated/global.css": "11dd2d0a940fc9b4",
     "src/styles/generated/reset.css": "0d701446b73740b0",
     "src/styles/generated/templates/tpl-mxer7mgu-1.css": "d1a73bb3000f3382"
   }
