@@ -1,15 +1,15 @@
 ---
-import '../styles/generated/reset.css';
-import Base from '../layouts/Base.astro';
-import Filter from '../components/Filter.astro';
-import SiterealImage from '../components/SiterealImage.astro';
-import '../styles/generated/framework.css';
-import '../styles/generated/global.css';
-import '../styles/generated/templates/tpl-mxer7mgu-1.css';
-import { gibbsPhotos001 } from "../data/sources/gibbs-photos-001.js";
-let gibbsphotos001Entries: Record<string, any>[] = [...(await gibbsPhotos001())];
+import '../../styles/generated/reset.css';
+import Base from '../../layouts/Base.astro';
+import Filter from '../../components/Filter.astro';
+import SiterealImage from '../../components/SiterealImage.astro';
+import '../../styles/generated/framework.css';
+import '../../styles/generated/global.css';
+import '../../styles/generated/templates/tpl-mxer7mgu-1.css';
+import { corasPhotos001 } from "../../data/sources/coras-photos-001.js";
+let corasphotos001Entries: Record<string, any>[] = [...(await corasPhotos001())];
 ---
-<Base title="Gibbs Photos" siteName="builds" canonical="https://staging.natterings.ca/gibbs-photos" lang="en-CA">
+<Base title="Cora's Photos" siteName="builds" canonical="https://staging.natterings.ca/coras/coras-photos" lang="en-CA">
   <Fragment slot="head">
     <link rel="icon" href="/favicon.svg?v=71b5bc0159" type="image/svg+xml" />
     <meta property="og:locale" content="en_CA" />
@@ -17,25 +17,25 @@ let gibbsphotos001Entries: Record<string, any>[] = [...(await gibbsPhotos001())]
   </Fragment>
   <section class="site-page-upper__section" builder-data-element="section">
     <div class="site-page-upper__container" builder-data-element="container">
-      <h1 class="page-title" builder-data-element="heading">Gibbs' Archived Photos (1)</h1>
+      <h1 class="page-title" builder-data-element="heading">Cora's Archived Photos (1)</h1>
       <div class="archived-sub-menu__wrapper" builder-data-element="div">
         <nav class="archived-sub-menu" builder-data-element="nav" aria-label="Main" data-nav-part="nav">
           <div builder-data-element="div">
             <ul builder-data-element="nav-list" data-nav-part="list">
               <li builder-data-element="nav-item" data-nav-part="item">
-                <a class="active-page" builder-data-element="nav-link" href="/gibbs-photos" data-nav-part="link" aria-current="page">Page 1</a>
+                <a class="active-page" builder-data-element="nav-link" href="#" data-nav-part="link" aria-current="page">Page 1</a>
               </li>
               <li builder-data-element="nav-item" data-nav-part="item">
-                <a builder-data-element="nav-link" href="../gibbs/gibbs-photos002" data-nav-part="link">Page 2</a>
+                <a builder-data-element="nav-link" href="../coras-photos002" data-nav-part="link">Page 2</a>
               </li>
               <li builder-data-element="nav-item" data-nav-part="item">
-                <a builder-data-element="nav-link" href="../gibbs/gibbs-photos003" data-nav-part="link">Page 3</a>
+                <a builder-data-element="nav-link" href="../coras-photos003" data-nav-part="link">Page 3</a>
               </li>
               <li builder-data-element="nav-item" data-nav-part="item">
-                <a builder-data-element="nav-link" href="../gibbs/gibbs-photos004" data-nav-part="link">Page 4</a>
+                <a builder-data-element="nav-link" href="../coras-photos004" data-nav-part="link">Page 4</a>
               </li>
               <li builder-data-element="nav-item" data-nav-part="item">
-                <a builder-data-element="nav-link" href="../gibbs/gibbs-photos005" data-nav-part="link">Page 5</a>
+                <a builder-data-element="nav-link" href="../coras-flipbook" data-nav-part="link">Flipbook</a>
               </li>
             </ul>
           </div>
@@ -48,7 +48,7 @@ let gibbsphotos001Entries: Record<string, any>[] = [...(await gibbsPhotos001())]
     <div builder-data-element="container"></div>
     <Filter>
       <div class="gallery-item-one gallery__grid--five gallery-panel" builder-data-element="div">
-        {gibbsphotos001Entries.map((item) => (
+        {corasphotos001Entries.map((item) => (
           <li class="gallery-item__wrapper" builder-data-element="div">
             <figure class="gallery-item" builder-data-element="figure" data-videolink={item.videoLink} data-ytubelink={item.ytLink}>
               <SiterealImage src={item.permalink} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={item?.permalink_resolution} remoteSrcset={item?.permalink_srcset || undefined} remoteWidth={item?.permalink_width || undefined} remoteHeight={item?.permalink_height || undefined} class="gallery-item__media" builder-data-element="image" alt={item.image_alt} sizes="100vw" data-description={item.description} data-crux={item.focal} style={item?.permalink_focus ? `object-position: ${item?.permalink_focus}` : undefined} />

@@ -12,12 +12,12 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://staging.natterings.ca/coras-photos</loc>
+    <loc>https://staging.natterings.ca/coras/coras-flipbook</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://staging.natterings.ca/coras/coras-flipbook</loc>
+    <loc>https://staging.natterings.ca/coras/coras-photos</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.7</priority>
   </url>
@@ -42,7 +42,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://staging.natterings.ca/gibbs-photos</loc>
+    <loc>https://staging.natterings.ca/gibbs/gibbs-photos</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.7</priority>
   </url>
@@ -107,7 +107,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://staging.natterings.ca/smiths-photos</loc>
+    <loc>https://staging.natterings.ca/smiths/smiths-photos</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.7</priority>
   </url>

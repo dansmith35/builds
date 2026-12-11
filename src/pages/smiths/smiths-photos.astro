@@ -1,15 +1,15 @@
 ---
-import '../styles/generated/reset.css';
-import Base from '../layouts/Base.astro';
-import Filter from '../components/Filter.astro';
-import SiterealImage from '../components/SiterealImage.astro';
-import '../styles/generated/framework.css';
-import '../styles/generated/global.css';
-import '../styles/generated/templates/tpl-mxer7mgu-1.css';
-import { corasPhotos001 } from "../data/sources/coras-photos-001.js";
+import '../../styles/generated/reset.css';
+import Base from '../../layouts/Base.astro';
+import Filter from '../../components/Filter.astro';
+import SiterealImage from '../../components/SiterealImage.astro';
+import '../../styles/generated/framework.css';
+import '../../styles/generated/global.css';
+import '../../styles/generated/templates/tpl-mxer7mgu-1.css';
+import { corasPhotos001 } from "../../data/sources/coras-photos-001.js";
 let corasphotos001Entries: Record<string, any>[] = [...(await corasPhotos001())];
 ---
-<Base title="Coras Photos" siteName="builds" canonical="https://staging.natterings.ca/coras-photos" lang="en-CA">
+<Base title="Smiths Photos" siteName="builds" canonical="https://staging.natterings.ca/smiths/smiths-photos" lang="en-CA">
   <Fragment slot="head">
     <link rel="icon" href="/favicon.svg?v=71b5bc0159" type="image/svg+xml" />
     <meta property="og:locale" content="en_CA" />
@@ -17,25 +17,22 @@ let corasphotos001Entries: Record<string, any>[] = [...(await corasPhotos001())]
   </Fragment>
   <section class="site-page-upper__section" builder-data-element="section">
     <div class="site-page-upper__container" builder-data-element="container">
-      <h1 class="page-title" builder-data-element="heading">Cora's Archived Photos (1)</h1>
+      <h1 class="page-title" builder-data-element="heading">Smith's Archived Photos (1)</h1>
       <div class="archived-sub-menu__wrapper" builder-data-element="div">
         <nav class="archived-sub-menu" builder-data-element="nav" aria-label="Main" data-nav-part="nav">
           <div builder-data-element="div">
             <ul builder-data-element="nav-list" data-nav-part="list">
               <li builder-data-element="nav-item" data-nav-part="item">
-                <a class="active-page" builder-data-element="nav-link" href="/coras-photos" data-nav-part="link" aria-current="page">Page 1</a>
+                <a class="active-page" builder-data-element="nav-link" href="smiths-photos" data-nav-part="link" aria-current="page">Page 1</a>
               </li>
               <li builder-data-element="nav-item" data-nav-part="item">
-                <a builder-data-element="nav-link" href="../coras/coras-photos002" data-nav-part="link">Page 2</a>
+                <a builder-data-element="nav-link" href="smiths-photos002" data-nav-part="link">Page 2</a>
               </li>
               <li builder-data-element="nav-item" data-nav-part="item">
-                <a builder-data-element="nav-link" href="../coras/coras-photos003" data-nav-part="link">Page 3</a>
+                <a builder-data-element="nav-link" href="smiths-photos003" data-nav-part="link">Page 3</a>
               </li>
               <li builder-data-element="nav-item" data-nav-part="item">
-                <a builder-data-element="nav-link" href="../coras/coras-photos004" data-nav-part="link">Page 4</a>
-              </li>
-              <li builder-data-element="nav-item" data-nav-part="item">
-                <a builder-data-element="nav-link" href="../coras/coras-flipbook" data-nav-part="link">Flipbook</a>
+                <a builder-data-element="nav-link" href="smiths-photos004" data-nav-part="link">Page 4</a>
               </li>
             </ul>
           </div>
