@@ -13299,7 +13299,7 @@
                   "attrs": {
                     "builder-data-element": "heading"
                   },
-                  "text": "Cora's Archived Photos (2)",
+                  "text": "Smith's Archived Photos (2)",
                   "classes": [
                     "page-title"
                   ]
@@ -13734,7 +13734,7 @@
                   "attrs": {
                     "builder-data-element": "heading"
                   },
-                  "text": "Gibbs' Archived Photos (3)",
+                  "text": "Smith's Archived Photos (3)",
                   "classes": [
                     "page-title"
                   ]
@@ -14170,7 +14170,7 @@
                   "attrs": {
                     "builder-data-element": "heading"
                   },
-                  "text": "Gibbs' Archived Photos (4)",
+                  "text": "Smith's Archived Photos (4)",
                   "classes": [
                     "page-title"
                   ]
@@ -14633,9 +14633,9 @@
     "src/pages/news/quebec-2026.astro": "0bb4bdc82ebd5fc3",
     "src/pages/news/theodores-college-graduation.astro": "f6c4672d1c3c3293",
     "src/pages/smiths-photos.astro": "37243359c886a780",
-    "src/pages/smiths/smiths-photos002.astro": "ec91ec7098af0e43",
-    "src/pages/smiths/smiths-photos003.astro": "12a4acb8f0552293",
-    "src/pages/smiths/smiths-photos004.astro": "e25e75aee05f35fd",
+    "src/pages/smiths/smiths-photos002.astro": "200f568b1c6cfaba",
+    "src/pages/smiths/smiths-photos003.astro": "182e9a307374673c",
+    "src/pages/smiths/smiths-photos004.astro": "670422a743a595d3",
     "src/snippets/snip-mxf6xw0n-1.html": "34efae3e4bf328ce",
     "src/snippets/snip-mxf79hol-2.html": "1af2247d6885b22c",
     "src/styles/generated/framework.css": "af166c848ab7db89",
