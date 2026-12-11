@@ -18,28 +18,30 @@ let corasphotos003Entries: Record<string, any>[] = [...(await corasPhotos003())]
   <section class="site-page-upper__section" builder-data-element="section">
     <div class="site-page-upper__container" builder-data-element="container">
       <h1 class="page-title" builder-data-element="heading">Cora's Archived Photos (3)</h1>
-      <nav class="archived-sub-menu" builder-data-element="nav" aria-label="Main" data-nav-part="nav">
-        <div builder-data-element="div">
-          <ul builder-data-element="nav-list" data-nav-part="list">
-            <li builder-data-element="nav-item" data-nav-part="item">
-              <a builder-data-element="nav-link" href="/coras-photos" data-nav-part="link" aria-current="page">Page 1</a>
-            </li>
-            <li builder-data-element="nav-item" data-nav-part="item">
-              <a builder-data-element="nav-link" href="../coras-photos002" data-nav-part="link">Page 2</a>
-            </li>
-            <li builder-data-element="nav-item" data-nav-part="item">
-              <a class="active-page" builder-data-element="nav-link" href="../coras-photos003" data-nav-part="link">Page 3</a>
-            </li>
-            <li builder-data-element="nav-item" data-nav-part="item">
-              <a builder-data-element="nav-link" href="../coras-photos004" data-nav-part="link">Page 4</a>
-            </li>
-            <li builder-data-element="nav-item" data-nav-part="item">
-              <a builder-data-element="nav-link" href="#" data-nav-part="link">Flipbook</a>
-            </li>
-          </ul>
-        </div>
-        <div class="archived-sub-menu__wrapper" builder-data-element="nav-panel" data-nav-part="panel"></div>
-      </nav>
+      <div class="archived-sub-menu__wrapper" builder-data-element="div">
+        <nav class="archived-sub-menu" builder-data-element="nav" aria-label="Main" data-nav-part="nav">
+          <div builder-data-element="div">
+            <ul builder-data-element="nav-list" data-nav-part="list">
+              <li builder-data-element="nav-item" data-nav-part="item">
+                <a builder-data-element="nav-link" href="/coras-photos" data-nav-part="link" aria-current="page">Page 1</a>
+              </li>
+              <li builder-data-element="nav-item" data-nav-part="item">
+                <a builder-data-element="nav-link" href="../coras-photos002" data-nav-part="link">Page 2</a>
+              </li>
+              <li builder-data-element="nav-item" data-nav-part="item">
+                <a class="active-page" builder-data-element="nav-link" href="../coras-photos003" data-nav-part="link">Page 3</a>
+              </li>
+              <li builder-data-element="nav-item" data-nav-part="item">
+                <a builder-data-element="nav-link" href="../coras-photos004" data-nav-part="link">Page 4</a>
+              </li>
+              <li builder-data-element="nav-item" data-nav-part="item">
+                <a builder-data-element="nav-link" href="#" data-nav-part="link">Flipbook</a>
+              </li>
+            </ul>
+          </div>
+          <div class="archived-sub-menu__wrapper" builder-data-element="nav-panel" data-nav-part="panel"></div>
+        </nav>
+      </div>
     </div>
   </section>
   <section class="filter-section" builder-data-element="section">
@@ -49,7 +51,7 @@ let corasphotos003Entries: Record<string, any>[] = [...(await corasPhotos003())]
         {corasphotos003Entries.map((item) => (
           <li class="gallery-item__wrapper" builder-data-element="div">
             <figure class="gallery-item" builder-data-element="figure" data-videolink={item.videoLink} data-ytubelink={item.ytLink}>
-              <SiterealImage src={item.permalink} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={item?.permalink_resolution} remoteSrcset={item?.permalink_srcset || undefined} remoteWidth={item?.permalink_width || undefined} remoteHeight={item?.permalink_height || undefined} class="gallery-item__media" builder-data-element="image" alt={item.image_alt} sizes="100vw" data-description={item.description} data-crux={item.crux} style={item?.permalink_focus ? `object-position: ${item?.permalink_focus}` : undefined} />
+              <SiterealImage src={item.permalink} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={item?.permalink_resolution} remoteSrcset={item?.permalink_srcset || undefined} remoteWidth={item?.permalink_width || undefined} remoteHeight={item?.permalink_height || undefined} class="gallery-item__media" builder-data-element="image" alt={item.image_alt} sizes="100vw" data-description={item.description} data-crux={item.focal} style={item?.permalink_focus ? `object-position: ${item?.permalink_focus}` : undefined} />
             </figure>
           </li>
         ))}
