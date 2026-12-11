@@ -124,6 +124,8 @@
   order: 0;
   position: relative;
   aspect-ratio: 1;
+  width: 253px;
+  height: 253px;
   overflow: hidden;
   border: 5px solid transparent;
 }

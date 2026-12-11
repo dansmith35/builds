@@ -464,7 +464,7 @@
         },
         {
           "selector": ".categories__media-wrapper",
-          "css": "order: 0;\nposition: relative;\naspect-ratio: 1;\noverflow: hidden;\nborder: 5px solid transparent;"
+          "css": "order: 0;\nposition: relative;\naspect-ratio: 1;\nwidth: 253px;\nheight: 253px;\noverflow: hidden;\nborder: 5px solid transparent;"
         },
         {
           "selector": ".categories__media",
@@ -1870,8 +1870,9 @@
                                           "tag": "a",
                                           "attrs": {
                                             "builder-data-element": "nav-link",
-                                            "href": "coras/coras-photos",
-                                            "data-nav-part": "link"
+                                            "href": "/coras/coras-photos",
+                                            "data-nav-part": "link",
+                                            "data-link-page": "coras/coras-photos"
                                           },
                                           "text": "Cora's Photos",
                                           "classes": [
@@ -1897,8 +1898,9 @@
                                           "tag": "a",
                                           "attrs": {
                                             "builder-data-element": "nav-link",
-                                            "href": "gibbs/gibbs-photos",
-                                            "data-nav-part": "link"
+                                            "href": "/gibbs/gibbs-photos",
+                                            "data-nav-part": "link",
+                                            "data-link-page": "gibbs/gibbs-photos"
                                           },
                                           "text": "Gibbs Family Photos",
                                           "classes": [
@@ -1924,8 +1926,9 @@
                                           "tag": "a",
                                           "attrs": {
                                             "builder-data-element": "nav-link",
-                                            "href": "smiths/smiths-photos",
-                                            "data-nav-part": "link"
+                                            "href": "/smiths/smiths-photos",
+                                            "data-nav-part": "link",
+                                            "data-link-page": "smiths/smiths-photos"
                                           },
                                           "text": "Smith Family Photos",
                                           "classes": [
@@ -3727,9 +3730,10 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos",
+                                        "href": "/coras/coras-photos",
                                         "data-nav-part": "link",
-                                        "aria-current": "page"
+                                        "aria-current": "page",
+                                        "data-link-page": "coras/coras-photos"
                                       },
                                       "text": "Page 1",
                                       "classes": []
@@ -3749,8 +3753,9 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos002",
-                                        "data-nav-part": "link"
+                                        "href": "/coras/coras-photos002",
+                                        "data-nav-part": "link",
+                                        "data-link-page": "coras/coras-photos002"
                                       },
                                       "text": "Page 2",
                                       "classes": []
@@ -3770,8 +3775,9 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos003",
-                                        "data-nav-part": "link"
+                                        "href": "/coras/coras-photos003",
+                                        "data-nav-part": "link",
+                                        "data-link-page": "coras/coras-photos003"
                                       },
                                       "text": "Page 3"
                                     }
@@ -3790,8 +3796,9 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos004",
-                                        "data-nav-part": "link"
+                                        "href": "/coras/coras-photos004",
+                                        "data-nav-part": "link",
+                                        "data-link-page": "coras/coras-photos004"
                                       },
                                       "text": "Page 4",
                                       "classes": []
@@ -4828,8 +4835,9 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos002",
-                                        "data-nav-part": "link"
+                                        "href": "/coras/coras-photos002",
+                                        "data-nav-part": "link",
+                                        "data-link-page": "coras/coras-photos002"
                                       },
                                       "text": "Page 2"
                                     }
@@ -4848,8 +4856,9 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos003",
-                                        "data-nav-part": "link"
+                                        "href": "/coras/coras-photos003",
+                                        "data-nav-part": "link",
+                                        "data-link-page": "coras/coras-photos003"
                                       },
                                       "text": "Page 3"
                                     }
@@ -4868,8 +4877,9 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos004",
-                                        "data-nav-part": "link"
+                                        "href": "/coras/coras-photos004",
+                                        "data-nav-part": "link",
+                                        "data-link-page": "coras/coras-photos004"
                                       },
                                       "text": "Page 4"
                                     }
@@ -4888,8 +4898,9 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-flipbook",
-                                        "data-nav-part": "link"
+                                        "href": "/coras/coras-flipbook",
+                                        "data-nav-part": "link",
+                                        "data-link-page": "coras/coras-flipbook"
                                       },
                                       "text": "Flipbook"
                                     }
@@ -5258,9 +5269,10 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos",
+                                        "href": "/coras/coras-photos",
                                         "data-nav-part": "link",
-                                        "aria-current": "page"
+                                        "aria-current": "page",
+                                        "data-link-page": "coras/coras-photos"
                                       },
                                       "text": "Page 1",
                                       "classes": []
@@ -5303,8 +5315,9 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos003",
-                                        "data-nav-part": "link"
+                                        "href": "/coras/coras-photos003",
+                                        "data-nav-part": "link",
+                                        "data-link-page": "coras/coras-photos003"
                                       },
                                       "text": "Page 3"
                                     }
@@ -5323,8 +5336,9 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos004",
-                                        "data-nav-part": "link"
+                                        "href": "/coras/coras-photos004",
+                                        "data-nav-part": "link",
+                                        "data-link-page": "coras/coras-photos004"
                                       },
                                       "text": "Page 4"
                                     }
@@ -5343,8 +5357,9 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-flipbook",
-                                        "data-nav-part": "link"
+                                        "href": "/coras/coras-flipbook",
+                                        "data-nav-part": "link",
+                                        "data-link-page": "coras/coras-flipbook"
                                       },
                                       "text": "Flipbook"
                                     }
@@ -5713,9 +5728,10 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos",
+                                        "href": "/coras/coras-photos",
                                         "data-nav-part": "link",
-                                        "aria-current": "page"
+                                        "aria-current": "page",
+                                        "data-link-page": "coras/coras-photos"
                                       },
                                       "text": "Page 1",
                                       "classes": []
@@ -5735,8 +5751,9 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos002",
-                                        "data-nav-part": "link"
+                                        "href": "/coras/coras-photos002",
+                                        "data-nav-part": "link",
+                                        "data-link-page": "coras/coras-photos002"
                                       },
                                       "text": "Page 2",
                                       "classes": []
@@ -5779,8 +5796,9 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos004",
-                                        "data-nav-part": "link"
+                                        "href": "/coras/coras-photos004",
+                                        "data-nav-part": "link",
+                                        "data-link-page": "coras/coras-photos004"
                                       },
                                       "text": "Page 4"
                                     }
@@ -5799,8 +5817,9 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-flipbook",
-                                        "data-nav-part": "link"
+                                        "href": "/coras/coras-flipbook",
+                                        "data-nav-part": "link",
+                                        "data-link-page": "coras/coras-flipbook"
                                       },
                                       "text": "Flipbook"
                                     }
@@ -6169,9 +6188,10 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos",
+                                        "href": "/coras/coras-photos",
                                         "data-nav-part": "link",
-                                        "aria-current": "page"
+                                        "aria-current": "page",
+                                        "data-link-page": "coras/coras-photos"
                                       },
                                       "text": "Page 1",
                                       "classes": []
@@ -6191,8 +6211,9 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos002",
-                                        "data-nav-part": "link"
+                                        "href": "/coras/coras-photos002",
+                                        "data-nav-part": "link",
+                                        "data-link-page": "coras/coras-photos002"
                                       },
                                       "text": "Page 2",
                                       "classes": []
@@ -6212,8 +6233,9 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-photos003",
-                                        "data-nav-part": "link"
+                                        "href": "/coras/coras-photos003",
+                                        "data-nav-part": "link",
+                                        "data-link-page": "coras/coras-photos003"
                                       },
                                       "text": "Page 3"
                                     }
@@ -6255,8 +6277,9 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "../coras-flipbook",
-                                        "data-nav-part": "link"
+                                        "href": "/coras/coras-flipbook",
+                                        "data-nav-part": "link",
+                                        "data-link-page": "coras/coras-flipbook"
                                       },
                                       "text": "Flipbook"
                                     }
@@ -14158,7 +14181,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "smiths-photos",
+                                        "href": "#",
                                         "data-nav-part": "link",
                                         "aria-current": "page"
                                       },
@@ -14182,8 +14205,9 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "smiths-photos002",
-                                        "data-nav-part": "link"
+                                        "href": "/smiths/smiths-photos002",
+                                        "data-nav-part": "link",
+                                        "data-link-page": "smiths/smiths-photos002"
                                       },
                                       "text": "Page 2"
                                     }
@@ -14202,8 +14226,9 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "smiths-photos003",
-                                        "data-nav-part": "link"
+                                        "href": "/smiths/smiths-photos003",
+                                        "data-nav-part": "link",
+                                        "data-link-page": "smiths/smiths-photos003"
                                       },
                                       "text": "Page 3"
                                     }
@@ -14222,8 +14247,9 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "smiths-photos004",
-                                        "data-nav-part": "link"
+                                        "href": "/smiths/smiths-photos004",
+                                        "data-nav-part": "link",
+                                        "data-link-page": "smiths/smiths-photos004"
                                       },
                                       "text": "Page 4"
                                     }
@@ -14592,9 +14618,10 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "smiths-photos",
+                                        "href": "/smiths/smiths-photos",
                                         "data-nav-part": "link",
-                                        "aria-current": "page"
+                                        "aria-current": "page",
+                                        "data-link-page": "smiths/smiths-photos"
                                       },
                                       "text": "Page 1",
                                       "classes": []
@@ -14614,7 +14641,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "smiths-photos002",
+                                        "href": "#",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Page 2",
@@ -14637,8 +14664,9 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "smiths-photos003",
-                                        "data-nav-part": "link"
+                                        "href": "/smiths/smiths-photos003",
+                                        "data-nav-part": "link",
+                                        "data-link-page": "smiths/smiths-photos003"
                                       },
                                       "text": "Page 3"
                                     }
@@ -14657,8 +14685,9 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "smiths-photos004",
-                                        "data-nav-part": "link"
+                                        "href": "/smiths/smiths-photos004",
+                                        "data-nav-part": "link",
+                                        "data-link-page": "smiths/smiths-photos004"
                                       },
                                       "text": "Page 4"
                                     }
@@ -15027,9 +15056,10 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "smiths-photos",
+                                        "href": "/smiths/smiths-photos",
                                         "data-nav-part": "link",
-                                        "aria-current": "page"
+                                        "aria-current": "page",
+                                        "data-link-page": "smiths/smiths-photos"
                                       },
                                       "text": "Page 1",
                                       "classes": []
@@ -15049,8 +15079,9 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "smiths-photos002",
-                                        "data-nav-part": "link"
+                                        "href": "/smiths/smiths-photos002",
+                                        "data-nav-part": "link",
+                                        "data-link-page": "smiths/smiths-photos002"
                                       },
                                       "text": "Page 2",
                                       "classes": []
@@ -15070,7 +15101,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "smiths-photos003",
+                                        "href": "#",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Page 3",
@@ -15093,8 +15124,9 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "smiths-photos004",
-                                        "data-nav-part": "link"
+                                        "href": "/smiths/smiths-photos004",
+                                        "data-nav-part": "link",
+                                        "data-link-page": "smiths/smiths-photos004"
                                       },
                                       "text": "Page 4"
                                     }
@@ -15463,9 +15495,10 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "smiths-photos",
+                                        "href": "/smiths/smiths-photos",
                                         "data-nav-part": "link",
-                                        "aria-current": "page"
+                                        "aria-current": "page",
+                                        "data-link-page": "smiths/smiths-photos"
                                       },
                                       "text": "Page 1",
                                       "classes": []
@@ -15485,8 +15518,9 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "smiths-photos002",
-                                        "data-nav-part": "link"
+                                        "href": "/smiths/smiths-photos002",
+                                        "data-nav-part": "link",
+                                        "data-link-page": "smiths/smiths-photos002"
                                       },
                                       "text": "Page 2",
                                       "classes": []
@@ -15506,8 +15540,9 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "smiths-photos003",
-                                        "data-nav-part": "link"
+                                        "href": "/smiths/smiths-photos003",
+                                        "data-nav-part": "link",
+                                        "data-link-page": "smiths/smiths-photos003"
                                       },
                                       "text": "Page 3"
                                     }
@@ -15526,7 +15561,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "builder-data-element": "nav-link",
-                                        "href": "smiths-photos004",
+                                        "href": "#",
                                         "data-nav-part": "link"
                                       },
                                       "text": "Page 4",
@@ -15857,14 +15892,14 @@
     "src/data/sources/news.js": "758196d072cee1d3",
     "src/data/sources/prince-edward-island.js": "7e665c39a2f228ed",
     "src/data/sources/quebec2026.js": "bee156f057b7b29b",
-    "src/layouts/Base.astro": "f32d12aefb0a73b2",
+    "src/layouts/Base.astro": "215a17a32ffa4f29",
     "src/layouts/NotFound.astro": "b5da293840b4c942",
     "src/pages/cemeteries.astro": "35c9d04530bee947",
-    "src/pages/coras/coras-flipbook.astro": "c30d39e9d3bb847e",
-    "src/pages/coras/coras-photos.astro": "ee64df4a8dc4f9c2",
-    "src/pages/coras/coras-photos002.astro": "c827f932deec3309",
-    "src/pages/coras/coras-photos003.astro": "92de9d9cd802c34d",
-    "src/pages/coras/coras-photos004.astro": "52652bebde9b3bf9",
+    "src/pages/coras/coras-flipbook.astro": "7e8cd327b45a2249",
+    "src/pages/coras/coras-photos.astro": "d8dbec992a0c2fa0",
+    "src/pages/coras/coras-photos002.astro": "85d360e33388d8d5",
+    "src/pages/coras/coras-photos003.astro": "ad2c58d7a02083e0",
+    "src/pages/coras/coras-photos004.astro": "be0bda2f7a85af62",
     "src/pages/gallery.astro": "48cb9f718107d424",
     "src/pages/gibbs/gibbs-photos.astro": "0a6d5cc8eec771ca",
     "src/pages/gibbs/gibbs-photos002.astro": "beac8cf4275b70bd",
@@ -15880,14 +15915,14 @@
     "src/pages/news/prince-edward-island.astro": "7ae69ff069b0e9ac",
     "src/pages/news/quebec-2026.astro": "0bb4bdc82ebd5fc3",
     "src/pages/news/theodores-college-graduation.astro": "f6c4672d1c3c3293",
-    "src/pages/smiths/smiths-photos.astro": "e8bbcbfe5d5ac34a",
-    "src/pages/smiths/smiths-photos002.astro": "8b8f5a46289b93ff",
-    "src/pages/smiths/smiths-photos003.astro": "ae1d97c3d0405828",
-    "src/pages/smiths/smiths-photos004.astro": "95b158340f49d5cc",
+    "src/pages/smiths/smiths-photos.astro": "eb84c90a6c93cd9e",
+    "src/pages/smiths/smiths-photos002.astro": "e2d64d95a2fbcb4c",
+    "src/pages/smiths/smiths-photos003.astro": "b229051119ed991c",
+    "src/pages/smiths/smiths-photos004.astro": "9f7eaf392107d834",
     "src/snippets/snip-mxf6xw0n-1.html": "34efae3e4bf328ce",
     "src/snippets/snip-mxf79hol-2.html": "1af2247d6885b22c",
     "src/styles/generated/framework.css": "af166c848ab7db89",
-    "src/styles/generated/global.css": "11dd2d0a940fc9b4",
+    "src/styles/generated/global.css": "637b06a47bd82d63",
     "src/styles/generated/reset.css": "0d701446b73740b0",
     "src/styles/generated/templates/tpl-mxer7mgu-1.css": "d1a73bb3000f3382"
   }
