@@ -1,6 +1,6 @@
 ---
-import Base from '../../layouts/PlainBase.astro';
-import MainLayout from '../../layouts/MainLayout.astro';
+import '../../styles/generated/reset.css';
+import Base from '../../layouts/Base.astro';
 import '../../styles/generated/framework.css';
 import '../../styles/generated/global.css';
 import '../../styles/generated/templates/tpl-mxer7mgu-1.css';
@@ -11,8 +11,7 @@ import '../../styles/generated/templates/tpl-mxer7mgu-1.css';
     <meta property="og:locale" content="en_CA" />
     <meta name="author" content="builds" />
   </Fragment>
-  <MainLayout>
-
-  </MainLayout>
+  <Fragment slot="body-end">
   <script is:inline src="/scripts/nav.js" defer></script>
+  </Fragment>
 </Base>
