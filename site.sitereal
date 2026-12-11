@@ -2985,6 +2985,90 @@
           "type": "text"
         }
       ]
+    },
+    {
+      "id": "srcdntmxxb",
+      "name": "Family Get Together",
+      "slug": "family-get-together",
+      "kind": "file",
+      "url": "",
+      "file": "src/data/family-get-together.json",
+      "fields": [
+        {
+          "key": "id",
+          "type": "text"
+        },
+        {
+          "key": "group",
+          "type": "text"
+        },
+        {
+          "key": "permalink",
+          "type": "image"
+        },
+        {
+          "key": "image_alt",
+          "type": "text"
+        },
+        {
+          "key": "description",
+          "type": "text"
+        },
+        {
+          "key": "videoLink",
+          "type": "text"
+        },
+        {
+          "key": "ytLink",
+          "type": "text"
+        },
+        {
+          "key": "focal",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "srcf370frl",
+      "name": "Theodore’s College Graduation",
+      "slug": "theodore-s-college-graduation",
+      "kind": "file",
+      "url": "",
+      "file": "src/data/theodore-graduation.json",
+      "fields": [
+        {
+          "key": "id",
+          "type": "text"
+        },
+        {
+          "key": "group",
+          "type": "text"
+        },
+        {
+          "key": "permalink",
+          "type": "text"
+        },
+        {
+          "key": "image_alt",
+          "type": "text"
+        },
+        {
+          "key": "description",
+          "type": "text"
+        },
+        {
+          "key": "videoLink",
+          "type": "text"
+        },
+        {
+          "key": "ytLink",
+          "type": "text"
+        },
+        {
+          "key": "focal",
+          "type": "text"
+        }
+      ]
     }
   ],
   "media": {
@@ -13085,7 +13169,7 @@
                   "attrs": {
                     "builder-data-element": "text"
                   },
-                  "text": "A couple of days later she was at Hutcheson Beach with Judy",
+                  "text": "Here are some photos from when we got to Horseshoe Valley Resort.",
                   "name": "Text Content",
                   "classes": [
                     "news__text-content"
@@ -13170,7 +13254,501 @@
     "news/family-get-together": {
       "route": "news/family-get-together",
       "title": "Family Get Together",
-      "root": [],
+      "root": [
+        {
+          "id": "section-mxjdnbxv-37795",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-mxjdnbxv-37796",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "h1-mxjdnbxv-37797",
+                  "tag": "h1",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Family Get Together plus Beach",
+                  "classes": [
+                    "page-title",
+                    "page-title--news"
+                  ],
+                  "name": "Upper Title"
+                },
+                {
+                  "id": "div-mxjdnbxv-37798",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "flex"
+                  },
+                  "children": [
+                    {
+                      "id": "div-mxjdnbxv-37799",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "id": "div-mxjdnbxv-37800",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "flex"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mxjdnbxv-37801",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "svg-mxjdnbxv-37802",
+                                  "tag": "svg",
+                                  "attrs": {
+                                    "builder-data-element": "svg",
+                                    "xmlns": "http://www.w3.org/2000/svg",
+                                    "version": "1.1",
+                                    "viewBox": "0 0 511.634 511.634",
+                                    "style": "enable-background:new 0 0 511.634 511.634",
+                                    "xml:space": "preserve"
+                                  },
+                                  "html": "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M482.513 83.942c-7.225-7.233-15.797-10.85-25.694-10.85h-36.541v-27.41c0-12.56-4.477-23.315-13.422-32.261C397.906 4.475 387.157 0 374.591 0h-18.268c-12.565 0-23.318 4.475-32.264 13.422-8.949 8.945-13.422 19.701-13.422 32.261v27.41h-109.63v-27.41c0-12.56-4.475-23.315-13.422-32.261C178.64 4.475 167.886 0 155.321 0H137.05c-12.562 0-23.317 4.475-32.264 13.422-8.945 8.945-13.421 19.701-13.421 32.261v27.41H54.823c-9.9 0-18.464 3.617-25.697 10.85-7.233 7.232-10.85 15.8-10.85 25.697v365.453c0 9.89 3.617 18.456 10.85 25.693 7.232 7.231 15.796 10.849 25.697 10.849h401.989c9.897 0 18.47-3.617 25.694-10.849 7.234-7.234 10.852-15.804 10.852-25.693V109.639c-.001-9.9-3.615-18.464-10.845-25.697zM137.047 475.088H54.823v-82.23h82.224v82.23zm0-100.498H54.823v-91.358h82.224v91.358zm0-109.639H54.823v-82.223h82.224v82.223zm-6.42-130.618c-1.809-1.809-2.712-3.946-2.712-6.423V45.686c0-2.474.903-4.617 2.712-6.423 1.809-1.809 3.946-2.712 6.423-2.712h18.271c2.474 0 4.617.903 6.423 2.712 1.809 1.807 2.714 3.949 2.714 6.423v82.224c0 2.478-.909 4.615-2.714 6.423-1.807 1.809-3.946 2.712-6.423 2.712H137.05c-2.474.001-4.614-.903-6.423-2.712zm116.056 340.755h-91.365v-82.23h91.365v82.23zm0-100.498h-91.365v-91.358h91.365v91.358zm0-109.639h-91.365v-82.223h91.365v82.223zm109.64 210.137h-91.364v-82.23h91.364v82.23zm0-100.498h-91.364v-91.358h91.364v91.358zm0-109.639h-91.364v-82.223h91.364v82.223zm-6.427-130.618c-1.807-1.809-2.707-3.946-2.707-6.423V45.686c0-2.474.9-4.617 2.707-6.423 1.808-1.809 3.949-2.712 6.427-2.712h18.268c2.478 0 4.617.903 6.427 2.712 1.808 1.807 2.707 3.949 2.707 6.423v82.224c0 2.478-.903 4.615-2.707 6.423-1.807 1.809-3.949 2.712-6.427 2.712h-18.268c-2.477.001-4.626-.903-6.427-2.712zm106.916 340.755h-82.228v-82.23h82.228v82.23zm0-100.498h-82.228v-91.358h82.228v91.358zm0-109.639h-82.228v-82.223h82.228v82.223z\"/>",
+                                  "classes": [
+                                    "categories__calendar-svg"
+                                  ]
+                                },
+                                {
+                                  "id": "p-mxjdnbxv-37803",
+                                  "tag": "p",
+                                  "attrs": {
+                                    "builder-data-element": "text"
+                                  },
+                                  "text": "July 9, 2023"
+                                }
+                              ],
+                              "classes": [
+                                "categories__date-cat-item"
+                              ]
+                            }
+                          ],
+                          "name": "Date Wrapper",
+                          "classes": [
+                            "categories__date-categories-wrapper"
+                          ]
+                        }
+                      ],
+                      "name": "dateCat Item",
+                      "classes": [
+                        "categories__date-cat-item"
+                      ]
+                    },
+                    {
+                      "id": "div-mxjdnbxv-37804",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "id": "div-mxjdnbxv-37805",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "flex"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mxjdnbxv-37806",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "svg-mxjdnbxv-37807",
+                                  "tag": "svg",
+                                  "attrs": {
+                                    "builder-data-element": "svg",
+                                    "xmlns": "http://www.w3.org/2000/svg",
+                                    "viewBox": "0 0 15 15"
+                                  },
+                                  "html": "<path xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" d=\"M9.875 7.5a2.375 2.375 0 1 1-4.75 0a2.375 2.375 0 0 1 4.75 0Z\"/>",
+                                  "classes": [
+                                    "categories__calendar-svg"
+                                  ]
+                                }
+                              ],
+                              "classes": [
+                                "categories__date-cat-item"
+                              ]
+                            }
+                          ],
+                          "name": "Date Wrapper",
+                          "classes": [
+                            "categories__date-categories-wrapper"
+                          ]
+                        }
+                      ],
+                      "name": "dateCat Item",
+                      "classes": [
+                        "categories__date-cat-item"
+                      ]
+                    },
+                    {
+                      "id": "div-mxjdnbxv-37808",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "id": "div-mxjdnbxv-37809",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "flex"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mxjdnbxv-37810",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "svg-mxjdnbxv-37811",
+                                  "tag": "svg",
+                                  "attrs": {
+                                    "builder-data-element": "svg",
+                                    "xmlns": "http://www.w3.org/2000/svg",
+                                    "viewBox": "0 0 1024 1024"
+                                  },
+                                  "html": "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M746 835.28L544.529 723.678c74.88-58.912 95.216-174.688 95.216-239.601v-135.12c0-89.472-118.88-189.12-238.288-189.12c-119.376 0-241.408 99.664-241.408 189.12v135.12c0 59.024 24.975 178.433 100.624 239.089L54 835.278S0 859.342 0 889.342v81.088c0 29.84 24.223 54.064 54 54.064h692c29.807 0 54.031-24.224 54.031-54.064v-81.087c0-31.808-54.032-54.064-54.032-54.064zm-9.967 125.215H64.002V903.28c4.592-3.343 11.008-7.216 16.064-9.536c1.503-.688 3.007-1.408 4.431-2.224l206.688-112.096c18.848-10.224 31.344-29.184 33.248-50.528s-7.008-42.256-23.712-55.664c-53.664-43.024-76.656-138.32-76.656-189.152V348.96c0-45.968 86.656-125.12 177.408-125.12c92.432 0 174.288 78.065 174.288 125.12v135.12c0 50.128-15.568 145.84-70.784 189.28a64.098 64.098 0 0 0-24.224 55.664a64.104 64.104 0 0 0 33.12 50.849l201.472 111.6c1.777.975 4.033 2.031 5.905 2.848c4.72 2 10.527 5.343 14.783 8.288v57.887zM969.97 675.936L765.505 564.335c74.88-58.912 98.224-174.688 98.224-239.601v-135.12c0-89.472-121.872-190.128-241.28-190.128c-77.6 0-156.943 42.192-203.12 96.225c26.337 1.631 55.377 1.664 80.465 9.664c33.711-26.256 76.368-41.872 122.656-41.872c92.431 0 177.278 79.055 177.278 126.128v135.12c0 50.127-18.56 145.84-73.775 189.28a64.098 64.098 0 0 0-24.224 55.664a64.104 64.104 0 0 0 33.12 50.848l204.465 111.6c1.776.976 4.032 2.032 5.904 2.848c4.72 2 10.527 5.344 14.783 8.288v56.912H830.817c19.504 14.72 25.408 35.776 32.977 64h106.192c29.807 0 54.03-24.224 54.03-54.064V730.03c-.015-31.84-54.047-54.096-54.047-54.096z\"/>",
+                                  "classes": [
+                                    "categories__calendar-svg"
+                                  ]
+                                },
+                                {
+                                  "id": "span-mxjdnbxv-37812",
+                                  "tag": "span",
+                                  "attrs": {
+                                    "builder-data-element": "text"
+                                  },
+                                  "text": "Cora, Dan, Judy, Sandy, Theodore, William",
+                                  "classes": [
+                                    "people__item"
+                                  ]
+                                }
+                              ],
+                              "classes": [
+                                "categories__date-cat-item"
+                              ]
+                            }
+                          ],
+                          "name": "Date Wrapper",
+                          "classes": [
+                            "categories__date-categories-wrapper"
+                          ]
+                        }
+                      ],
+                      "name": "dateCat Item",
+                      "classes": [
+                        "categories__date-cat-item"
+                      ]
+                    }
+                  ],
+                  "name": "Date Categories Wrapper",
+                  "classes": [
+                    "categories__date-categories-wrapper",
+                    "categories__date-categories-wrapper--news"
+                  ]
+                },
+                {
+                  "id": "p-mxjdnbxv-37813",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "A couple of photos from in the house and a few while Odessa tries out her new buggy, a gift from William.",
+                  "name": "Description",
+                  "classes": [
+                    "news__description"
+                  ]
+                },
+                {
+                  "id": "div-mxjdnbxv-37815",
+                  "tag": "div",
+                  "component": "cmp-mx8yncic-1",
+                  "children": [
+                    {
+                      "id": "loop-mxjdnbxv-37816",
+                      "tag": "loop",
+                      "attrs": {
+                        "builder-data-element": "loop"
+                      },
+                      "children": [
+                        {
+                          "id": "condition-mxjdnbxv-37817",
+                          "tag": "condition",
+                          "attrs": {
+                            "builder-data-element": "condition"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mxjdnbxv-37818",
+                              "tag": "div",
+                              "component": "cmp-mx8zz775-2",
+                              "props": {
+                                "src": "{item.permalink}",
+                                "focal": "{item.focal}bottom",
+                                "alt": "{item.image_alt}",
+                                "description": "{item.description}",
+                                "videoLink": "{item.videoLink}",
+                                "ytLink": "{item.ytLink}"
+                              }
+                            }
+                          ],
+                          "cond": {
+                            "mode": "custom",
+                            "expr": "(item.group) === 'group001'"
+                          }
+                        }
+                      ],
+                      "loop": {
+                        "source": "api",
+                        "collection": "",
+                        "itemName": "item",
+                        "sortDir": "desc",
+                        "api": "srcdntmxxb",
+                        "apiSlug": "family-get-together"
+                      }
+                    }
+                  ],
+                  "props": {
+                    "maxWidth": "700px"
+                  },
+                  "attrs": {}
+                },
+                {
+                  "id": "p-mxjdnbxv-37819",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "Some photo time on Sandy’s deck.",
+                  "name": "Text Content",
+                  "classes": [
+                    "news__text-content"
+                  ]
+                },
+                {
+                  "id": "div-mxjdnbxv-37820",
+                  "tag": "div",
+                  "component": "cmp-mx8yncic-1",
+                  "children": [
+                    {
+                      "id": "loop-mxjdnbxv-37821",
+                      "tag": "loop",
+                      "attrs": {
+                        "builder-data-element": "loop"
+                      },
+                      "children": [
+                        {
+                          "id": "condition-mxjdnbxv-37822",
+                          "tag": "condition",
+                          "attrs": {
+                            "builder-data-element": "condition"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mxjdnbxv-37823",
+                              "tag": "div",
+                              "component": "cmp-mx8zz775-2",
+                              "props": {
+                                "src": "{item.permalink}",
+                                "focal": "{item.focal}bottom",
+                                "alt": "{item.image_alt}",
+                                "description": "{item.description}",
+                                "videoLink": "{item.videoLink}",
+                                "ytLink": "{item.ytLink}"
+                              }
+                            }
+                          ],
+                          "cond": {
+                            "mode": "custom",
+                            "expr": "(item.group) === 'group002'"
+                          }
+                        }
+                      ],
+                      "loop": {
+                        "source": "api",
+                        "collection": "",
+                        "itemName": "item",
+                        "sortDir": "desc",
+                        "api": "srcdntmxxb",
+                        "apiSlug": "family-get-together"
+                      }
+                    }
+                  ],
+                  "props": {
+                    "maxWidth": "700px"
+                  },
+                  "attrs": {}
+                },
+                {
+                  "id": "p-mxjdnbxv-37824",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "Time on the beach",
+                  "name": "Text Content",
+                  "classes": [
+                    "news__text-content"
+                  ]
+                },
+                {
+                  "id": "div-mxjdnbxv-37825",
+                  "tag": "div",
+                  "component": "cmp-mx8yncic-1",
+                  "children": [
+                    {
+                      "id": "loop-mxjdnbxv-37826",
+                      "tag": "loop",
+                      "attrs": {
+                        "builder-data-element": "loop"
+                      },
+                      "children": [
+                        {
+                          "id": "condition-mxjdnbxv-37827",
+                          "tag": "condition",
+                          "attrs": {
+                            "builder-data-element": "condition"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mxjdnbxv-37828",
+                              "tag": "div",
+                              "component": "cmp-mx8zz775-2",
+                              "props": {
+                                "src": "{item.permalink}",
+                                "focal": "{item.focal}bottom",
+                                "alt": "{item.image_alt}",
+                                "description": "{item.description}",
+                                "videoLink": "{item.videoLink}",
+                                "ytLink": "{item.ytLink}"
+                              }
+                            }
+                          ],
+                          "cond": {
+                            "mode": "custom",
+                            "expr": "(item.group) === 'group003'"
+                          }
+                        }
+                      ],
+                      "loop": {
+                        "source": "api",
+                        "collection": "",
+                        "itemName": "item",
+                        "sortDir": "desc",
+                        "api": "srcdntmxxb",
+                        "apiSlug": "family-get-together"
+                      }
+                    }
+                  ],
+                  "props": {
+                    "maxWidth": "700px"
+                  },
+                  "attrs": {}
+                },
+                {
+                  "id": "p-mxjdnbxv-37829",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "And a few videos",
+                  "name": "Text Content",
+                  "classes": [
+                    "news__text-content"
+                  ]
+                },
+                {
+                  "id": "div-mxjdnbxv-37830",
+                  "tag": "div",
+                  "component": "cmp-mx8yncic-1",
+                  "children": [
+                    {
+                      "id": "loop-mxjdnbxv-37831",
+                      "tag": "loop",
+                      "attrs": {
+                        "builder-data-element": "loop"
+                      },
+                      "children": [
+                        {
+                          "id": "condition-mxjdnbxv-37832",
+                          "tag": "condition",
+                          "attrs": {
+                            "builder-data-element": "condition"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mxjdnbxv-37833",
+                              "tag": "div",
+                              "component": "cmp-mx8zz775-2",
+                              "props": {
+                                "src": "{item.permalink}",
+                                "focal": "{item.focal}bottom",
+                                "alt": "{item.image_alt}",
+                                "description": "{item.description}",
+                                "videoLink": "{item.videoLink}",
+                                "ytLink": "{item.ytLink}"
+                              }
+                            }
+                          ],
+                          "cond": {
+                            "mode": "custom",
+                            "expr": "(item.group) === 'group004'"
+                          }
+                        }
+                      ],
+                      "loop": {
+                        "source": "api",
+                        "collection": "",
+                        "itemName": "item",
+                        "sortDir": "desc",
+                        "api": "srcdntmxxb",
+                        "apiSlug": "family-get-together"
+                      }
+                    }
+                  ],
+                  "props": {
+                    "maxWidth": "700px"
+                  },
+                  "attrs": {}
+                }
+              ],
+              "classes": [
+                "site-page-upper__container",
+                "site-page-upper__container--news"
+              ],
+              "name": "Upper Container"
+            }
+          ],
+          "classes": [
+            "site-page-upper__section"
+          ],
+          "name": "Upper Section"
+        }
+      ],
       "stylesheets": [
         {
           "id": "global",
@@ -14516,7 +15094,304 @@
     "news/theodores-college-graduation": {
       "route": "news/theodores-college-graduation",
       "title": "Theodore's College Graduation",
-      "root": [],
+      "root": [
+        {
+          "id": "section-mxje9p0v-38256",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-mxje9p0v-38257",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "h1-mxje9p0v-38258",
+                  "tag": "h1",
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Theodore’s College Graduation",
+                  "classes": [
+                    "page-title",
+                    "page-title--news"
+                  ],
+                  "name": "Upper Title"
+                },
+                {
+                  "id": "div-mxje9p0v-38259",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "flex"
+                  },
+                  "children": [
+                    {
+                      "id": "div-mxje9p0v-38260",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "id": "div-mxje9p0v-38261",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "flex"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mxje9p0v-38262",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "svg-mxje9p0v-38263",
+                                  "tag": "svg",
+                                  "attrs": {
+                                    "builder-data-element": "svg",
+                                    "xmlns": "http://www.w3.org/2000/svg",
+                                    "version": "1.1",
+                                    "viewBox": "0 0 511.634 511.634",
+                                    "style": "enable-background:new 0 0 511.634 511.634",
+                                    "xml:space": "preserve"
+                                  },
+                                  "html": "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M482.513 83.942c-7.225-7.233-15.797-10.85-25.694-10.85h-36.541v-27.41c0-12.56-4.477-23.315-13.422-32.261C397.906 4.475 387.157 0 374.591 0h-18.268c-12.565 0-23.318 4.475-32.264 13.422-8.949 8.945-13.422 19.701-13.422 32.261v27.41h-109.63v-27.41c0-12.56-4.475-23.315-13.422-32.261C178.64 4.475 167.886 0 155.321 0H137.05c-12.562 0-23.317 4.475-32.264 13.422-8.945 8.945-13.421 19.701-13.421 32.261v27.41H54.823c-9.9 0-18.464 3.617-25.697 10.85-7.233 7.232-10.85 15.8-10.85 25.697v365.453c0 9.89 3.617 18.456 10.85 25.693 7.232 7.231 15.796 10.849 25.697 10.849h401.989c9.897 0 18.47-3.617 25.694-10.849 7.234-7.234 10.852-15.804 10.852-25.693V109.639c-.001-9.9-3.615-18.464-10.845-25.697zM137.047 475.088H54.823v-82.23h82.224v82.23zm0-100.498H54.823v-91.358h82.224v91.358zm0-109.639H54.823v-82.223h82.224v82.223zm-6.42-130.618c-1.809-1.809-2.712-3.946-2.712-6.423V45.686c0-2.474.903-4.617 2.712-6.423 1.809-1.809 3.946-2.712 6.423-2.712h18.271c2.474 0 4.617.903 6.423 2.712 1.809 1.807 2.714 3.949 2.714 6.423v82.224c0 2.478-.909 4.615-2.714 6.423-1.807 1.809-3.946 2.712-6.423 2.712H137.05c-2.474.001-4.614-.903-6.423-2.712zm116.056 340.755h-91.365v-82.23h91.365v82.23zm0-100.498h-91.365v-91.358h91.365v91.358zm0-109.639h-91.365v-82.223h91.365v82.223zm109.64 210.137h-91.364v-82.23h91.364v82.23zm0-100.498h-91.364v-91.358h91.364v91.358zm0-109.639h-91.364v-82.223h91.364v82.223zm-6.427-130.618c-1.807-1.809-2.707-3.946-2.707-6.423V45.686c0-2.474.9-4.617 2.707-6.423 1.808-1.809 3.949-2.712 6.427-2.712h18.268c2.478 0 4.617.903 6.427 2.712 1.808 1.807 2.707 3.949 2.707 6.423v82.224c0 2.478-.903 4.615-2.707 6.423-1.807 1.809-3.949 2.712-6.427 2.712h-18.268c-2.477.001-4.626-.903-6.427-2.712zm106.916 340.755h-82.228v-82.23h82.228v82.23zm0-100.498h-82.228v-91.358h82.228v91.358zm0-109.639h-82.228v-82.223h82.228v82.223z\"/>",
+                                  "classes": [
+                                    "categories__calendar-svg"
+                                  ]
+                                },
+                                {
+                                  "id": "p-mxje9p0v-38264",
+                                  "tag": "p",
+                                  "attrs": {
+                                    "builder-data-element": "text"
+                                  },
+                                  "text": "June 2, 2023\n"
+                                }
+                              ],
+                              "classes": [
+                                "categories__date-cat-item"
+                              ]
+                            }
+                          ],
+                          "name": "Date Wrapper",
+                          "classes": [
+                            "categories__date-categories-wrapper"
+                          ]
+                        }
+                      ],
+                      "name": "dateCat Item",
+                      "classes": [
+                        "categories__date-cat-item"
+                      ]
+                    },
+                    {
+                      "id": "div-mxje9p0v-38265",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "id": "div-mxje9p0v-38266",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "flex"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mxje9p0v-38267",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "svg-mxje9p0v-38268",
+                                  "tag": "svg",
+                                  "attrs": {
+                                    "builder-data-element": "svg",
+                                    "xmlns": "http://www.w3.org/2000/svg",
+                                    "viewBox": "0 0 15 15"
+                                  },
+                                  "html": "<path xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\" d=\"M9.875 7.5a2.375 2.375 0 1 1-4.75 0a2.375 2.375 0 0 1 4.75 0Z\"/>",
+                                  "classes": [
+                                    "categories__calendar-svg"
+                                  ]
+                                }
+                              ],
+                              "classes": [
+                                "categories__date-cat-item"
+                              ]
+                            }
+                          ],
+                          "name": "Date Wrapper",
+                          "classes": [
+                            "categories__date-categories-wrapper"
+                          ]
+                        }
+                      ],
+                      "name": "dateCat Item",
+                      "classes": [
+                        "categories__date-cat-item"
+                      ]
+                    },
+                    {
+                      "id": "div-mxje9p0v-38269",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "id": "div-mxje9p0v-38270",
+                          "tag": "div",
+                          "attrs": {
+                            "builder-data-element": "flex"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mxje9p0v-38271",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "svg-mxje9p0v-38272",
+                                  "tag": "svg",
+                                  "attrs": {
+                                    "builder-data-element": "svg",
+                                    "xmlns": "http://www.w3.org/2000/svg",
+                                    "viewBox": "0 0 1024 1024"
+                                  },
+                                  "html": "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M746 835.28L544.529 723.678c74.88-58.912 95.216-174.688 95.216-239.601v-135.12c0-89.472-118.88-189.12-238.288-189.12c-119.376 0-241.408 99.664-241.408 189.12v135.12c0 59.024 24.975 178.433 100.624 239.089L54 835.278S0 859.342 0 889.342v81.088c0 29.84 24.223 54.064 54 54.064h692c29.807 0 54.031-24.224 54.031-54.064v-81.087c0-31.808-54.032-54.064-54.032-54.064zm-9.967 125.215H64.002V903.28c4.592-3.343 11.008-7.216 16.064-9.536c1.503-.688 3.007-1.408 4.431-2.224l206.688-112.096c18.848-10.224 31.344-29.184 33.248-50.528s-7.008-42.256-23.712-55.664c-53.664-43.024-76.656-138.32-76.656-189.152V348.96c0-45.968 86.656-125.12 177.408-125.12c92.432 0 174.288 78.065 174.288 125.12v135.12c0 50.128-15.568 145.84-70.784 189.28a64.098 64.098 0 0 0-24.224 55.664a64.104 64.104 0 0 0 33.12 50.849l201.472 111.6c1.777.975 4.033 2.031 5.905 2.848c4.72 2 10.527 5.343 14.783 8.288v57.887zM969.97 675.936L765.505 564.335c74.88-58.912 98.224-174.688 98.224-239.601v-135.12c0-89.472-121.872-190.128-241.28-190.128c-77.6 0-156.943 42.192-203.12 96.225c26.337 1.631 55.377 1.664 80.465 9.664c33.711-26.256 76.368-41.872 122.656-41.872c92.431 0 177.278 79.055 177.278 126.128v135.12c0 50.127-18.56 145.84-73.775 189.28a64.098 64.098 0 0 0-24.224 55.664a64.104 64.104 0 0 0 33.12 50.848l204.465 111.6c1.776.976 4.032 2.032 5.904 2.848c4.72 2 10.527 5.344 14.783 8.288v56.912H830.817c19.504 14.72 25.408 35.776 32.977 64h106.192c29.807 0 54.03-24.224 54.03-54.064V730.03c-.015-31.84-54.047-54.096-54.047-54.096z\"/>",
+                                  "classes": [
+                                    "categories__calendar-svg"
+                                  ]
+                                },
+                                {
+                                  "id": "span-mxje9p0v-38273",
+                                  "tag": "span",
+                                  "attrs": {
+                                    "builder-data-element": "text"
+                                  },
+                                  "text": "Theodore",
+                                  "classes": [
+                                    "people__item"
+                                  ]
+                                }
+                              ],
+                              "classes": [
+                                "categories__date-cat-item"
+                              ]
+                            }
+                          ],
+                          "name": "Date Wrapper",
+                          "classes": [
+                            "categories__date-categories-wrapper"
+                          ]
+                        }
+                      ],
+                      "name": "dateCat Item",
+                      "classes": [
+                        "categories__date-cat-item"
+                      ]
+                    }
+                  ],
+                  "name": "Date Categories Wrapper",
+                  "classes": [
+                    "categories__date-categories-wrapper",
+                    "categories__date-categories-wrapper--news"
+                  ]
+                },
+                {
+                  "id": "p-mxje9p0v-38274",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "Frost Campus Convocation 2023 where Theodore received his graduating diploma! Seating was limited so the family caught the event by live stream from the campus.",
+                  "name": "Description",
+                  "classes": [
+                    "news__description",
+                    "news__description--wo"
+                  ]
+                },
+                {
+                  "id": "div-mxje9p0v-38275",
+                  "tag": "div",
+                  "component": "cmp-mx8yncic-1",
+                  "children": [
+                    {
+                      "id": "loop-mxje9p0v-38276",
+                      "tag": "loop",
+                      "attrs": {
+                        "builder-data-element": "loop"
+                      },
+                      "children": [
+                        {
+                          "id": "condition-mxje9p0v-38277",
+                          "tag": "condition",
+                          "attrs": {
+                            "builder-data-element": "condition"
+                          },
+                          "children": [
+                            {
+                              "id": "div-mxje9p0v-38278",
+                              "tag": "div",
+                              "component": "cmp-mx8zz775-2",
+                              "props": {
+                                "src": "{item.permalink}",
+                                "focal": "{item.focal}",
+                                "alt": "{item.image_alt}",
+                                "description": "{item.description}",
+                                "videoLink": "{item.videoLink}",
+                                "ytLink": "{item.ytLink}"
+                              }
+                            }
+                          ],
+                          "cond": {
+                            "mode": "custom",
+                            "expr": "(item.group) === 'group001'"
+                          }
+                        }
+                      ],
+                      "loop": {
+                        "source": "api",
+                        "collection": "",
+                        "itemName": "item",
+                        "sortDir": "desc",
+                        "api": "srcf370frl",
+                        "apiSlug": "theodore-s-college-graduation"
+                      }
+                    }
+                  ],
+                  "props": {
+                    "maxWidth": "700px"
+                  },
+                  "attrs": {}
+                }
+              ],
+              "classes": [
+                "site-page-upper__container",
+                "site-page-upper__container--news"
+              ],
+              "name": "Upper Container"
+            }
+          ],
+          "classes": [
+            "site-page-upper__section"
+          ],
+          "name": "Upper Section"
+        }
+      ],
       "stylesheets": [
         {
           "id": "global",
@@ -16300,6 +17175,7 @@
     "src/data/sources/coras-photos-002.js": "175ffd4ee6759c85",
     "src/data/sources/coras-photos-003.js": "7232dd1d7f5087e9",
     "src/data/sources/coras-photos-004.js": "8aec67affb374f4f",
+    "src/data/sources/family-get-together.js": "e3c8831060d6f976",
     "src/data/sources/gallery-favourites.js": "ab66241d7974bcbf",
     "src/data/sources/gibbs-photos-001.js": "5bca0504d34c1c2a",
     "src/data/sources/gibbs-photos-002.js": "8b235c3eb8c11c18",
@@ -16310,6 +17186,7 @@
     "src/data/sources/news.js": "758196d072cee1d3",
     "src/data/sources/prince-edward-island.js": "7e665c39a2f228ed",
     "src/data/sources/quebec2026.js": "bee156f057b7b29b",
+    "src/data/sources/theodore-s-college-graduation.js": "27a90e8a93768ca4",
     "src/layouts/Base.astro": "215a17a32ffa4f29",
     "src/layouts/NotFound.astro": "b5da293840b4c942",
     "src/pages/cemeteries.astro": "94afbe59d14a9e65",
@@ -16327,12 +17204,12 @@
     "src/pages/index.astro": "81689ff09456395d",
     "src/pages/news/beat-the-heat.astro": "6db68b7a0e42bf6e",
     "src/pages/news/christmas-gather.astro": "7e39779f0c3f143f",
-    "src/pages/news/christmas-hike-plus.astro": "b9c341b6ee2ec32f",
-    "src/pages/news/family-get-together.astro": "a0ac88221cca19a6",
+    "src/pages/news/christmas-hike-plus.astro": "d51be786f570dcd4",
+    "src/pages/news/family-get-together.astro": "febe65b12f604143",
     "src/pages/news/may-walk-in-arrowhead-park.astro": "688cf76b6b722094",
     "src/pages/news/prince-edward-island.astro": "7ae69ff069b0e9ac",
     "src/pages/news/quebec-2026.astro": "0bb4bdc82ebd5fc3",
-    "src/pages/news/theodores-college-graduation.astro": "f6c4672d1c3c3293",
+    "src/pages/news/theodores-college-graduation.astro": "f991a2d2ea07be58",
     "src/pages/smiths/smiths-photos.astro": "eb84c90a6c93cd9e",
     "src/pages/smiths/smiths-photos002.astro": "e2d64d95a2fbcb4c",
     "src/pages/smiths/smiths-photos003.astro": "b229051119ed991c",
