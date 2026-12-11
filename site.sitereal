@@ -4814,14 +4814,14 @@
                               ]
                             },
                             {
-                              "id": "div-mxj207uy-36957",
+                              "id": "div-mxj2fzro-36990",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "img-mxj207uy-36958",
+                                  "id": "img-mxj2fzro-36991",
                                   "tag": "img",
                                   "attrs": {
                                     "builder-data-element": "image",
@@ -4838,6 +4838,306 @@
                                 }
                               ],
                               "name": "(15) Flipbook Media Page",
+                              "classes": [
+                                "flipbook-wrapper__media-page",
+                                "c-flipbook__page"
+                              ]
+                            },
+                            {
+                              "id": "div-mxj207uy-36957",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxj207uy-36958",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "/uploads/coras-flipbook-images016.jpg",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "name": "Flipbook Page Media",
+                                  "classes": [
+                                    "flipbook-wrapper__page-media",
+                                    "image"
+                                  ]
+                                }
+                              ],
+                              "name": "(16) Flipbook Media Page",
+                              "classes": [
+                                "flipbook-wrapper__media-page",
+                                "c-flipbook__page"
+                              ]
+                            },
+                            {
+                              "id": "div-mxj2f9ah-36972",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxj2f9ah-36973",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "/uploads/coras-flipbook-images017.jpg",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "name": "Flipbook Page Media",
+                                  "classes": [
+                                    "flipbook-wrapper__page-media",
+                                    "image"
+                                  ]
+                                }
+                              ],
+                              "name": "(17) Flipbook Media Page",
+                              "classes": [
+                                "flipbook-wrapper__media-page",
+                                "c-flipbook__page"
+                              ]
+                            },
+                            {
+                              "id": "div-mxj2fck2-36974",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxj2fck2-36975",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "/uploads/coras-flipbook-images018.jpg",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "name": "Flipbook Page Media",
+                                  "classes": [
+                                    "flipbook-wrapper__page-media",
+                                    "image"
+                                  ]
+                                }
+                              ],
+                              "name": "(18) Flipbook Media Page",
+                              "classes": [
+                                "flipbook-wrapper__media-page",
+                                "c-flipbook__page"
+                              ]
+                            },
+                            {
+                              "id": "div-mxj2ffs9-36976",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxj2ffs9-36977",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "/uploads/coras-flipbook-images019.jpg",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "name": "Flipbook Page Media",
+                                  "classes": [
+                                    "flipbook-wrapper__page-media",
+                                    "image"
+                                  ]
+                                }
+                              ],
+                              "name": "(19) Flipbook Media Page",
+                              "classes": [
+                                "flipbook-wrapper__media-page",
+                                "c-flipbook__page"
+                              ]
+                            },
+                            {
+                              "id": "div-mxj2fil6-36978",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxj2fil6-36979",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "/uploads/coras-flipbook-images020.jpg",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "name": "Flipbook Page Media",
+                                  "classes": [
+                                    "flipbook-wrapper__page-media",
+                                    "image"
+                                  ]
+                                }
+                              ],
+                              "name": "(20) Flipbook Media Page",
+                              "classes": [
+                                "flipbook-wrapper__media-page",
+                                "c-flipbook__page"
+                              ]
+                            },
+                            {
+                              "id": "div-mxj2fljn-36980",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxj2fljo-36981",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "/uploads/coras-flipbook-images021.jpg",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "name": "Flipbook Page Media",
+                                  "classes": [
+                                    "flipbook-wrapper__page-media",
+                                    "image"
+                                  ]
+                                }
+                              ],
+                              "name": "(21) Flipbook Media Page",
+                              "classes": [
+                                "flipbook-wrapper__media-page",
+                                "c-flipbook__page"
+                              ]
+                            },
+                            {
+                              "id": "div-mxj2foaq-36982",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxj2foaq-36983",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "/uploads/coras-flipbook-images022.jpg",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "name": "Flipbook Page Media",
+                                  "classes": [
+                                    "flipbook-wrapper__page-media",
+                                    "image"
+                                  ]
+                                }
+                              ],
+                              "name": "(22) Flipbook Media Page",
+                              "classes": [
+                                "flipbook-wrapper__media-page",
+                                "c-flipbook__page"
+                              ]
+                            },
+                            {
+                              "id": "div-mxj2fr2q-36984",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxj2fr2q-36985",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "/uploads/coras-flipbook-images023.jpg",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "name": "Flipbook Page Media",
+                                  "classes": [
+                                    "flipbook-wrapper__page-media",
+                                    "image"
+                                  ]
+                                }
+                              ],
+                              "name": "(23) Flipbook Media Page",
+                              "classes": [
+                                "flipbook-wrapper__media-page",
+                                "c-flipbook__page"
+                              ]
+                            },
+                            {
+                              "id": "div-mxj2ftr0-36986",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxj2ftr0-36987",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "/uploads/coras-flipbook-images024.jpg",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "name": "Flipbook Page Media",
+                                  "classes": [
+                                    "flipbook-wrapper__page-media",
+                                    "image"
+                                  ]
+                                }
+                              ],
+                              "name": "(24) Flipbook Media Page",
+                              "classes": [
+                                "flipbook-wrapper__media-page",
+                                "c-flipbook__page"
+                              ]
+                            },
+                            {
+                              "id": "div-mxj2fwkv-36988",
+                              "tag": "div",
+                              "attrs": {
+                                "builder-data-element": "flex"
+                              },
+                              "children": [
+                                {
+                                  "id": "img-mxj2fwkv-36989",
+                                  "tag": "img",
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "/uploads/coras-flipbook-images025.jpg",
+                                    "alt": "",
+                                    "data-image-widths": "auto",
+                                    "sizes": "100vw"
+                                  },
+                                  "name": "Flipbook Page Media",
+                                  "classes": [
+                                    "flipbook-wrapper__page-media",
+                                    "image"
+                                  ]
+                                }
+                              ],
+                              "name": "(25) Flipbook Media Page",
                               "classes": [
                                 "flipbook-wrapper__media-page",
                                 "c-flipbook__page"
@@ -15557,7 +15857,7 @@
     "src/layouts/NotFound.astro": "b5da293840b4c942",
     "src/pages/cemeteries.astro": "35c9d04530bee947",
     "src/pages/coras-photos.astro": "54de77d62120fb41",
-    "src/pages/coras/coras-flipbook.astro": "c9853d0340636682",
+    "src/pages/coras/coras-flipbook.astro": "62e9f0e2b814a36c",
     "src/pages/coras/coras-photos002.astro": "d854407de50f1d4c",
     "src/pages/coras/coras-photos003.astro": "37b43e5f4342cfd4",
     "src/pages/coras/coras-photos004.astro": "2e9703b6e09fcc03",
