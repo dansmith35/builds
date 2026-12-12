@@ -6,8 +6,8 @@ import SiterealImage from '../../components/SiterealImage.astro';
 import '../../styles/generated/framework.css';
 import '../../styles/generated/global.css';
 import '../../styles/generated/templates/tpl-mxer7mgu-1.css';
-import { gibbsPhotos004 } from "../../data/sources/gibbs-photos-004.js";
-let gibbsphotos004Entries: Record<string, any>[] = [...(await gibbsPhotos004())];
+import { smithsPhotos004 } from "../../data/sources/smiths-photos004.js";
+let smithsphotos004Entries: Record<string, any>[] = [...(await smithsPhotos004())];
 ---
 <Base title="Smiths Photos PG 4" siteName="builds" canonical="https://staging.natterings.ca/smiths/smiths-photos004" lang="en-CA">
   <Fragment slot="head">
@@ -45,7 +45,7 @@ let gibbsphotos004Entries: Record<string, any>[] = [...(await gibbsPhotos004())]
     <div builder-data-element="container"></div>
     <Filter>
       <div class="gallery-item-one gallery__grid--five gallery-panel" builder-data-element="div">
-        {gibbsphotos004Entries.map((item) => (
+        {smithsphotos004Entries.map((item) => (
           <li class="gallery-item__wrapper" builder-data-element="div">
             <figure class="gallery-item" builder-data-element="figure" data-videolink={item.videoLink} data-ytubelink={item.ytLink}>
               <SiterealImage src={item.permalink} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={item?.permalink_resolution} remoteSrcset={item?.permalink_srcset || undefined} remoteWidth={item?.permalink_width || undefined} remoteHeight={item?.permalink_height || undefined} class="gallery-item__media" builder-data-element="image" alt={item.image_alt} sizes="100vw" data-description={item.description} data-crux={item.focal} style={item?.permalink_focus ? `object-position: ${item?.permalink_focus}` : undefined} />

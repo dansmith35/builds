@@ -3111,6 +3111,174 @@
           "type": "text"
         }
       ]
+    },
+    {
+      "id": "srck3t7u0i",
+      "name": "Smith's Photos Pg 1",
+      "slug": "smiths-photos001",
+      "kind": "file",
+      "url": "",
+      "file": "src/data/smithPhotos001.json",
+      "fields": [
+        {
+          "key": "id",
+          "type": "text"
+        },
+        {
+          "key": "group",
+          "type": "text"
+        },
+        {
+          "key": "permalink",
+          "type": "image"
+        },
+        {
+          "key": "image_alt",
+          "type": "text"
+        },
+        {
+          "key": "description",
+          "type": "text"
+        },
+        {
+          "key": "videoLink",
+          "type": "text"
+        },
+        {
+          "key": "ytLink",
+          "type": "text"
+        },
+        {
+          "key": "focal",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "srcry7hdu8",
+      "name": "Smith's Photos Pg 2",
+      "slug": "smiths-photos002",
+      "kind": "file",
+      "url": "",
+      "file": "src/data/smithPhotos002.json",
+      "fields": [
+        {
+          "key": "id",
+          "type": "text"
+        },
+        {
+          "key": "group",
+          "type": "text"
+        },
+        {
+          "key": "permalink",
+          "type": "image"
+        },
+        {
+          "key": "image_alt",
+          "type": "text"
+        },
+        {
+          "key": "description",
+          "type": "text"
+        },
+        {
+          "key": "videoLink",
+          "type": "text"
+        },
+        {
+          "key": "ytLink",
+          "type": "text"
+        },
+        {
+          "key": "focal",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "srcb1p6grd",
+      "name": "Smith's Photos Pg 3",
+      "slug": "smiths-photos003",
+      "kind": "file",
+      "url": "",
+      "file": "src/data/smithPhotos003.json",
+      "fields": [
+        {
+          "key": "id",
+          "type": "text"
+        },
+        {
+          "key": "group",
+          "type": "text"
+        },
+        {
+          "key": "permalink",
+          "type": "image"
+        },
+        {
+          "key": "image_alt",
+          "type": "text"
+        },
+        {
+          "key": "description",
+          "type": "text"
+        },
+        {
+          "key": "videoLink",
+          "type": "text"
+        },
+        {
+          "key": "ytLink",
+          "type": "text"
+        },
+        {
+          "key": "focal",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "src4nc2u7a",
+      "name": "Smith's Photos Pg 4",
+      "slug": "smiths-photos004",
+      "kind": "file",
+      "url": "",
+      "file": "src/data/smithPhotos004.json",
+      "fields": [
+        {
+          "key": "id",
+          "type": "text"
+        },
+        {
+          "key": "group",
+          "type": "text"
+        },
+        {
+          "key": "permalink",
+          "type": "image"
+        },
+        {
+          "key": "image_alt",
+          "type": "text"
+        },
+        {
+          "key": "description",
+          "type": "text"
+        },
+        {
+          "key": "videoLink",
+          "type": "text"
+        },
+        {
+          "key": "ytLink",
+          "type": "text"
+        },
+        {
+          "key": "focal",
+          "type": "text"
+        }
+      ]
     }
   ],
   "media": {
@@ -16073,8 +16241,8 @@
                         "collection": "",
                         "itemName": "item",
                         "sortDir": "desc",
-                        "api": "srcltu34po",
-                        "apiSlug": "coras-photos-001"
+                        "api": "srck3t7u0i",
+                        "apiSlug": "smiths-photos001"
                       }
                     },
                     {
@@ -16511,8 +16679,8 @@
                         "collection": "",
                         "itemName": "item",
                         "sortDir": "desc",
-                        "api": "srcyjkzliq",
-                        "apiSlug": "coras-photos-002"
+                        "api": "srcry7hdu8",
+                        "apiSlug": "smiths-photos002"
                       }
                     },
                     {
@@ -16950,8 +17118,8 @@
                         "collection": "",
                         "itemName": "item",
                         "sortDir": "desc",
-                        "api": "srcfpucjmn",
-                        "apiSlug": "gibbs-photos-003"
+                        "api": "srcb1p6grd",
+                        "apiSlug": "smiths-photos003"
                       }
                     },
                     {
@@ -17389,8 +17557,8 @@
                         "collection": "",
                         "itemName": "item",
                         "sortDir": "desc",
-                        "api": "srcvnb1qnh",
-                        "apiSlug": "gibbs-photos-004"
+                        "api": "src4nc2u7a",
+                        "apiSlug": "smiths-photos004"
                       }
                     },
                     {
@@ -17592,6 +17760,10 @@
     "src/data/sources/news.js": "758196d072cee1d3",
     "src/data/sources/prince-edward-island.js": "7e665c39a2f228ed",
     "src/data/sources/quebec2026.js": "bee156f057b7b29b",
+    "src/data/sources/smiths-photos001.js": "543a7f57c5af899d",
+    "src/data/sources/smiths-photos002.js": "07019560f9377f42",
+    "src/data/sources/smiths-photos003.js": "2d3b703bae2acf8b",
+    "src/data/sources/smiths-photos004.js": "8800b16b0cfcf22b",
     "src/data/sources/theodore-s-college-graduation.js": "27a90e8a93768ca4",
     "src/layouts/Base.astro": "215a17a32ffa4f29",
     "src/layouts/NotFound.astro": "b5da293840b4c942",
@@ -17616,10 +17788,10 @@
     "src/pages/news/prince-edward-island.astro": "44670d5422d3cc47",
     "src/pages/news/quebec-2026.astro": "38fd8e5521d4abea",
     "src/pages/news/theodores-college-graduation.astro": "f991a2d2ea07be58",
-    "src/pages/smiths/smiths-photos.astro": "eb84c90a6c93cd9e",
-    "src/pages/smiths/smiths-photos002.astro": "e2d64d95a2fbcb4c",
-    "src/pages/smiths/smiths-photos003.astro": "b229051119ed991c",
-    "src/pages/smiths/smiths-photos004.astro": "9f7eaf392107d834",
+    "src/pages/smiths/smiths-photos.astro": "61b9c2ebff9bb574",
+    "src/pages/smiths/smiths-photos002.astro": "96ddfe6d13279e06",
+    "src/pages/smiths/smiths-photos003.astro": "449974f082f2ef3e",
+    "src/pages/smiths/smiths-photos004.astro": "96cc4379524cc275",
     "src/snippets/snip-mxf6xw0n-1.html": "34efae3e4bf328ce",
     "src/snippets/snip-mxf79hol-2.html": "1af2247d6885b22c",
     "src/styles/generated/framework.css": "af166c848ab7db89",
