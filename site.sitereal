@@ -2,7 +2,7 @@
   "format": "sitereal",
   "version": 15,
   "site": {
-    "name": "builds",
+    "name": "Pinckard & Smith Family",
     "lang": "en-CA",
     "favicon": "/favicon.svg",
     "seo": {
@@ -25,11 +25,13 @@
         "protocol": "sftp",
         "server": "access-5021641931.webspace-host.com",
         "user": "su941923",
-        "folder": "/public/staging",
+        "folder": "/public/theodore",
         "auth": "password"
       }
     },
-    "url": "https://staging.natterings.ca"
+    "url": "https://theodore2000.com",
+    "description": "What's happening with our family!",
+    "noindex": true
   },
   "addons": {},
   "framework": {
@@ -653,6 +655,10 @@
         {
           "selector": ".flipbook-section",
           "css": "padding-block-start: 0px;"
+        },
+        {
+          "selector": ".categories__content-header--old",
+          "css": "font-size: 18px;\nline-height: 1em;\npadding-block-end: 0px;\ntext-decoration: none;\n/* Begin Focus Parent */\n&:focus-within:not(:has(:focus-visible)) {\n  outline: none;\n  outline-offset: 0;\n  box-shadow: none;\n}\n&:focus-within {\n  outline: var(--focus-width, 1.5px) solid var(--focus-color, blue);\n  outline-offset: var(--focus-offset, 0);\n}\n:focus {\n  outline: none !important;\n  box-shadow: none !important;\n}\n/* End Focus Parent */"
         }
       ]
     }
@@ -12383,7 +12389,8 @@
                                       },
                                       "text": "{item.title}",
                                       "classes": [
-                                        "categories__content-header--new"
+                                        "categories__content-header--new",
+                                        "categories__content-header--old"
                                       ]
                                     },
                                     {
@@ -17767,35 +17774,35 @@
     "src/data/sources/theodore-s-college-graduation.js": "27a90e8a93768ca4",
     "src/layouts/Base.astro": "215a17a32ffa4f29",
     "src/layouts/NotFound.astro": "b5da293840b4c942",
-    "src/pages/cemeteries.astro": "94afbe59d14a9e65",
-    "src/pages/coras/coras-flipbook.astro": "7e8cd327b45a2249",
-    "src/pages/coras/coras-photos.astro": "d8dbec992a0c2fa0",
-    "src/pages/coras/coras-photos002.astro": "85d360e33388d8d5",
-    "src/pages/coras/coras-photos003.astro": "ad2c58d7a02083e0",
-    "src/pages/coras/coras-photos004.astro": "be0bda2f7a85af62",
-    "src/pages/gallery.astro": "48cb9f718107d424",
-    "src/pages/gibbs/gibbs-photos.astro": "0a6d5cc8eec771ca",
-    "src/pages/gibbs/gibbs-photos002.astro": "beac8cf4275b70bd",
-    "src/pages/gibbs/gibbs-photos003.astro": "5031685cd18a48fb",
-    "src/pages/gibbs/gibbs-photos004.astro": "f5b5d5b19447f72e",
-    "src/pages/gibbs/gibbs-photos005.astro": "0814ffdc2ecc81f9",
-    "src/pages/index.astro": "81689ff09456395d",
-    "src/pages/news/beat-the-heat.astro": "6db68b7a0e42bf6e",
-    "src/pages/news/christmas-gather.astro": "cc52846372f8f8d3",
-    "src/pages/news/christmas-hike-plus.astro": "d51be786f570dcd4",
-    "src/pages/news/family-get-together.astro": "ff82e6e3af6a9533",
-    "src/pages/news/may-walk-in-arrowhead-park.astro": "91dce239517d44e8",
-    "src/pages/news/prince-edward-island.astro": "44670d5422d3cc47",
-    "src/pages/news/quebec-2026.astro": "38fd8e5521d4abea",
-    "src/pages/news/theodores-college-graduation.astro": "f991a2d2ea07be58",
-    "src/pages/smiths/smiths-photos.astro": "61b9c2ebff9bb574",
-    "src/pages/smiths/smiths-photos002.astro": "96ddfe6d13279e06",
-    "src/pages/smiths/smiths-photos003.astro": "449974f082f2ef3e",
-    "src/pages/smiths/smiths-photos004.astro": "96cc4379524cc275",
+    "src/pages/cemeteries.astro": "758b6d05ee32e6bf",
+    "src/pages/coras/coras-flipbook.astro": "f0007896682c40c4",
+    "src/pages/coras/coras-photos.astro": "4f5aafc0d4449df6",
+    "src/pages/coras/coras-photos002.astro": "ff6bb26dfceda511",
+    "src/pages/coras/coras-photos003.astro": "12a11ce1d7002cdb",
+    "src/pages/coras/coras-photos004.astro": "fc67b5160fa034e0",
+    "src/pages/gallery.astro": "e8b57add5c1f5f9c",
+    "src/pages/gibbs/gibbs-photos.astro": "db669f95b6788411",
+    "src/pages/gibbs/gibbs-photos002.astro": "3f6f1470c9ac1dad",
+    "src/pages/gibbs/gibbs-photos003.astro": "607539c11c5f25e5",
+    "src/pages/gibbs/gibbs-photos004.astro": "fdcee0575e0be9e6",
+    "src/pages/gibbs/gibbs-photos005.astro": "790f3044bf04ca7f",
+    "src/pages/index.astro": "aee4ccb9821ccf05",
+    "src/pages/news/beat-the-heat.astro": "25f35714e6c0e3d1",
+    "src/pages/news/christmas-gather.astro": "2a644b21722b7fd4",
+    "src/pages/news/christmas-hike-plus.astro": "d8444e4a2e5ad9ea",
+    "src/pages/news/family-get-together.astro": "e7939ccdb43139dc",
+    "src/pages/news/may-walk-in-arrowhead-park.astro": "28c41b4943b5b17d",
+    "src/pages/news/prince-edward-island.astro": "10ad9929d408ce48",
+    "src/pages/news/quebec-2026.astro": "fe70af3314e47087",
+    "src/pages/news/theodores-college-graduation.astro": "8288e1bf041515b5",
+    "src/pages/smiths/smiths-photos.astro": "2f976760ceae12b2",
+    "src/pages/smiths/smiths-photos002.astro": "de54d622afcf4e11",
+    "src/pages/smiths/smiths-photos003.astro": "aa8a6deb175e15d3",
+    "src/pages/smiths/smiths-photos004.astro": "417d44009deed4cf",
     "src/snippets/snip-mxf6xw0n-1.html": "34efae3e4bf328ce",
     "src/snippets/snip-mxf79hol-2.html": "1af2247d6885b22c",
     "src/styles/generated/framework.css": "af166c848ab7db89",
-    "src/styles/generated/global.css": "2d248e83db8c929e",
+    "src/styles/generated/global.css": "5ac144fa3885412d",
     "src/styles/generated/reset.css": "0d701446b73740b0",
     "src/styles/generated/templates/tpl-mxer7mgu-1.css": "d1a73bb3000f3382"
   }

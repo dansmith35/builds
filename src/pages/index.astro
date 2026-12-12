@@ -9,11 +9,11 @@ import { news } from "../data/sources/news.js";
 let newsEntries: Record<string, any>[] = [...(await news())];
 let news3Entries: Record<string, any>[] = [...(await news())];
 ---
-<Base title="Home" siteName="builds" canonical="https://staging.natterings.ca/" lang="en-CA">
+<Base title="Home" description="What's happening with our family!" noindex siteName="Pinckard & Smith Family" canonical="https://theodore2000.com/" lang="en-CA">
   <Fragment slot="head">
     <link rel="icon" href="/favicon.svg?v=71b5bc0159" type="image/svg+xml" />
     <meta property="og:locale" content="en_CA" />
-    <meta name="author" content="builds" />
+    <meta name="author" content="Pinckard &amp; Smith Family" />
   </Fragment>
   <section class="site-page-upper__section" builder-data-element="section">
     <div class="site-page-upper__container" builder-data-element="container">
@@ -78,7 +78,7 @@ let news3Entries: Record<string, any>[] = [...(await news())];
               <>
                 <article class="categories__card--oldies" builder-data-element="flex">
                   <div class="categories__content-wrapper--oldies" builder-data-element="flex">
-                    <a class="categories__content-header--new" builder-data-element="link" href={item.permalink}>{item.title}</a>
+                    <a class="categories__content-header--new categories__content-header--old" builder-data-element="link" href={item.permalink}>{item.title}</a>
                     <div class="categories__date-categories-wrapper" builder-data-element="flex">
                       <div class="categories__date-cat-item" builder-data-element="div">
                         <div class="categories__date-categories-wrapper" builder-data-element="flex">

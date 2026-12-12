@@ -828,3 +828,25 @@
 .flipbook-section {
   padding-block-start: 0px;
 }
+
+.categories__content-header--old {
+  font-size: 18px;
+  line-height: 1em;
+  padding-block-end: 0px;
+  text-decoration: none;
+  /* Begin Focus Parent */
+  &:focus-within:not(:has(:focus-visible)) {
+    outline: none;
+    outline-offset: 0;
+    box-shadow: none;
+  }
+  &:focus-within {
+    outline: var(--focus-width, 1.5px) solid var(--focus-color, blue);
+    outline-offset: var(--focus-offset, 0);
+  }
+  :focus {
+    outline: none !important;
+    box-shadow: none !important;
+  }
+  /* End Focus Parent */
+}

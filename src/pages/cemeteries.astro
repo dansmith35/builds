@@ -11,11 +11,11 @@ import LeafletMapsFooterSnippet from '../components/snippets/LeafletMapsFooterSn
 import { cemeteries } from "../data/sources/cemeteries.js";
 let cemeteriesEntries: Record<string, any>[] = [...(await cemeteries())];
 ---
-<Base title="Cemeteries" siteName="builds" canonical="https://staging.natterings.ca/cemeteries" lang="en-CA">
+<Base title="Cemeteries" description="What's happening with our family!" noindex siteName="Pinckard & Smith Family" canonical="https://theodore2000.com/cemeteries" lang="en-CA">
   <Fragment slot="head">
     <link rel="icon" href="/favicon.svg?v=71b5bc0159" type="image/svg+xml" />
     <meta property="og:locale" content="en_CA" />
-    <meta name="author" content="builds" />
+    <meta name="author" content="Pinckard &amp; Smith Family" />
     <LeafletMapsHeaderSnippet />
   </Fragment>
   <section class="site-page-upper__section" builder-data-element="section">
