@@ -3,6 +3,7 @@ import '../../styles/generated/reset.css';
 import Base from '../../layouts/Base.astro';
 import GalleryList from '../../components/GalleryList.astro';
 import GalleryItemSimple from '../../components/GalleryItemSimple.astro';
+import Lightbox from '../../components/Lightbox.astro';
 import '../../styles/generated/framework.css';
 import '../../styles/generated/global.css';
 import '../../styles/generated/templates/tpl-mxer7mgu-1.css';
@@ -56,6 +57,7 @@ let maywalk2024Entries: Record<string, any>[] = [...(await mayWalk2024())];
           </>
         ))}
       </GalleryList>
+      <Lightbox />
     </div>
   </section>
   <Fragment slot="body-end">
