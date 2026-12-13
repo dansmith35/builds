@@ -132,7 +132,6 @@
   display: grid;
   justify-items: center;
   gap: var(--space-s, .75rem);
-
   @media (max-width: 900px) {
     grid-template-columns: 1fr auto;
     align-items: center;
@@ -158,8 +157,8 @@
   }
   @media (max-width: 900px) {
     color: black;
-    & a {
-      font-size: var(--text-l);
+    & a, & button {
+      font-size: var(--text-m);
     }
     & a:hover {
       color: #ea8578;

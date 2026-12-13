@@ -200,6 +200,15 @@ import Lightbox from './Lightbox.astro';
         grid-template-columns: repeat(5, 1fr);
       }
   }
+
+  .filter-container {
+    & ul {
+      margin-block-start: 0;
+      margin-block-end: 0;
+      padding-inline-start: 0;
+      unicode-bidi: isolate;
+    }
+  }
 </style>
 <script>
   // @ts-nocheck — JavaScript; begin the script with // @ts-check to have astro check read it

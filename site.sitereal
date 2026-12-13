@@ -915,6 +915,10 @@
             {
               "selector": ".gallery__grid--five",
               "css": "  display: grid;\n  gap: 10px;\n\n  @media (width >= 380px) {\n    grid-template-columns: repeat(2, 1fr);\n  }\n\n  @media (width >= 500px) {\n    grid-template-columns: repeat(3, 1fr);\n  }\n\n  @media (width >= 768px) {\n    grid-template-columns: repeat(4, 1fr);\n  }\n\n  @media (width >= 992px) {\n    grid-template-columns: repeat(5, 1fr);\n  }"
+            },
+            {
+              "selector": ".filter-container",
+              "css": "& ul {\n  margin-block-start: 0;\n  margin-block-end: 0;\n  padding-inline-start: 0;\n  unicode-bidi: isolate;\n}"
             }
           ]
         }
@@ -2173,7 +2177,7 @@
             },
             {
               "selector": ".stacked-header__inner",
-              "css": "inline-size: 100%;\nmax-inline-size: var(--content-width, 1280px);\nmargin-inline: auto;\ndisplay: grid;\njustify-items: center;\ngap: var(--space-s, .75rem);\n\n@media (max-width: 900px) {\n  grid-template-columns: 1fr auto;\n  align-items: center;\n  justify-items: stretch;\n}"
+              "css": "inline-size: 100%;\nmax-inline-size: var(--content-width, 1280px);\nmargin-inline: auto;\ndisplay: grid;\njustify-items: center;\ngap: var(--space-s, .75rem);\n@media (max-width: 900px) {\n  grid-template-columns: 1fr auto;\n  align-items: center;\n  justify-items: stretch;\n}"
             },
             {
               "selector": ".stacked-header__nav",
@@ -2181,7 +2185,7 @@
             },
             {
               "selector": ".stacked-header__list",
-              "css": "& a[aria-current] {\n  text-decoration: underline;\n  text-underline-offset: 5px;\n}\n@media (max-width: 900px) {\n  color: black;\n  & a {\n    font-size: var(--text-l);\n  }\n  & a:hover {\n    color: #ea8578;\n  }\n  & a[aria-current] {\n    color: red;\n  }\n}"
+              "css": "& a[aria-current] {\n  text-decoration: underline;\n  text-underline-offset: 5px;\n}\n@media (max-width: 900px) {\n  color: black;\n  & a, & button {\n    font-size: var(--text-m);\n  }\n  & a:hover {\n    color: #ea8578;\n  }\n  & a[aria-current] {\n    color: red;\n  }\n}"
             },
             {
               "selector": ".stacked-header__toggle",
@@ -4155,35 +4159,35 @@
           "name": "Upper Section"
         },
         {
-          "id": "section-mxize2og-9152",
+          "id": "section-mxm69lty-11049",
           "tag": "section",
           "attrs": {
             "builder-data-element": "section"
           },
           "children": [
             {
-              "id": "div-mxize2og-9153",
+              "id": "div-mxm69lty-11050",
               "tag": "div",
               "attrs": {
                 "builder-data-element": "container"
               },
               "children": [
                 {
-                  "id": "div-mxizelsv-9154",
+                  "id": "div-mxm69lty-11051",
                   "tag": "div",
                   "attrs": {
                     "builder-data-element": "flex"
                   },
                   "children": [
                     {
-                      "id": "div-mxizisge-14625",
+                      "id": "div-mxm69lty-11052",
                       "tag": "div",
                       "attrs": {
                         "builder-data-element": "flex"
                       },
                       "children": [
                         {
-                          "id": "button-mxizj2jd-20095",
+                          "id": "button-mxm69lty-11053",
                           "tag": "button",
                           "classes": [
                             "flipbook-wrapper__prev-button",
@@ -4198,7 +4202,7 @@
                           "name": "Flipbook Prev Button"
                         },
                         {
-                          "id": "button-mxizj302-20096",
+                          "id": "button-mxm69lty-11054",
                           "tag": "button",
                           "classes": [
                             "flipbook-wrapper__next-button",
@@ -4220,14 +4224,14 @@
                       ]
                     },
                     {
-                      "id": "div-mxizirqh-14624",
+                      "id": "div-mxm69lty-11055",
                       "tag": "div",
                       "attrs": {
                         "builder-data-element": "flex"
                       },
                       "children": [
                         {
-                          "id": "div-mxizl77j-25566",
+                          "id": "div-mxm69lty-11056",
                           "tag": "div",
                           "attrs": {
                             "builder-data-element": "flex",
@@ -4235,14 +4239,14 @@
                           },
                           "children": [
                             {
-                              "id": "div-mxizlhko-31036",
+                              "id": "div-mxm69lty-11057",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "img-mxizpg7t-36513",
+                                  "id": "img-mxm69lty-11058",
                                   "tag": "img",
                                   "attrs": {
                                     "builder-data-element": "image",
@@ -4265,14 +4269,14 @@
                               ]
                             },
                             {
-                              "id": "div-mxj16lo1-36518",
+                              "id": "div-mxm69lty-11059",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "img-mxj16lo1-36520",
+                                  "id": "img-mxm69lty-11060",
                                   "tag": "img",
                                   "attrs": {
                                     "builder-data-element": "image",
@@ -4295,14 +4299,14 @@
                               ]
                             },
                             {
-                              "id": "div-mxj178e3-36523",
+                              "id": "div-mxm69lty-11061",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "img-mxj178e3-36525",
+                                  "id": "img-mxm69lty-11062",
                                   "tag": "img",
                                   "attrs": {
                                     "builder-data-element": "image",
@@ -4325,14 +4329,14 @@
                               ]
                             },
                             {
-                              "id": "div-mxj17b48-36527",
+                              "id": "div-mxm69lty-11063",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "img-mxj17b48-36530",
+                                  "id": "img-mxm69lty-11064",
                                   "tag": "img",
                                   "attrs": {
                                     "builder-data-element": "image",
@@ -4355,14 +4359,14 @@
                               ]
                             },
                             {
-                              "id": "div-mxj1aq33-36531",
+                              "id": "div-mxm69lty-11065",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "img-mxj1aq33-36532",
+                                  "id": "img-mxm69lty-11066",
                                   "tag": "img",
                                   "attrs": {
                                     "builder-data-element": "image",
@@ -4385,14 +4389,14 @@
                               ]
                             },
                             {
-                              "id": "div-mxj1b0g7-36533",
+                              "id": "div-mxm69lty-11067",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "img-mxj1b0g7-36534",
+                                  "id": "img-mxm69lty-11068",
                                   "tag": "img",
                                   "attrs": {
                                     "builder-data-element": "image",
@@ -4415,14 +4419,14 @@
                               ]
                             },
                             {
-                              "id": "div-mxj1bee2-36535",
+                              "id": "div-mxm69lty-11069",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "img-mxj1bee2-36536",
+                                  "id": "img-mxm69lty-11070",
                                   "tag": "img",
                                   "attrs": {
                                     "builder-data-element": "image",
@@ -4445,14 +4449,14 @@
                               ]
                             },
                             {
-                              "id": "div-mxj1bpiz-36537",
+                              "id": "div-mxm69lty-11071",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "img-mxj1bpiz-36538",
+                                  "id": "img-mxm69lty-11072",
                                   "tag": "img",
                                   "attrs": {
                                     "builder-data-element": "image",
@@ -4475,14 +4479,14 @@
                               ]
                             },
                             {
-                              "id": "div-mxj20bs5-36959",
+                              "id": "div-mxm69lty-11073",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "img-mxj20bs5-36960",
+                                  "id": "img-mxm69lty-11074",
                                   "tag": "img",
                                   "attrs": {
                                     "builder-data-element": "image",
@@ -4505,14 +4509,14 @@
                               ]
                             },
                             {
-                              "id": "div-mxj20el2-36961",
+                              "id": "div-mxm69lty-11075",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "img-mxj20el2-36962",
+                                  "id": "img-mxm69lty-11076",
                                   "tag": "img",
                                   "attrs": {
                                     "builder-data-element": "image",
@@ -4535,14 +4539,14 @@
                               ]
                             },
                             {
-                              "id": "div-mxj20him-36963",
+                              "id": "div-mxm69lty-11077",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "img-mxj20him-36964",
+                                  "id": "img-mxm69lty-11078",
                                   "tag": "img",
                                   "attrs": {
                                     "builder-data-element": "image",
@@ -4565,14 +4569,14 @@
                               ]
                             },
                             {
-                              "id": "div-mxj20kgn-36965",
+                              "id": "div-mxm69lty-11079",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "img-mxj20kgn-36966",
+                                  "id": "img-mxm69lty-11080",
                                   "tag": "img",
                                   "attrs": {
                                     "builder-data-element": "image",
@@ -4595,14 +4599,14 @@
                               ]
                             },
                             {
-                              "id": "div-mxj20n18-36967",
+                              "id": "div-mxm69lty-11081",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "img-mxj20n18-36968",
+                                  "id": "img-mxm69lty-11082",
                                   "tag": "img",
                                   "attrs": {
                                     "builder-data-element": "image",
@@ -4625,14 +4629,14 @@
                               ]
                             },
                             {
-                              "id": "div-mxj20pw0-36969",
+                              "id": "div-mxm69lty-11083",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "img-mxj20pw0-36970",
+                                  "id": "img-mxm69lty-11084",
                                   "tag": "img",
                                   "attrs": {
                                     "builder-data-element": "image",
@@ -4655,14 +4659,14 @@
                               ]
                             },
                             {
-                              "id": "div-mxj2fzro-36990",
+                              "id": "div-mxm69lty-11085",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "img-mxj2fzro-36991",
+                                  "id": "img-mxm69lty-11086",
                                   "tag": "img",
                                   "attrs": {
                                     "builder-data-element": "image",
@@ -4685,14 +4689,14 @@
                               ]
                             },
                             {
-                              "id": "div-mxj207uy-36957",
+                              "id": "div-mxm69lty-11087",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "img-mxj207uy-36958",
+                                  "id": "img-mxm69lty-11088",
                                   "tag": "img",
                                   "attrs": {
                                     "builder-data-element": "image",
@@ -4715,14 +4719,14 @@
                               ]
                             },
                             {
-                              "id": "div-mxj2f9ah-36972",
+                              "id": "div-mxm69lty-11089",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "img-mxj2f9ah-36973",
+                                  "id": "img-mxm69lty-11090",
                                   "tag": "img",
                                   "attrs": {
                                     "builder-data-element": "image",
@@ -4745,14 +4749,14 @@
                               ]
                             },
                             {
-                              "id": "div-mxj2fck2-36974",
+                              "id": "div-mxm69lty-11091",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "img-mxj2fck2-36975",
+                                  "id": "img-mxm69lty-11092",
                                   "tag": "img",
                                   "attrs": {
                                     "builder-data-element": "image",
@@ -4775,14 +4779,14 @@
                               ]
                             },
                             {
-                              "id": "div-mxj2ffs9-36976",
+                              "id": "div-mxm69lty-11093",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "img-mxj2ffs9-36977",
+                                  "id": "img-mxm69lty-11094",
                                   "tag": "img",
                                   "attrs": {
                                     "builder-data-element": "image",
@@ -4805,14 +4809,14 @@
                               ]
                             },
                             {
-                              "id": "div-mxj2fil6-36978",
+                              "id": "div-mxm69lty-11095",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "img-mxj2fil6-36979",
+                                  "id": "img-mxm69lty-11096",
                                   "tag": "img",
                                   "attrs": {
                                     "builder-data-element": "image",
@@ -4835,14 +4839,14 @@
                               ]
                             },
                             {
-                              "id": "div-mxj2fljn-36980",
+                              "id": "div-mxm69lty-11097",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "img-mxj2fljo-36981",
+                                  "id": "img-mxm69lty-11098",
                                   "tag": "img",
                                   "attrs": {
                                     "builder-data-element": "image",
@@ -4865,14 +4869,14 @@
                               ]
                             },
                             {
-                              "id": "div-mxj2foaq-36982",
+                              "id": "div-mxm69lty-11099",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "img-mxj2foaq-36983",
+                                  "id": "img-mxm69lty-11100",
                                   "tag": "img",
                                   "attrs": {
                                     "builder-data-element": "image",
@@ -4895,14 +4899,14 @@
                               ]
                             },
                             {
-                              "id": "div-mxj2fr2q-36984",
+                              "id": "div-mxm69lty-11101",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "img-mxj2fr2q-36985",
+                                  "id": "img-mxm69lty-11102",
                                   "tag": "img",
                                   "attrs": {
                                     "builder-data-element": "image",
@@ -4925,14 +4929,14 @@
                               ]
                             },
                             {
-                              "id": "div-mxj2ftr0-36986",
+                              "id": "div-mxm69lty-11103",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "img-mxj2ftr0-36987",
+                                  "id": "img-mxm69lty-11104",
                                   "tag": "img",
                                   "attrs": {
                                     "builder-data-element": "image",
@@ -4955,14 +4959,14 @@
                               ]
                             },
                             {
-                              "id": "div-mxj2fwkv-36988",
+                              "id": "div-mxm69lty-11105",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "img-mxj2fwkv-36989",
+                                  "id": "img-mxm69lty-11106",
                                   "tag": "img",
                                   "attrs": {
                                     "builder-data-element": "image",
@@ -14285,7 +14289,7 @@
     "public/scripts/nav.js": "a72c00765ce02ef4",
     "public/scripts/snippets/snip-mxizb16d-1.js": "b193a97589c0018b",
     "public/scripts/snippets/snip-mxizhaqn-2.js": "ff670d6e5c05648c",
-    "src/components/Filter.astro": "50c601e976408263",
+    "src/components/Filter.astro": "c5881c917c5c092b",
     "src/components/FilterNavigation.astro": "0c1f9ff73c48df21",
     "src/components/GalleryItemSimple.astro": "5267a576f1b5fc61",
     "src/components/GalleryList.astro": "468cc0ae57ca42f6",
@@ -14352,6 +14356,6 @@
     "src/styles/generated/framework.css": "b25c8adebcce81f8",
     "src/styles/generated/global.css": "435efc90056d42ea",
     "src/styles/generated/reset.css": "0d701446b73740b0",
-    "src/styles/generated/templates/tpl-mxer7mgu-1.css": "a31c2b55d7a6be43"
+    "src/styles/generated/templates/tpl-mxer7mgu-1.css": "275fec78e3d2cd2d"
   }
 }
