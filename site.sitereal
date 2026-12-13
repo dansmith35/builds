@@ -38,7 +38,10 @@
   "framework": {
     "enabled": true,
     "config": {
-      "modules": {},
+      "modules": {
+        "elements": true,
+        "navigation": true
+      },
       "colors": {
         "primary": {
           "hex": "#eedabb",
@@ -1482,7 +1485,6 @@
                     "lightbox-video"
                   ],
                   "attrs": {
-                    "builder-data-element": "video",
                     "playsinline": "playsinline",
                     "controls": "controls"
                   }
@@ -14287,7 +14289,7 @@
     "src/components/FilterNavigation.astro": "0c1f9ff73c48df21",
     "src/components/GalleryItemSimple.astro": "5267a576f1b5fc61",
     "src/components/GalleryList.astro": "468cc0ae57ca42f6",
-    "src/components/Lightbox.astro": "27d8584c392d14cb",
+    "src/components/Lightbox.astro": "88be38c30e933c4e",
     "src/components/SchemeSwitch.astro": "03f03b46c99640aa",
     "src/components/ScrollToTop.astro": "0dd412fcf2201c7c",
     "src/components/SiterealImage.astro": "5a86e99706fa5e59",
