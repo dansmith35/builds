@@ -1999,21 +1999,8 @@
           },
           "children": [
             {
-              "id": "a-mxmdm7u3-58397",
-              "tag": "a",
-              "attrs": {
-                "builder-data-element": "nav-skip",
-                "href": "#main",
-                "data-nav-part": "skip"
-              },
-              "text": "Skip to content"
-            },
-            {
               "id": "div-mxm9165u-9147",
               "tag": "div",
-              "attrs": {
-                "builder-data-element": "container"
-              },
               "children": [
                 {
                   "id": "slot-mxm91hdu-14617",
@@ -2047,7 +2034,7 @@
             },
             {
               "selector": ".header-inner",
-              "css": "display: flex;\nflex-direction: row;\ngap: 1em;\njustify-content: center;\nbackground-color: #333333;\ninline-size: 100vw;\nmax-width: 100vw;\npadding-block: 7px;\n@media (width < 768px) {\n  padding-block: 9px;\n}"
+              "css": "position: relative;\ndisplay: flex;\nflex-direction: row;\ngap: 1em;\njustify-content: center;\nbackground-color: #333333;\ninline-size: 100vw;\nmax-width: 100vw;\npadding-block: 7px;\n@media (width < 768px) {\n  padding-block: 9px;\n}"
             }
           ]
         }
@@ -2059,9 +2046,8 @@
       "root": [
         {
           "id": "div-mxm93xxj-20089",
-          "tag": "div",
+          "tag": "nav",
           "attrs": {
-            "builder-data-element": "div",
             "aria-label": "default menu",
             "data-etch-nav": "main",
             "aria-expanded": "false",
@@ -2088,7 +2074,8 @@
                       "attrs": {
                         "builder-data-element": "link",
                         "href": "/",
-                        "data-link-page": "index"
+                        "data-link-page": "index",
+                        "tabindex": "0"
                       },
                       "text": "Home",
                       "classes": [
@@ -2113,7 +2100,8 @@
                       "attrs": {
                         "builder-data-element": "link",
                         "href": "/gallery",
-                        "data-link-page": "gallery"
+                        "data-link-page": "gallery",
+                        "tabindex": "0"
                       },
                       "text": "Gallery",
                       "classes": [
@@ -2138,7 +2126,8 @@
                       "attrs": {
                         "builder-data-element": "link",
                         "href": "/cemeteries",
-                        "data-link-page": "cemeteries"
+                        "data-link-page": "cemeteries",
+                        "tabindex": "0"
                       },
                       "text": "Cemeteries",
                       "classes": [
@@ -2168,8 +2157,7 @@
                         "aria-label": "open Archived navigation",
                         "tabindex": "0",
                         "aria-expanded": "false",
-                        "aria-haspopup": "true",
-                        "title": "Archived"
+                        "aria-haspopup": "true"
                       },
                       "children": [
                         {
@@ -2185,8 +2173,7 @@
                             "height": "24",
                             "viewBox": "0 0 24 24",
                             "fill": "none",
-                            "xmlns": "http://www.w3.org/2000/svg",
-                            "data-etch-context": "eyJyZWYiOiJ1cTBxcTFhIn0="
+                            "xmlns": "http://www.w3.org/2000/svg"
                           },
                           "html": "<path fill=\"currentColor\" d=\"M17 9.17a1 1 0 0 0-1.41 0L12 12.71L8.46 9.17a1 1 0 0 0-1.41 0a1 1 0 0 0 0 1.42l4.24 4.24a1 1 0 0 0 1.42 0L17 10.59a1 1 0 0 0 0-1.42\"> </path>\n  "
                         }
@@ -2196,23 +2183,21 @@
                       "id": "div-mxm9yve9-41972",
                       "tag": "ul",
                       "attrs": {
-                        "builder-data-element": "div"
+                        "aria-label": "Archived navigation",
+                        "style": "max-height: 0px;"
                       },
                       "children": [
                         {
                           "id": "li-mxma06dg-41973",
                           "tag": "li",
-                          "attrs": {
-                            "builder-data-element": "div"
-                          },
                           "children": [
                             {
                               "id": "a-mxma06dg-41974",
                               "tag": "a",
                               "attrs": {
+                                "tabindex": "0",
                                 "builder-data-element": "link",
-                                "href": "/coras/coras-photos",
-                                "data-link-page": "coras/coras-photos"
+                                "href": "/coras/coras-photos"
                               },
                               "text": "Cora's Photots",
                               "classes": [
@@ -2222,22 +2207,22 @@
                           ],
                           "classes": [
                             "etch-nav__item"
-                          ]
+                          ],
+                          "attrs": {
+                            "builder-data-element": "div"
+                          }
                         },
                         {
                           "id": "li-mxma0ul7-41975",
                           "tag": "li",
-                          "attrs": {
-                            "builder-data-element": "div"
-                          },
                           "children": [
                             {
                               "id": "a-mxma0ul7-41976",
                               "tag": "a",
                               "attrs": {
+                                "tabindex": "0",
                                 "builder-data-element": "link",
-                                "href": "/gibbs/gibbs-photos",
-                                "data-link-page": "gibbs/gibbs-photos"
+                                "href": "/gibbs/gibbs-photos"
                               },
                               "text": "Gibbs' Photots",
                               "classes": [
@@ -2247,22 +2232,22 @@
                           ],
                           "classes": [
                             "etch-nav__item"
-                          ]
+                          ],
+                          "attrs": {
+                            "builder-data-element": "div"
+                          }
                         },
                         {
                           "id": "li-mxma16s3-41977",
                           "tag": "li",
-                          "attrs": {
-                            "builder-data-element": "div"
-                          },
                           "children": [
                             {
                               "id": "a-mxma16s3-41978",
                               "tag": "a",
                               "attrs": {
+                                "tabindex": "0",
                                 "builder-data-element": "link",
-                                "href": "/smiths/smiths-photos",
-                                "data-link-page": "smiths/smiths-photos"
+                                "href": "/smiths/smiths-photos"
                               },
                               "text": "Smith's Photots",
                               "classes": [
@@ -2272,7 +2257,10 @@
                           ],
                           "classes": [
                             "etch-nav__item"
-                          ]
+                          ],
+                          "attrs": {
+                            "builder-data-element": "div"
+                          }
                         }
                       ],
                       "name": "Dropdown",
@@ -14703,8 +14691,8 @@
     "public/scripts/snippets/snip-mxizb16d-1.js": "b193a97589c0018b",
     "public/scripts/snippets/snip-mxizhaqn-2.js": "ff670d6e5c05648c",
     "src/components/EtchBurgerComponent.astro": "3a91d8f765018105",
-    "src/components/EtchMenu.astro": "3472e2c6acfc6cac",
-    "src/components/EtchNavComponent.astro": "17d084d645697a67",
+    "src/components/EtchMenu.astro": "2e06e246cdbd84db",
+    "src/components/EtchNavComponent.astro": "544377383a7008ba+",
     "src/components/Filter.astro": "c5881c917c5c092b",
     "src/components/FilterNavigation.astro": "0c1f9ff73c48df21",
     "src/components/GalleryItemSimple.astro": "5267a576f1b5fc61",

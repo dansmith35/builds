@@ -1,36 +1,36 @@
 ---
 ---
-<div class="etch-nav" builder-data-element="div" aria-label="default menu" data-etch-nav="main" aria-expanded="false" data-nav-interaction="hover">
+<nav class="etch-nav" aria-label="default menu" data-etch-nav="main" aria-expanded="false" data-nav-interaction="hover">
   <ul class="etch-nav__list" builder-data-element="div">
     <li class="etch-nav__item" builder-data-element="div">
-      <a class="etch-nav__link" builder-data-element="link" href="/">Home</a>
+      <a class="etch-nav__link" tabindex="0" builder-data-element="link" href="/">Home</a>
     </li>
     <li class="etch-nav__item" builder-data-element="div">
-      <a class="etch-nav__link" builder-data-element="link" href="/gallery">Gallery</a>
+      <a class="etch-nav__link" tabindex="0" builder-data-element="link" href="/gallery">Gallery</a>
     </li>
     <li class="etch-nav__item" builder-data-element="div">
-      <a class="etch-nav__link" builder-data-element="link" href="/cemeteries">Cemeteries</a>
+      <a class="etch-nav__link" tabindex="0" builder-data-element="link" href="/cemeteries">Cemeteries</a>
     </li>
     <li class="etch-nav__item--has-dropdown etch-nav__item" builder-data-element="div">
-      <button class="etch-nav__button etch-nav__button--dropdown-toggle" aria-label="open Archived navigation" tabindex="0" aria-expanded="false" aria-haspopup="true" title="Archived">
+      <button class="etch-nav__button etch-nav__button--dropdown-toggle" aria-label="open Archived navigation" tabindex="0" aria-expanded="false" aria-haspopup="true">
         <span>Archived</span>
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" data-etch-context="eyJyZWYiOiJ1cTBxcTFhIn0="><path fill="currentColor" d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71L8.46 9.17a1 1 0 0 0-1.41 0a1 1 0 0 0 0 1.42l4.24 4.24a1 1 0 0 0 1.42 0L17 10.59a1 1 0 0 0 0-1.42"> </path>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71L8.46 9.17a1 1 0 0 0-1.41 0a1 1 0 0 0 0 1.42l4.24 4.24a1 1 0 0 0 1.42 0L17 10.59a1 1 0 0 0 0-1.42"> </path>
   </svg>
       </button>
-      <ul class="etch-nav__dropdown" builder-data-element="div">
+      <ul aria-label="Archived navigation" class="etch-nav__dropdown" style="max-height: 0px;">
         <li class="etch-nav__item" builder-data-element="div">
-          <a class="etch-nav__link" builder-data-element="link" href="/coras/coras-photos">Cora's Photots</a>
+          <a class="etch-nav__link" tabindex="0" builder-data-element="link" href="/coras/coras-photos">Cora's Photots</a>
         </li>
         <li class="etch-nav__item" builder-data-element="div">
-          <a class="etch-nav__link" builder-data-element="link" href="/gibbs/gibbs-photos">Gibbs' Photots</a>
+          <a class="etch-nav__link" tabindex="0" builder-data-element="link" href="/gibbs/gibbs-photos">Gibbs' Photots</a>
         </li>
         <li class="etch-nav__item" builder-data-element="div">
-          <a class="etch-nav__link" builder-data-element="link" href="/smiths/smiths-photos">Smith's Photots</a>
+          <a class="etch-nav__link" tabindex="0" builder-data-element="link" href="/smiths/smiths-photos">Smith's Photots</a>
         </li>
       </ul>
     </li>
   </ul>
-</div>
+</nav>
 <style>
   /* EtchNavComponent */
   .etch-nav {

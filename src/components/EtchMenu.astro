@@ -1,8 +1,7 @@
 ---
 ---
 <section class="header-section" builder-data-element="section">
-  <a builder-data-element="nav-skip" href="#main" data-nav-part="skip">Skip to content</a>
-  <div class="header-inner" builder-data-element="container">
+  <div class="header-inner">
     <slot />
   </div>
 </section>
@@ -14,6 +13,7 @@
   }
 
   .header-inner {
+    position: relative;
     display: flex;
     flex-direction: row;
     gap: 1em;
