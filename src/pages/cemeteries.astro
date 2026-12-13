@@ -48,7 +48,7 @@ let cemeteriesEntries: Record<string, any>[] = [...(await cemeteries())];
   <section class="filter-section" builder-data-element="section">
     <div builder-data-element="container"></div>
     <Filter>
-      <div class="gallery-item-one gallery__grid--five gallery-panel" builder-data-element="div">
+      <ul class="gallery-item-one gallery__grid--five gallery-panel" builder-data-element="div">
         {cemeteriesEntries.map((item) => (
           <li class="gallery-item__wrapper" builder-data-element="div">
             <figure class="gallery-item" builder-data-element="figure" data-videolink={item.videoLink} data-ytubelink={item.ytLink}>
@@ -56,7 +56,7 @@ let cemeteriesEntries: Record<string, any>[] = [...(await cemeteries())];
             </figure>
           </li>
         ))}
-      </div>
+      </ul>
     </Filter>
   </section>
   <Fragment slot="body-end">

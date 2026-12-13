@@ -35,7 +35,7 @@ let galleryfavourites11Entries: Record<string, any>[] = [...(await galleryFavour
     <Filter>
       <FilterNavigation />
       <div class="panel active" builder-data-element="flex" id="p1">
-        <div class="gallery-item-one gallery__grid--five gallery-panel" builder-data-element="div">
+        <ul class="gallery-item-one gallery__grid--five gallery-panel" builder-data-element="div">
           {galleryfavouritesEntries.map((item) => (
             <li class="gallery-item__wrapper" builder-data-element="div">
               <figure class="gallery-item" builder-data-element="figure" data-videolink={item.videoLink} data-ytubelink={item.ytLink}>
@@ -43,10 +43,10 @@ let galleryfavourites11Entries: Record<string, any>[] = [...(await galleryFavour
               </figure>
             </li>
           ))}
-        </div>
+        </ul>
       </div>
       <div class="panel" builder-data-element="flex" id="p2">
-        <div class="gallery-item-two gallery__grid--five gallery-panel" builder-data-element="div">
+        <ul class="gallery-item-two gallery__grid--five gallery-panel" builder-data-element="div">
           {galleryfavourites2Entries.map((item) => (
             <>
               {(item.people.includes('benji')) && (
@@ -60,10 +60,10 @@ let galleryfavourites11Entries: Record<string, any>[] = [...(await galleryFavour
               )}
             </>
           ))}
-        </div>
+        </ul>
       </div>
       <div class="panel" builder-data-element="flex" id="p3">
-        <div class="gallery-item-three gallery__grid--five gallery-panel" builder-data-element="div">
+        <ul class="gallery-item-three gallery__grid--five gallery-panel" builder-data-element="div">
           {galleryfavourites3Entries.map((item) => (
             <>
               {(item.people.includes('cora')) && (
@@ -77,10 +77,10 @@ let galleryfavourites11Entries: Record<string, any>[] = [...(await galleryFavour
               )}
             </>
           ))}
-        </div>
+        </ul>
       </div>
       <div class="panel" builder-data-element="flex" id="p4">
-        <div class="gallery-item-four gallery__grid--five gallery-panel" builder-data-element="div">
+        <ul class="gallery-item-four gallery__grid--five gallery-panel" builder-data-element="div">
           {galleryfavourites4Entries.map((item) => (
             <>
               {(item.people.includes('dan')) && (
@@ -94,10 +94,10 @@ let galleryfavourites11Entries: Record<string, any>[] = [...(await galleryFavour
               )}
             </>
           ))}
-        </div>
+        </ul>
       </div>
       <div class="panel" builder-data-element="flex" id="p5">
-        <div class="gallery-item-five gallery__grid--five gallery-panel" builder-data-element="div">
+        <ul class="gallery-item-five gallery__grid--five gallery-panel" builder-data-element="div">
           {galleryfavourites5Entries.map((item) => (
             <>
               {(item.people.includes('johnny')) && (
@@ -111,10 +111,10 @@ let galleryfavourites11Entries: Record<string, any>[] = [...(await galleryFavour
               )}
             </>
           ))}
-        </div>
+        </ul>
       </div>
       <div class="panel" builder-data-element="flex" id="p6">
-        <div class="gallery-item-six gallery__grid--five gallery-panel" builder-data-element="div">
+        <ul class="gallery-item-six gallery__grid--five gallery-panel" builder-data-element="div">
           {galleryfavourites6Entries.map((item) => (
             <>
               {(item.people.includes('judy')) && (
@@ -128,10 +128,10 @@ let galleryfavourites11Entries: Record<string, any>[] = [...(await galleryFavour
               )}
             </>
           ))}
-        </div>
+        </ul>
       </div>
       <div class="panel" builder-data-element="flex" id="p7">
-        <div class="gallery-item-seven gallery__grid--five gallery-panel" builder-data-element="div">
+        <ul class="gallery-item-seven gallery__grid--five gallery-panel" builder-data-element="div">
           {galleryfavourites7Entries.map((item) => (
             <>
               {(item.people.includes('meeda')) && (
@@ -145,10 +145,10 @@ let galleryfavourites11Entries: Record<string, any>[] = [...(await galleryFavour
               )}
             </>
           ))}
-        </div>
+        </ul>
       </div>
       <div class="panel" builder-data-element="flex" id="p8">
-        <div class="gallery-item-eight gallery__grid--five gallery-panel" builder-data-element="div">
+        <ul class="gallery-item-eight gallery__grid--five gallery-panel" builder-data-element="div">
           {galleryfavourites8Entries.map((item) => (
             <>
               {(item.people.includes('odessa')) && (
@@ -162,10 +162,10 @@ let galleryfavourites11Entries: Record<string, any>[] = [...(await galleryFavour
               )}
             </>
           ))}
-        </div>
+        </ul>
       </div>
       <div class="panel" builder-data-element="flex" id="p9">
-        <div class="gallery-item-nine gallery__grid--five gallery-panel" builder-data-element="div">
+        <ul class="gallery-item-nine gallery__grid--five gallery-panel" builder-data-element="div">
           {galleryfavourites9Entries.map((item) => (
             <>
               {(item.people.includes('scenery')) && (
@@ -179,10 +179,10 @@ let galleryfavourites11Entries: Record<string, any>[] = [...(await galleryFavour
               )}
             </>
           ))}
-        </div>
+        </ul>
       </div>
       <div class="panel" builder-data-element="flex" id="p10">
-        <div class="gallery-item-ten gallery__grid--five gallery-panel" builder-data-element="div">
+        <ul class="gallery-item-ten gallery__grid--five gallery-panel" builder-data-element="div">
           {galleryfavourites10Entries.map((item) => (
             <>
               {(item.people.includes('theodore')) && (
@@ -196,10 +196,10 @@ let galleryfavourites11Entries: Record<string, any>[] = [...(await galleryFavour
               )}
             </>
           ))}
-        </div>
+        </ul>
       </div>
       <div class="panel" builder-data-element="flex" id="p11">
-        <div class="gallery-item-eleven gallery__grid--five gallery-panel" builder-data-element="div">
+        <ul class="gallery-item-eleven gallery__grid--five gallery-panel" builder-data-element="div">
           {galleryfavourites11Entries.map((item) => (
             <>
               {(item.people.includes('william')) && (
@@ -213,7 +213,7 @@ let galleryfavourites11Entries: Record<string, any>[] = [...(await galleryFavour
               )}
             </>
           ))}
-        </div>
+        </ul>
       </div>
     </Filter>
   </section>

@@ -42,7 +42,7 @@ let smithsphotos003Entries: Record<string, any>[] = [...(await smithsPhotos003()
   <section class="filter-section" builder-data-element="section">
     <div builder-data-element="container"></div>
     <Filter>
-      <div class="gallery-item-one gallery__grid--five gallery-panel" builder-data-element="div">
+      <ul class="gallery-item-one gallery__grid--five gallery-panel" builder-data-element="div">
         {smithsphotos003Entries.map((item) => (
           <li class="gallery-item__wrapper" builder-data-element="div">
             <figure class="gallery-item" builder-data-element="figure" data-videolink={item.videoLink} data-ytubelink={item.ytLink}>
@@ -50,7 +50,7 @@ let smithsphotos003Entries: Record<string, any>[] = [...(await smithsPhotos003()
             </figure>
           </li>
         ))}
-      </div>
+      </ul>
     </Filter>
   </section>
   <Fragment slot="body-end">

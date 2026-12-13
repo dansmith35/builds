@@ -3862,7 +3862,7 @@
               "children": [
                 {
                   "id": "div-mxf8f8tq-11302",
-                  "tag": "div",
+                  "tag": "ul",
                   "attrs": {
                     "builder-data-element": "div"
                   },
@@ -5250,7 +5250,7 @@
               "children": [
                 {
                   "id": "div-mxj3hfjp-37124",
-                  "tag": "div",
+                  "tag": "ul",
                   "attrs": {
                     "builder-data-element": "div"
                   },
@@ -5564,7 +5564,7 @@
               "children": [
                 {
                   "id": "div-mxhugfjh-29",
-                  "tag": "div",
+                  "tag": "ul",
                   "attrs": {
                     "builder-data-element": "div"
                   },
@@ -5887,7 +5887,7 @@
               "children": [
                 {
                   "id": "div-mxhugfjh-29",
-                  "tag": "div",
+                  "tag": "ul",
                   "attrs": {
                     "builder-data-element": "div"
                   },
@@ -6202,7 +6202,7 @@
               "children": [
                 {
                   "id": "div-mxhugfjh-29",
-                  "tag": "div",
+                  "tag": "ul",
                   "attrs": {
                     "builder-data-element": "div"
                   },
@@ -6358,7 +6358,7 @@
                   "children": [
                     {
                       "id": "div-mxf108zw-4816",
-                      "tag": "div",
+                      "tag": "ul",
                       "attrs": {
                         "builder-data-element": "div"
                       },
@@ -6448,7 +6448,7 @@
                   "children": [
                     {
                       "id": "div-mxf108zw-4832",
-                      "tag": "div",
+                      "tag": "ul",
                       "attrs": {
                         "builder-data-element": "div"
                       },
@@ -6550,7 +6550,7 @@
                   "children": [
                     {
                       "id": "div-mxf108zw-4849",
-                      "tag": "div",
+                      "tag": "ul",
                       "attrs": {
                         "builder-data-element": "div"
                       },
@@ -6652,7 +6652,7 @@
                   "children": [
                     {
                       "id": "div-mxf108zw-4866",
-                      "tag": "div",
+                      "tag": "ul",
                       "attrs": {
                         "builder-data-element": "div"
                       },
@@ -6754,7 +6754,7 @@
                   "children": [
                     {
                       "id": "div-mxf108zw-4883",
-                      "tag": "div",
+                      "tag": "ul",
                       "attrs": {
                         "builder-data-element": "div"
                       },
@@ -6856,7 +6856,7 @@
                   "children": [
                     {
                       "id": "div-mxf108zx-4900",
-                      "tag": "div",
+                      "tag": "ul",
                       "attrs": {
                         "builder-data-element": "div"
                       },
@@ -6958,7 +6958,7 @@
                   "children": [
                     {
                       "id": "div-mxf108zx-4917",
-                      "tag": "div",
+                      "tag": "ul",
                       "attrs": {
                         "builder-data-element": "div"
                       },
@@ -7060,7 +7060,7 @@
                   "children": [
                     {
                       "id": "div-mxf108zx-4934",
-                      "tag": "div",
+                      "tag": "ul",
                       "attrs": {
                         "builder-data-element": "div"
                       },
@@ -7162,7 +7162,7 @@
                   "children": [
                     {
                       "id": "div-mxf108zx-4951",
-                      "tag": "div",
+                      "tag": "ul",
                       "attrs": {
                         "builder-data-element": "div"
                       },
@@ -7264,7 +7264,7 @@
                   "children": [
                     {
                       "id": "div-mxf108zx-4968",
-                      "tag": "div",
+                      "tag": "ul",
                       "attrs": {
                         "builder-data-element": "div"
                       },
@@ -7366,7 +7366,7 @@
                   "children": [
                     {
                       "id": "div-mxf108zx-4985",
-                      "tag": "div",
+                      "tag": "ul",
                       "attrs": {
                         "builder-data-element": "div"
                       },
@@ -7693,7 +7693,7 @@
               "children": [
                 {
                   "id": "div-mxhugfjh-29",
-                  "tag": "div",
+                  "tag": "ul",
                   "attrs": {
                     "builder-data-element": "div"
                   },
@@ -8003,7 +8003,7 @@
               "children": [
                 {
                   "id": "div-mxhugfjh-29",
-                  "tag": "div",
+                  "tag": "ul",
                   "attrs": {
                     "builder-data-element": "div"
                   },
@@ -8314,7 +8314,7 @@
               "children": [
                 {
                   "id": "div-mxhugfjh-29",
-                  "tag": "div",
+                  "tag": "ul",
                   "attrs": {
                     "builder-data-element": "div"
                   },
@@ -8625,7 +8625,7 @@
               "children": [
                 {
                   "id": "div-mxhugfjh-29",
-                  "tag": "div",
+                  "tag": "ul",
                   "attrs": {
                     "builder-data-element": "div"
                   },
@@ -8941,7 +8941,7 @@
               "children": [
                 {
                   "id": "div-mxhugfjh-29",
-                  "tag": "div",
+                  "tag": "ul",
                   "attrs": {
                     "builder-data-element": "div"
                   },
@@ -9798,21 +9798,21 @@
       "title": "Beat the Heat",
       "root": [
         {
-          "id": "section-mxf2x0ub-9914",
+          "id": "section-mxlzxm2v-10666",
           "tag": "section",
           "attrs": {
             "builder-data-element": "section"
           },
           "children": [
             {
-              "id": "div-mxf2x0ub-9915",
+              "id": "div-mxlzxm2v-10667",
               "tag": "div",
               "attrs": {
                 "builder-data-element": "container"
               },
               "children": [
                 {
-                  "id": "h1-mxf2x0ub-9916",
+                  "id": "h1-mxlzxm2v-10668",
                   "tag": "h1",
                   "attrs": {
                     "builder-data-element": "heading"
@@ -9825,35 +9825,35 @@
                   "name": "Upper Title"
                 },
                 {
-                  "id": "div-mxf2x0ub-9917",
+                  "id": "div-mxlzxm2v-10669",
                   "tag": "div",
                   "attrs": {
                     "builder-data-element": "flex"
                   },
                   "children": [
                     {
-                      "id": "div-mxf2x0ub-9918",
+                      "id": "div-mxlzxm2v-10670",
                       "tag": "div",
                       "attrs": {
                         "builder-data-element": "div"
                       },
                       "children": [
                         {
-                          "id": "div-mxf2x0ub-9919",
+                          "id": "div-mxlzxm2v-10671",
                           "tag": "div",
                           "attrs": {
                             "builder-data-element": "flex"
                           },
                           "children": [
                             {
-                              "id": "div-mxf2x0ub-9920",
+                              "id": "div-mxlzxm2v-10672",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "svg-mxf2x0ub-9921",
+                                  "id": "svg-mxlzxm2v-10673",
                                   "tag": "svg",
                                   "attrs": {
                                     "builder-data-element": "svg",
@@ -9869,7 +9869,7 @@
                                   ]
                                 },
                                 {
-                                  "id": "p-mxf2x0ub-9922",
+                                  "id": "p-mxlzxm2v-10674",
                                   "tag": "p",
                                   "attrs": {
                                     "builder-data-element": "text"
@@ -9894,28 +9894,28 @@
                       ]
                     },
                     {
-                      "id": "div-mxf2x0ub-9923",
+                      "id": "div-mxlzxm2v-10675",
                       "tag": "div",
                       "attrs": {
                         "builder-data-element": "div"
                       },
                       "children": [
                         {
-                          "id": "div-mxf2x0ub-9924",
+                          "id": "div-mxlzxm2v-10676",
                           "tag": "div",
                           "attrs": {
                             "builder-data-element": "flex"
                           },
                           "children": [
                             {
-                              "id": "div-mxf2x0ub-9925",
+                              "id": "div-mxlzxm2v-10677",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "svg-mxf2x0ub-9926",
+                                  "id": "svg-mxlzxm2v-10678",
                                   "tag": "svg",
                                   "attrs": {
                                     "builder-data-element": "svg",
@@ -9945,28 +9945,28 @@
                       ]
                     },
                     {
-                      "id": "div-mxf2x0ub-9927",
+                      "id": "div-mxlzxm2v-10679",
                       "tag": "div",
                       "attrs": {
                         "builder-data-element": "div"
                       },
                       "children": [
                         {
-                          "id": "div-mxf2x0ub-9928",
+                          "id": "div-mxlzxm2v-10680",
                           "tag": "div",
                           "attrs": {
                             "builder-data-element": "flex"
                           },
                           "children": [
                             {
-                              "id": "div-mxf2x0ub-9929",
+                              "id": "div-mxlzxm2v-10681",
                               "tag": "div",
                               "attrs": {
                                 "builder-data-element": "flex"
                               },
                               "children": [
                                 {
-                                  "id": "svg-mxf2x0ub-9930",
+                                  "id": "svg-mxlzxm2v-10682",
                                   "tag": "svg",
                                   "attrs": {
                                     "builder-data-element": "svg",
@@ -9979,12 +9979,12 @@
                                   ]
                                 },
                                 {
-                                  "id": "span-mxf2x0ub-9931",
+                                  "id": "span-mxlzxm2v-10683",
                                   "tag": "span",
                                   "attrs": {
                                     "builder-data-element": "text"
                                   },
-                                  "text": "Cora, Odessa",
+                                  "text": "Cora, Judy, Odessa",
                                   "classes": [
                                     "people__item"
                                   ]
@@ -10014,7 +10014,7 @@
                   ]
                 },
                 {
-                  "id": "p-mxf2x0ub-9932",
+                  "id": "p-mxlzxm2v-10684",
                   "tag": "p",
                   "attrs": {
                     "builder-data-element": "text"
@@ -10027,26 +10027,26 @@
                   ]
                 },
                 {
-                  "id": "div-mxf2x0ub-9933",
+                  "id": "div-mxlzxm2v-10685",
                   "tag": "div",
                   "component": "cmp-mx8yncic-1",
                   "children": [
                     {
-                      "id": "loop-mxf2x0ub-9934",
+                      "id": "loop-mxlzxm2v-10686",
                       "tag": "loop",
                       "attrs": {
                         "builder-data-element": "loop"
                       },
                       "children": [
                         {
-                          "id": "condition-mxf2x0ub-9935",
+                          "id": "condition-mxlzxm2v-10687",
                           "tag": "condition",
                           "attrs": {
                             "builder-data-element": "condition"
                           },
                           "children": [
                             {
-                              "id": "div-mxf2x0ub-9936",
+                              "id": "div-mxlzxm2v-10688",
                               "tag": "div",
                               "component": "cmp-mx8zz775-2",
                               "props": {
@@ -10081,7 +10081,7 @@
                   "attrs": {}
                 },
                 {
-                  "id": "p-mxf2x0ub-9937",
+                  "id": "p-mxlzxm2v-10689",
                   "tag": "p",
                   "attrs": {
                     "builder-data-element": "text"
@@ -10093,26 +10093,26 @@
                   ]
                 },
                 {
-                  "id": "div-mxf2x0ub-9938",
+                  "id": "div-mxlzxm2v-10690",
                   "tag": "div",
                   "component": "cmp-mx8yncic-1",
                   "children": [
                     {
-                      "id": "loop-mxf2x0ub-9939",
+                      "id": "loop-mxlzxm2v-10691",
                       "tag": "loop",
                       "attrs": {
                         "builder-data-element": "loop"
                       },
                       "children": [
                         {
-                          "id": "condition-mxf2x0ub-9940",
+                          "id": "condition-mxlzxm2v-10692",
                           "tag": "condition",
                           "attrs": {
                             "builder-data-element": "condition"
                           },
                           "children": [
                             {
-                              "id": "div-mxf2x0ub-9941",
+                              "id": "div-mxlzxm2v-10693",
                               "tag": "div",
                               "component": "cmp-mx8zz775-2",
                               "props": {
@@ -10147,7 +10147,7 @@
                   "attrs": {}
                 },
                 {
-                  "id": "cmp-mxkjlole-9168",
+                  "id": "div-mxlzxm2v-10694",
                   "tag": "div",
                   "component": "cmp-mxkjlole-1"
                 }
@@ -10254,7 +10254,7 @@
                                   "attrs": {
                                     "builder-data-element": "text"
                                   },
-                                  "text": "December 28, 2023\n"
+                                  "text": "December 28, 2023"
                                 }
                               ],
                               "classes": [
@@ -10634,7 +10634,7 @@
                                   "attrs": {
                                     "builder-data-element": "text"
                                   },
-                                  "text": "December 28, 2023\n"
+                                  "text": "December 28, 2023"
                                 }
                               ],
                               "classes": [
@@ -11525,7 +11525,7 @@
                                   "attrs": {
                                     "builder-data-element": "text"
                                   },
-                                  "text": "May 09, 2024\n"
+                                  "text": "May 09, 2024"
                                 }
                               ],
                               "classes": [
@@ -11839,7 +11839,7 @@
                                   "attrs": {
                                     "builder-data-element": "text"
                                   },
-                                  "text": "April 30, 2024\n"
+                                  "text": "April 30, 2024"
                                 }
                               ],
                               "classes": [
@@ -12874,7 +12874,7 @@
                                   "attrs": {
                                     "builder-data-element": "text"
                                   },
-                                  "text": "June 2, 2023\n"
+                                  "text": "June 2, 2023"
                                 }
                               ],
                               "classes": [
@@ -13309,7 +13309,7 @@
               "children": [
                 {
                   "id": "div-mxhugfjh-29",
-                  "tag": "div",
+                  "tag": "ul",
                   "attrs": {
                     "builder-data-element": "div"
                   },
@@ -13602,7 +13602,7 @@
               "children": [
                 {
                   "id": "div-mxhugfjh-29",
-                  "tag": "div",
+                  "tag": "ul",
                   "attrs": {
                     "builder-data-element": "div"
                   },
@@ -13896,7 +13896,7 @@
               "children": [
                 {
                   "id": "div-mxhugfjh-29",
-                  "tag": "div",
+                  "tag": "ul",
                   "attrs": {
                     "builder-data-element": "div"
                   },
@@ -14190,7 +14190,7 @@
               "children": [
                 {
                   "id": "div-mxhugfjh-29",
-                  "tag": "div",
+                  "tag": "ul",
                   "attrs": {
                     "builder-data-element": "div"
                   },
@@ -14322,31 +14322,31 @@
     "src/data/sources/theodore-s-college-graduation.js": "27a90e8a93768ca4",
     "src/layouts/Base.astro": "ea6ff9df03601b04",
     "src/layouts/NotFound.astro": "b5da293840b4c942",
-    "src/pages/cemeteries.astro": "f403e8d8a9f8a986",
+    "src/pages/cemeteries.astro": "3c939b66911b3f1a",
     "src/pages/coras/coras-flipbook.astro": "0852a5e88938d13b",
-    "src/pages/coras/coras-photos.astro": "5096395865877d99",
-    "src/pages/coras/coras-photos002.astro": "20d9de4babf98730",
-    "src/pages/coras/coras-photos003.astro": "31578aeb95a91aa4",
-    "src/pages/coras/coras-photos004.astro": "e8c323f3816ef42d",
-    "src/pages/gallery.astro": "52b9de58873eb9fc",
-    "src/pages/gibbs/gibbs-photos.astro": "a0ddc1c7cb799a25",
-    "src/pages/gibbs/gibbs-photos002.astro": "3b14593cb42025f2",
-    "src/pages/gibbs/gibbs-photos003.astro": "54e2cf45e29d4aa3",
-    "src/pages/gibbs/gibbs-photos004.astro": "31cca5831b4b42d1",
-    "src/pages/gibbs/gibbs-photos005.astro": "8d1afc7db67d8234",
+    "src/pages/coras/coras-photos.astro": "b58788a886331003",
+    "src/pages/coras/coras-photos002.astro": "728a783647d7e4fa",
+    "src/pages/coras/coras-photos003.astro": "be231b9e9cc388e6",
+    "src/pages/coras/coras-photos004.astro": "080e8401b225c616",
+    "src/pages/gallery.astro": "e63ef06d32135f03",
+    "src/pages/gibbs/gibbs-photos.astro": "206ec13ebcd40fb6",
+    "src/pages/gibbs/gibbs-photos002.astro": "cf8312d8947f26ba",
+    "src/pages/gibbs/gibbs-photos003.astro": "992bb0f7af0c7911",
+    "src/pages/gibbs/gibbs-photos004.astro": "ae39f75125455555",
+    "src/pages/gibbs/gibbs-photos005.astro": "0f8e7d7363f64b01",
     "src/pages/index.astro": "e1e8da7a6e4fbcba",
-    "src/pages/news/beat-the-heat.astro": "9bb50eb8d45d0fed",
-    "src/pages/news/christmas-gather.astro": "bcdd7d8ab7c26cb5",
-    "src/pages/news/christmas-hike-plus.astro": "40d8ac2198cdd2e3",
+    "src/pages/news/beat-the-heat.astro": "6f8f60b793ae4897",
+    "src/pages/news/christmas-gather.astro": "d44de559f2952b6c",
+    "src/pages/news/christmas-hike-plus.astro": "c94ddb08a114793c",
     "src/pages/news/family-get-together.astro": "a408bff7fc6a4e88",
-    "src/pages/news/may-walk-in-arrowhead-park.astro": "4654ee26efc725ae",
-    "src/pages/news/prince-edward-island.astro": "101b1c519cf3ff44",
+    "src/pages/news/may-walk-in-arrowhead-park.astro": "1ae73ec250516d47",
+    "src/pages/news/prince-edward-island.astro": "2accb887e1792df0",
     "src/pages/news/quebec-2026.astro": "af5bd37bdf4ceb04",
-    "src/pages/news/theodores-college-graduation.astro": "f4f573f327c9d0e6",
-    "src/pages/smiths/smiths-photos.astro": "f8d3103e6993dfc6",
-    "src/pages/smiths/smiths-photos002.astro": "2892aa69b8b63966",
-    "src/pages/smiths/smiths-photos003.astro": "95f6c29ea1c2f8a6",
-    "src/pages/smiths/smiths-photos004.astro": "b03cadb6d641c45c",
+    "src/pages/news/theodores-college-graduation.astro": "0d794d116929acad",
+    "src/pages/smiths/smiths-photos.astro": "e7c6f6796759c9ab",
+    "src/pages/smiths/smiths-photos002.astro": "b8a18eb65077e9e4",
+    "src/pages/smiths/smiths-photos003.astro": "668c1ea6eb588510",
+    "src/pages/smiths/smiths-photos004.astro": "7f8d16fcccd205a2",
     "src/snippets/snip-mxf6xw0n-1.html": "34efae3e4bf328ce",
     "src/snippets/snip-mxf79hol-2.html": "1af2247d6885b22c",
     "src/styles/generated/framework.css": "b25c8adebcce81f8",

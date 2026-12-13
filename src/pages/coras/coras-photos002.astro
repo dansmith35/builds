@@ -45,7 +45,7 @@ let corasphotos002Entries: Record<string, any>[] = [...(await corasPhotos002())]
   <section class="filter-section" builder-data-element="section">
     <div builder-data-element="container"></div>
     <Filter>
-      <div class="gallery-item-one gallery__grid--five gallery-panel" builder-data-element="div">
+      <ul class="gallery-item-one gallery__grid--five gallery-panel" builder-data-element="div">
         {corasphotos002Entries.map((item) => (
           <li class="gallery-item__wrapper" builder-data-element="div">
             <figure class="gallery-item" builder-data-element="figure" data-videolink={item.videoLink} data-ytubelink={item.ytLink}>
@@ -53,7 +53,7 @@ let corasphotos002Entries: Record<string, any>[] = [...(await corasPhotos002())]
             </figure>
           </li>
         ))}
-      </div>
+      </ul>
     </Filter>
   </section>
   <Fragment slot="body-end">
