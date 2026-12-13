@@ -31,10 +31,10 @@
     & .lightbox-description {
       position: absolute;
       left: 50%;
-      bottom: 1.5rem;
+      bottom: .5rem;
       transform: translateX(-50%);
       max-width: 90%;
-      padding: 0.75rem 1.25rem;
+      padding: 0.25rem 1.25rem;
       background: rgba(0, 0, 0, 0.75);
       color: #fff;
       border-radius: calc(var(--radius) * 2);
@@ -117,21 +117,29 @@
     & .lightbox-media-wrapper {
       position: relative;
       max-width: 90vw;
-      max-height: calc(90% - 7em);
+      max-height: 90vh;
+      @media (width <= 900px) {
+        max-height: 60vh;
+      }
       display: flex;
     }
     & .lightbox-media-wrapper iframe {
       width: 900px !important;
-      height: calc(90vh - 7em)!important;
       max-width: 90vw;
-      max-height: calc(90vh - 7em);
+      max-height: 90vh;
+      @media (width <= 900px) {
+        max-height: 60vh;
+      }
       display: flex;
     }
     & .lightbox-content, & .lightbox-video, & .lightbox-youtube {
       display: block;
       max-width: 100%;
-      max-height: 80%;
+      max-height: 80vh;
       object-fit: contain;
+      @media (width <= 900px) {
+        max-height: 60vh;
+      }
     }
     & .lightbox-video {
       display: none;

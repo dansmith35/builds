@@ -538,7 +538,7 @@
         },
         {
           "selector": ".panel",
-          "css": "display: none;\npadding: 0px;\nbackground: transparent;\nborder-radius: 4px;"
+          "css": "display: none;\npadding: 0px;\nbackground: transparent;\nborder-radius: 4px;\n& ul {\n  margin-block-start: 0;\n  margin-block-end: 0;\n  padding-inline-start: 0;\n  unicode-bidi: isolate;\n}"
         },
         {
           "selector": ".active",
@@ -546,7 +546,7 @@
         },
         {
           "selector": ".gallery__grid--five",
-          "css": "  display: grid;\n  gap: 10px;\n\n  @media (width >= 380px) {\n    grid-template-columns: repeat(2, 1fr);\n  }\n\n  @media (width >= 500px) {\n    grid-template-columns: repeat(3, 1fr);\n  }\n\n  @media (width >= 768px) {\n    grid-template-columns: repeat(4, 1fr);\n  }\n\n  @media (width >= 992px) {\n    grid-template-columns: repeat(5, 1fr);\n  }"
+          "css": "display: grid;\ngap: 10px;\n@media (width >= 380px) {\n  grid-template-columns: repeat(2, 1fr);\n}\n@media (width >= 500px) {\n  grid-template-columns: repeat(3, 1fr);\n}\n@media (width >= 768px) {\n  grid-template-columns: repeat(4, 1fr);\n}\n@media (width >= 992px) {\n  grid-template-columns: repeat(5, 1fr);\n}"
         },
         {
           "selector": ".gallery-panel",
@@ -1576,7 +1576,7 @@
           "rules": [
             {
               "selector": ".lightbox",
-              "css": "display: none;\nposition: fixed;\ntop: 0;\nleft: 0;\nwidth: 100%;\nheight: 100%;\nbackground-color: rgba(0, 0, 0, 0.8);\njustify-content: center;\nalign-items: center;\nz-index: 1000;\n& .lightbox-description {\n  position: absolute;\n  left: 50%;\n  bottom: 1.5rem;\n  transform: translateX(-50%);\n  max-width: 90%;\n  padding: 0.75rem 1.25rem;\n  background: rgba(0, 0, 0, 0.75);\n  color: #fff;\n  border-radius: calc(var(--radius) * 2);\n  font-size: clamp(0.8rem, 0.306vw + 0.739rem, 1rem);\n  line-height: 1.4;\n  text-align: center;\n  opacity: 0;\n  transition: opacity 0.3s ease;\n}\n& button {\n  background-color: transparent;\n}\n&.active .lightbox-description {\n  opacity: 1;\n}\n&.active {\n  display: flex;\n}\n.lightbox-content {\n  max-width: 90%;\n  max-height: calc(90% - 7em);\n  object-fit: contain;\n}\n.close, .nav {\n  color: white;\n  cursor: pointer;\n  user-select: none;\n  padding: 10px;\n  &:focus {\n    outline: 2px solid #fff;\n    outline-offset: 2px;\n  }\n}\n.close {\n  position: absolute;\n  top: 20px;\n  right: 30px;\n  font-size: 3.5rem;\n}\n.nav {\n  position: absolute;\n  top: 50%;\n  transform: translateY(-50%);\n  /* Pijltjes implementatie */\n  /*font-size: 0;  Verberg originele tekst */\n  &::before {\n    font-size: 3rem;\n    font-weight: bold;\n  }\n  &.prev {\n    left: 20px;\n    &::before {\n      content: '‹';\n    }\n  }\n  &.next {\n    right: 20px;\n    &::before {\n      content: '›';\n    }\n  }\n  /* Mobiel aanpassingen */\n  @media (max-width: 768px) {\n    &::before {\n      font-size: 2rem;\n    }\n    padding: 8px;\n  }\n}\n& .sr-only {\n  position: absolute;\n  width: 1px;\n  height: 1px;\n  padding: 0;\n  margin: -1px;\n  overflow: hidden;\n  clip: rect(0, 0, 0, 0);\n  border: 0;\n}\n& .lightbox-media-wrapper {\n  position: relative;\n  max-width: 90vw;\n  max-height: calc(90% - 7em);\n  display: flex;\n}\n& .lightbox-media-wrapper iframe {\n  width: 900px !important;\n  height: calc(90vh - 7em)!important;\n  max-width: 90vw;\n  max-height: calc(90vh - 7em);\n  display: flex;\n}\n& .lightbox-content, & .lightbox-video, & .lightbox-youtube {\n  display: block;\n  max-width: 100%;\n  max-height: 80%;\n  object-fit: contain;\n}\n& .lightbox-video {\n  display: none;\n}\n/* hidden by default */"
+              "css": "display: none;\nposition: fixed;\ntop: 0;\nleft: 0;\nwidth: 100%;\nheight: 100%;\nbackground-color: rgba(0, 0, 0, 0.8);\njustify-content: center;\nalign-items: center;\nz-index: 1000;\n& .lightbox-description {\n  position: absolute;\n  left: 50%;\n  bottom: .5rem;\n  transform: translateX(-50%);\n  max-width: 90%;\n  padding: 0.25rem 1.25rem;\n  background: rgba(0, 0, 0, 0.75);\n  color: #fff;\n  border-radius: calc(var(--radius) * 2);\n  font-size: clamp(0.8rem, 0.306vw + 0.739rem, 1rem);\n  line-height: 1.4;\n  text-align: center;\n  opacity: 0;\n  transition: opacity 0.3s ease;\n}\n& button {\n  background-color: transparent;\n}\n&.active .lightbox-description {\n  opacity: 1;\n}\n&.active {\n  display: flex;\n}\n.lightbox-content {\n  max-width: 90%;\n  max-height: calc(90% - 7em);\n  object-fit: contain;\n}\n.close, .nav {\n  color: white;\n  cursor: pointer;\n  user-select: none;\n  padding: 10px;\n  &:focus {\n    outline: 2px solid #fff;\n    outline-offset: 2px;\n  }\n}\n.close {\n  position: absolute;\n  top: 20px;\n  right: 30px;\n  font-size: 3.5rem;\n}\n.nav {\n  position: absolute;\n  top: 50%;\n  transform: translateY(-50%);\n  /* Pijltjes implementatie */\n  /*font-size: 0;  Verberg originele tekst */\n  &::before {\n    font-size: 3rem;\n    font-weight: bold;\n  }\n  &.prev {\n    left: 20px;\n    &::before {\n      content: '‹';\n    }\n  }\n  &.next {\n    right: 20px;\n    &::before {\n      content: '›';\n    }\n  }\n  /* Mobiel aanpassingen */\n  @media (max-width: 768px) {\n    &::before {\n      font-size: 2rem;\n    }\n    padding: 8px;\n  }\n}\n& .sr-only {\n  position: absolute;\n  width: 1px;\n  height: 1px;\n  padding: 0;\n  margin: -1px;\n  overflow: hidden;\n  clip: rect(0, 0, 0, 0);\n  border: 0;\n}\n& .lightbox-media-wrapper {\n  position: relative;\n  max-width: 90vw;\n  max-height: 90vh;\n  @media (width <= 900px) {\n    max-height: 60vh;\n  }\n  display: flex;\n}\n& .lightbox-media-wrapper iframe {\n  width: 900px !important;\n  max-width: 90vw;\n  max-height: 90vh;\n  @media (width <= 900px) {\n    max-height: 60vh;\n  }\n  display: flex;\n}\n& .lightbox-content, & .lightbox-video, & .lightbox-youtube {\n  display: block;\n  max-width: 100%;\n  max-height: 80vh;\n  object-fit: contain;\n  @media (width <= 900px) {\n    max-height: 60vh;\n  }\n}\n& .lightbox-video {\n  display: none;\n}\n/* hidden by default */"
             },
             {
               "selector": ".lightbox-close",
@@ -2181,7 +2181,7 @@
             },
             {
               "selector": ".stacked-header__list",
-              "css": "@media (max-width: 900px) {\n  color: black;\n  & a:hover {\n    color: #ea8578;\n  }\n  & a[aria-current] {\n    color: red;\n  }\n}"
+              "css": "& a[aria-current] {\n  text-decoration: underline;\n  text-underline-offset: 5px;\n}\n@media (max-width: 900px) {\n  color: black;\n  & a {\n    font-size: var(--text-l);\n  }\n  & a:hover {\n    color: #ea8578;\n  }\n  & a[aria-current] {\n    color: red;\n  }\n}"
             },
             {
               "selector": ".stacked-header__toggle",
@@ -14289,7 +14289,7 @@
     "src/components/FilterNavigation.astro": "0c1f9ff73c48df21",
     "src/components/GalleryItemSimple.astro": "5267a576f1b5fc61",
     "src/components/GalleryList.astro": "468cc0ae57ca42f6",
-    "src/components/Lightbox.astro": "88be38c30e933c4e",
+    "src/components/Lightbox.astro": "3842fb05574e5afc",
     "src/components/SchemeSwitch.astro": "03f03b46c99640aa",
     "src/components/ScrollToTop.astro": "0dd412fcf2201c7c",
     "src/components/SiterealImage.astro": "5a86e99706fa5e59",
@@ -14350,8 +14350,8 @@
     "src/snippets/snip-mxf6xw0n-1.html": "34efae3e4bf328ce",
     "src/snippets/snip-mxf79hol-2.html": "1af2247d6885b22c",
     "src/styles/generated/framework.css": "b25c8adebcce81f8",
-    "src/styles/generated/global.css": "ea10279557b15a3b",
+    "src/styles/generated/global.css": "435efc90056d42ea",
     "src/styles/generated/reset.css": "0d701446b73740b0",
-    "src/styles/generated/templates/tpl-mxer7mgu-1.css": "9b2dec4e1e61c1b6"
+    "src/styles/generated/templates/tpl-mxer7mgu-1.css": "a31c2b55d7a6be43"
   }
 }
