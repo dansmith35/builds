@@ -162,3 +162,15 @@
     color: black;
   }
 }
+
+.stacked-header__sub {
+  background-color: #333333;
+}
+
+.stacked-header__panel {
+  @media (max-width: 900px) {
+    .stacked-header__sub {
+      background-color: white;
+    }
+  }
+}
