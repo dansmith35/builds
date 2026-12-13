@@ -150,7 +150,6 @@
   flex-direction: column;
   inline-size: var(--site-page-width);
   max-inline-size: var(--site-page-max-width);
-  text-align: center;
   & ul {
     margin-block: 0;
     padding-inline-start: 0px;
@@ -276,6 +275,7 @@
 
 .page-title {
   font-size: var(--h2);
+  text-align: center;
   font-weight: var(--heading-weight);
   line-height: var(--heading-line-height);
   letter-spacing: var(--heading-letter-spacing);
@@ -406,7 +406,7 @@
 
 .page-title--news {
   padding-block-end: var(--container-spacing);
-  text-align: center;
+  text-align: start;
 }
 
 .categories__date-categories-wrapper--news {
@@ -750,4 +750,8 @@
     align-items: center;
     justify-content: center;
   }
+}
+
+.site-page-upper__title {
+  text-align: center;
 }

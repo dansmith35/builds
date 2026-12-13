@@ -482,7 +482,7 @@
         },
         {
           "selector": ".site-page-upper__container",
-          "css": "flex-direction: column;\ninline-size: var(--site-page-width);\nmax-inline-size: var(--site-page-max-width);\ntext-align: center;\n& ul {\n  margin-block: 0;\n  padding-inline-start: 0px;\n}"
+          "css": "flex-direction: column;\ninline-size: var(--site-page-width);\nmax-inline-size: var(--site-page-max-width);\n& ul {\n  margin-block: 0;\n  padding-inline-start: 0px;\n}"
         },
         {
           "selector": ".categories__calendar-svg",
@@ -534,7 +534,7 @@
         },
         {
           "selector": ".page-title",
-          "css": "font-size: var(--h2);\nfont-weight: var(--heading-weight);\nline-height: var(--heading-line-height);\nletter-spacing: var(--heading-letter-spacing);"
+          "css": "font-size: var(--h2);\ntext-align: center;\nfont-weight: var(--heading-weight);\nline-height: var(--heading-line-height);\nletter-spacing: var(--heading-letter-spacing);"
         },
         {
           "selector": ".panel",
@@ -570,7 +570,7 @@
         },
         {
           "selector": ".page-title--news",
-          "css": "padding-block-end: var(--container-spacing);\ntext-align: center;"
+          "css": "padding-block-end: var(--container-spacing);\ntext-align: start;"
         },
         {
           "selector": ".categories__date-categories-wrapper--news",
@@ -659,6 +659,10 @@
         {
           "selector": ".categories-media__wrapper",
           "css": "@media (width <= 660px) {\n  display: flex;\n  flex-wrap: wrap;\n  flex-direction: column;\n  align-items: center;\n  justify-content: center;\n}"
+        },
+        {
+          "selector": ".site-page-upper__title",
+          "css": "text-align: center;"
         }
       ]
     }
@@ -2181,7 +2185,7 @@
             },
             {
               "selector": ".stacked-header__list",
-              "css": "@media (max-width: 900px) {\n  color: black;\n}"
+              "css": "@media (max-width: 900px) {\n  color: black;\n  & a:hover {\n    color: #ea8578;\n  }\n  & a[aria-current] {\n    color: red;\n  }\n}"
             },
             {
               "selector": ".stacked-header__toggle",
@@ -14350,8 +14354,8 @@
     "src/snippets/snip-mxf6xw0n-1.html": "34efae3e4bf328ce",
     "src/snippets/snip-mxf79hol-2.html": "1af2247d6885b22c",
     "src/styles/generated/framework.css": "b25c8adebcce81f8",
-    "src/styles/generated/global.css": "5048ad3a9bd83c1f",
+    "src/styles/generated/global.css": "012b685a63b0cbd9",
     "src/styles/generated/reset.css": "0d701446b73740b0",
-    "src/styles/generated/templates/tpl-mxer7mgu-1.css": "51c571f4cef96a1a"
+    "src/styles/generated/templates/tpl-mxer7mgu-1.css": "9b2dec4e1e61c1b6"
   }
 }

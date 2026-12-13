@@ -154,6 +154,12 @@
 .stacked-header__list {
   @media (max-width: 900px) {
     color: black;
+    & a:hover {
+      color: #ea8578;
+    }
+    & a[aria-current] {
+      color: red;
+    }
   }
 }
 
