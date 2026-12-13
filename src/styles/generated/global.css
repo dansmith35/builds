@@ -9,19 +9,15 @@
   padding-inline-start: 20px;
   padding-inline-end: 20px;
   gap: 0px;
+  /* Begin Clickable Parent - Ensure this is placed on the clickable parent element. */
+  position: relative;
+  /* End Clickable Parent */
   & a:link, & a:visited {
     color: var(--site-global-links);
   }
   a:hover {
     color: var(--site-global-hover-links);
   }
-  @media (width >= 481px) {
-    grid-template-columns: var(--grid-1-3);
-    gap: calc(var(--grid-gap) / 2);
-    flex-grow: 1;
-  }
-  /* Begin Clickable Parent - Ensure this is placed on the clickable parent element. */
-  position: relative;
   /* Configure your selector if you have more than one link */
   a::after {
     content: '';
@@ -29,7 +25,11 @@
     inset: 0;
     z-index: 10;
   }
-  /* End Clickable Parent */
+  @media (width >= 660px) {
+    grid-template-columns: var(--grid-1-3);
+    gap: 15px;
+    flex-grow: 1;
+  }
 }
 
 .categories__card--newest {
@@ -248,18 +248,18 @@
 }
 
 .gallery__grid--oldies {
-  align-items: initial;
+   align-items: initial;
   gap: 10px;
   display: grid;
-  @media (width >= 420px) {
+  @media (width >= 600px) {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
   }
-  @media (width >= 500px) {
+  @media (width >= 890px) {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
   }
-  @media (width >= 768px) {
+  @media (width >= 1208px) {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
   }

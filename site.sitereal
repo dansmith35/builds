@@ -391,7 +391,7 @@
       "name": "grid-1-3",
       "slug": "grid-1-3",
       "type": "color",
-      "value": "minmax(0, 1fr) minmax(0, 3fr);"
+      "value": "1fr 3fr;"
     },
     {
       "id": "var-mxesq39g-2",
@@ -443,7 +443,7 @@
       "rules": [
         {
           "selector": ".categories__card",
-          "css": "will-change: transform;\nmax-inline-size: 95%;\ndisplay: grid;\npadding-block-end: 50px;\npadding-inline-start: 20px;\npadding-inline-end: 20px;\ngap: 0px;\n& a:link, & a:visited {\n  color: var(--site-global-links);\n}\na:hover {\n  color: var(--site-global-hover-links);\n}\n@media (width >= 481px) {\n  grid-template-columns: var(--grid-1-3);\n  gap: calc(var(--grid-gap) / 2);\n  flex-grow: 1;\n}\n/* Begin Clickable Parent - Ensure this is placed on the clickable parent element. */\nposition: relative;\n/* Configure your selector if you have more than one link */\na::after {\n  content: '';\n  position: absolute;\n  inset: 0;\n  z-index: 10;\n}\n/* End Clickable Parent */"
+          "css": "will-change: transform;\nmax-inline-size: 95%;\ndisplay: grid;\npadding-block-end: 50px;\npadding-inline-start: 20px;\npadding-inline-end: 20px;\ngap: 0px;\n/* Begin Clickable Parent - Ensure this is placed on the clickable parent element. */\nposition: relative;\n/* End Clickable Parent */\n& a:link, & a:visited {\n  color: var(--site-global-links);\n}\na:hover {\n  color: var(--site-global-hover-links);\n}\n/* Configure your selector if you have more than one link */\na::after {\n  content: '';\n  position: absolute;\n  inset: 0;\n  z-index: 10;\n}\n@media (width >= 660px) {\n  grid-template-columns: var(--grid-1-3);\n  gap: 15px;\n  flex-grow: 1;\n}"
         },
         {
           "selector": ".categories__card--newest",
@@ -519,7 +519,7 @@
         },
         {
           "selector": ".gallery__grid--oldies",
-          "css": "align-items: initial;\ngap: 10px;\ndisplay: grid;\n@media (width >= 420px) {\n  display: grid;\n  grid-template-columns: repeat(2, 1fr);\n}\n@media (width >= 500px) {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n}\n@media (width >= 768px) {\n  display: grid;\n  grid-template-columns: repeat(4, 1fr);\n}"
+          "css": " align-items: initial;\ngap: 10px;\ndisplay: grid;\n@media (width >= 600px) {\n  display: grid;\n  grid-template-columns: repeat(2, 1fr);\n}\n@media (width >= 890px) {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n}\n@media (width >= 1208px) {\n  display: grid;\n  grid-template-columns: repeat(4, 1fr);\n}"
         },
         {
           "selector": ".gallery-oldies__title",
@@ -14343,8 +14343,8 @@
     "src/pages/smiths/smiths-photos004.astro": "b03cadb6d641c45c",
     "src/snippets/snip-mxf6xw0n-1.html": "34efae3e4bf328ce",
     "src/snippets/snip-mxf79hol-2.html": "1af2247d6885b22c",
-    "src/styles/generated/framework.css": "af166c848ab7db89",
-    "src/styles/generated/global.css": "a141a22ec5497aff",
+    "src/styles/generated/framework.css": "b25c8adebcce81f8",
+    "src/styles/generated/global.css": "f27bb6ee27ab5942",
     "src/styles/generated/reset.css": "0d701446b73740b0",
     "src/styles/generated/templates/tpl-mxer7mgu-1.css": "51c571f4cef96a1a"
   }
