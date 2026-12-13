@@ -741,3 +741,13 @@
     }
   }
 }
+
+.categories-media__wrapper {
+  @media (width <= 660px) {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+}
