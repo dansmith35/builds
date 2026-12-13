@@ -467,7 +467,7 @@
   justify-content: center;
   max-inline-size: 98%;
   inline-size: 400px;
-  block-size: 60px;
+  block-size: 50px;
   max-block-size: 60px;
   & a:link, & a:visited {
     color: #ffffff;
