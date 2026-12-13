@@ -12769,6 +12769,11 @@
                     "maxWidth": "700px"
                   },
                   "attrs": {}
+                },
+                {
+                  "id": "cmp-mxm6gj5k-16576",
+                  "tag": "div",
+                  "component": "cmp-mxkjlole-1"
                 }
               ],
               "classes": [
@@ -14340,7 +14345,7 @@
     "src/pages/news/family-get-together.astro": "a408bff7fc6a4e88",
     "src/pages/news/may-walk-in-arrowhead-park.astro": "1ae73ec250516d47",
     "src/pages/news/prince-edward-island.astro": "2accb887e1792df0",
-    "src/pages/news/quebec-2026.astro": "09c2567ebbae8550",
+    "src/pages/news/quebec-2026.astro": "af5bd37bdf4ceb04",
     "src/pages/news/theodores-college-graduation.astro": "0d794d116929acad",
     "src/pages/smiths/smiths-photos.astro": "e7c6f6796759c9ab",
     "src/pages/smiths/smiths-photos002.astro": "b8a18eb65077e9e4",
