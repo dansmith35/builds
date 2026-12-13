@@ -1593,6 +1593,780 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cmp-mxmdngz1-1",
+      "name": "SiterealMenu",
+      "root": [
+        {
+          "id": "header-mxmdngz1-22048",
+          "tag": "header",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "a-mxmdngz1-22049",
+              "tag": "a",
+              "attrs": {
+                "builder-data-element": "nav-skip",
+                "href": "#main",
+                "data-nav-part": "skip"
+              },
+              "text": "Skip to content",
+              "classes": [
+                "stacked-header__skip"
+              ]
+            },
+            {
+              "id": "div-mxmdngz1-22050",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "nav-mxmdngz1-22051",
+                  "tag": "nav",
+                  "attrs": {
+                    "builder-data-element": "nav",
+                    "aria-label": "Main",
+                    "data-nav-part": "nav"
+                  },
+                  "children": [
+                    {
+                      "id": "button-mxmdngz1-22052",
+                      "tag": "button",
+                      "attrs": {
+                        "builder-data-element": "nav-toggle",
+                        "type": "button",
+                        "aria-expanded": "false",
+                        "aria-label": "Menu",
+                        "data-nav-part": "toggle"
+                      },
+                      "children": [
+                        {
+                          "id": "span-mxmdngz1-22053",
+                          "tag": "span",
+                          "attrs": {
+                            "builder-data-element": "nav-burger",
+                            "aria-hidden": "true",
+                            "data-nav-part": "burger"
+                          },
+                          "classes": [
+                            "stacked-header__burger"
+                          ]
+                        }
+                      ],
+                      "classes": [
+                        "stacked-header__toggle"
+                      ]
+                    },
+                    {
+                      "id": "div-mxmdngz1-22054",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "nav-scrim",
+                        "data-nav-part": "scrim"
+                      },
+                      "classes": [
+                        "stacked-header__scrim"
+                      ]
+                    },
+                    {
+                      "id": "div-mxmdngz1-22055",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "nav-panel",
+                        "data-nav-part": "panel"
+                      },
+                      "children": [
+                        {
+                          "id": "ul-mxmdngz1-22056",
+                          "tag": "ul",
+                          "attrs": {
+                            "builder-data-element": "nav-list",
+                            "data-nav-part": "list"
+                          },
+                          "children": [
+                            {
+                              "id": "li-mxmdngz1-22057",
+                              "tag": "li",
+                              "attrs": {
+                                "builder-data-element": "nav-item",
+                                "data-nav-part": "item"
+                              },
+                              "children": [
+                                {
+                                  "id": "a-mxmdngz1-22058",
+                                  "tag": "a",
+                                  "attrs": {
+                                    "builder-data-element": "nav-link",
+                                    "href": "/",
+                                    "data-nav-part": "link",
+                                    "data-link-page": "index"
+                                  },
+                                  "text": "Home",
+                                  "classes": [
+                                    "stacked-header__link"
+                                  ]
+                                }
+                              ],
+                              "classes": [
+                                "stacked-header__item"
+                              ],
+                              "name": "Nav item Home"
+                            },
+                            {
+                              "id": "li-mxmdngz1-22059",
+                              "tag": "li",
+                              "attrs": {
+                                "builder-data-element": "nav-item",
+                                "data-nav-part": "item"
+                              },
+                              "children": [
+                                {
+                                  "id": "a-mxmdngz1-22060",
+                                  "tag": "a",
+                                  "attrs": {
+                                    "builder-data-element": "nav-link",
+                                    "href": "/gallery",
+                                    "data-nav-part": "link",
+                                    "data-link-page": "gallery"
+                                  },
+                                  "text": "Gallery",
+                                  "classes": [
+                                    "stacked-header__link"
+                                  ]
+                                }
+                              ],
+                              "classes": [
+                                "stacked-header__item"
+                              ],
+                              "name": "Nav item Gallery"
+                            },
+                            {
+                              "id": "li-mxmdngz1-22061",
+                              "tag": "li",
+                              "attrs": {
+                                "builder-data-element": "nav-item",
+                                "data-nav-part": "item"
+                              },
+                              "children": [
+                                {
+                                  "id": "a-mxmdngz1-22062",
+                                  "tag": "a",
+                                  "attrs": {
+                                    "builder-data-element": "nav-link",
+                                    "href": "/cemeteries",
+                                    "data-nav-part": "link",
+                                    "data-link-page": "cemeteries"
+                                  },
+                                  "text": "Cemeteries",
+                                  "classes": [
+                                    "stacked-header__link"
+                                  ]
+                                }
+                              ],
+                              "classes": [
+                                "stacked-header__item"
+                              ],
+                              "name": "Nav item Cemeteries"
+                            },
+                            {
+                              "id": "li-mxmdngz1-22063",
+                              "tag": "li",
+                              "attrs": {
+                                "builder-data-element": "nav-dropdown",
+                                "data-nav-part": "item"
+                              },
+                              "children": [
+                                {
+                                  "id": "button-mxmdngz1-22064",
+                                  "tag": "button",
+                                  "attrs": {
+                                    "builder-data-element": "nav-trigger",
+                                    "type": "button",
+                                    "aria-expanded": "false",
+                                    "data-nav-part": "trigger"
+                                  },
+                                  "text": "Archived",
+                                  "children": [
+                                    {
+                                      "id": "svg-mxmdngz1-22065",
+                                      "tag": "svg",
+                                      "attrs": {
+                                        "builder-data-element": "nav-caret",
+                                        "xmlns": "http://www.w3.org/2000/svg",
+                                        "viewBox": "0 0 24 24",
+                                        "fill": "none",
+                                        "stroke": "currentColor",
+                                        "stroke-width": "2",
+                                        "stroke-linecap": "round",
+                                        "stroke-linejoin": "round",
+                                        "aria-hidden": "true",
+                                        "focusable": "false",
+                                        "data-nav-part": "caret"
+                                      },
+                                      "html": "<path d=\"m6 9 6 6 6-6\" />",
+                                      "classes": [
+                                        "stacked-header__caret"
+                                      ]
+                                    }
+                                  ],
+                                  "classes": [
+                                    "stacked-header__trigger"
+                                  ]
+                                },
+                                {
+                                  "id": "ul-mxmdngz1-22066",
+                                  "tag": "ul",
+                                  "attrs": {
+                                    "builder-data-element": "nav-sub",
+                                    "data-nav-part": "sub"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "li-mxmdngz1-22067",
+                                      "tag": "li",
+                                      "attrs": {
+                                        "builder-data-element": "nav-item",
+                                        "data-nav-part": "item"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "a-mxmdngz1-22068",
+                                          "tag": "a",
+                                          "attrs": {
+                                            "builder-data-element": "nav-link",
+                                            "href": "/coras/coras-photos",
+                                            "data-nav-part": "link",
+                                            "data-link-page": "coras/coras-photos"
+                                          },
+                                          "text": "Cora's Photos",
+                                          "classes": [
+                                            "stacked-header__link"
+                                          ]
+                                        }
+                                      ],
+                                      "classes": [
+                                        "stacked-header__item"
+                                      ]
+                                    },
+                                    {
+                                      "id": "li-mxmdngz1-22069",
+                                      "tag": "li",
+                                      "attrs": {
+                                        "builder-data-element": "nav-item",
+                                        "data-nav-part": "item"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "a-mxmdngz1-22070",
+                                          "tag": "a",
+                                          "attrs": {
+                                            "builder-data-element": "nav-link",
+                                            "href": "/gibbs/gibbs-photos",
+                                            "data-nav-part": "link",
+                                            "data-link-page": "gibbs/gibbs-photos"
+                                          },
+                                          "text": "Gibbs' Photos",
+                                          "classes": [
+                                            "stacked-header__link"
+                                          ]
+                                        }
+                                      ],
+                                      "classes": [
+                                        "stacked-header__item"
+                                      ]
+                                    },
+                                    {
+                                      "id": "li-mxmdngz1-22071",
+                                      "tag": "li",
+                                      "attrs": {
+                                        "builder-data-element": "nav-item",
+                                        "data-nav-part": "item"
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "a-mxmdngz1-22072",
+                                          "tag": "a",
+                                          "attrs": {
+                                            "builder-data-element": "nav-link",
+                                            "href": "/smiths/smiths-photos",
+                                            "data-nav-part": "link",
+                                            "data-link-page": "smiths/smiths-photos"
+                                          },
+                                          "text": "Smith's Photos",
+                                          "classes": [
+                                            "stacked-header__link"
+                                          ]
+                                        }
+                                      ],
+                                      "classes": [
+                                        "stacked-header__item"
+                                      ]
+                                    }
+                                  ],
+                                  "classes": [
+                                    "stacked-header__sub"
+                                  ]
+                                }
+                              ],
+                              "classes": [
+                                "stacked-header__dropdown"
+                              ],
+                              "name": "Nav drop Archived"
+                            },
+                            {
+                              "id": "div-mxmdngz1-22073",
+                              "tag": "div",
+                              "component": "cmp-mx7k9uco-1"
+                            }
+                          ],
+                          "classes": [
+                            "stacked-header__list"
+                          ]
+                        }
+                      ],
+                      "classes": [
+                        "stacked-header__panel"
+                      ]
+                    }
+                  ],
+                  "classes": [
+                    "stacked-header__nav"
+                  ]
+                }
+              ],
+              "classes": [
+                "stacked-header__inner"
+              ]
+            }
+          ],
+          "classes": [
+            "stacked-header"
+          ]
+        }
+      ],
+      "shape": "plain",
+      "stylesheets": [
+        {
+          "id": "cmpcss-sheet-mxmdngz2-1",
+          "name": "SiterealMenu",
+          "rules": [
+            {
+              "selector": ".stacked-header",
+              "css": "padding-block: 5px;\npadding-inline: var(--site-padding, 1rem);\nbackground-color: #333333;\ncolor: white;\n@media (max-width: 900px) {\n  padding-block: var(--space-s, .75rem);\n  & button:not(.stacked-header__toggle) {\n    color: black;\n  }\n}"
+            },
+            {
+              "selector": ".stacked-header__inner",
+              "css": "inline-size: 100%;\nmax-inline-size: var(--content-width, 1280px);\nmargin-inline: auto;\ndisplay: grid;\njustify-items: center;\ngap: var(--space-s, .75rem);\n@media (max-width: 900px) {\n  grid-template-columns: 1fr auto;\n  align-items: center;\n  justify-items: stretch;\n}"
+            },
+            {
+              "selector": ".stacked-header__nav",
+              "css": "justify-content: center;\ninline-size: 100%;\npadding-block: var(--space-xs, .5rem);\n@media (max-width: 900px) {\n  inline-size: auto;\n  padding-block: 0;\n  border: 0;\n}"
+            },
+            {
+              "selector": ".stacked-header__list",
+              "css": "& a[aria-current] {\n  text-decoration: underline;\n  text-underline-offset: 5px;\n}\n@media (max-width: 900px) {\n  color: black;\n  & a, & button {\n    font-size: var(--text-m);\n  }\n  & a:hover {\n    color: #ea8578;\n  }\n  & a[aria-current] {\n    color: red;\n  }\n}"
+            },
+            {
+              "selector": ".stacked-header__toggle",
+              "css": "&[aria-expanded=\"true\"] {\n  color: black;\n}"
+            },
+            {
+              "selector": ".stacked-header__sub",
+              "css": "background-color: #333333;"
+            },
+            {
+              "selector": ".stacked-header__panel",
+              "css": "@media (max-width: 900px) {\n  .stacked-header__sub {\n    background-color: white;\n  }\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cmp-mxm9165u-1",
+      "name": "Etch Menu",
+      "root": [
+        {
+          "id": "section-mxm9165u-9146",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "a-mxmdm7u3-58397",
+              "tag": "a",
+              "attrs": {
+                "builder-data-element": "nav-skip",
+                "href": "#main",
+                "data-nav-part": "skip"
+              },
+              "text": "Skip to content"
+            },
+            {
+              "id": "div-mxm9165u-9147",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "slot-mxm91hdu-14617",
+                  "tag": "slot",
+                  "attrs": {
+                    "builder-data-element": "slot"
+                  },
+                  "children": []
+                }
+              ],
+              "classes": [
+                "header-inner"
+              ]
+            }
+          ],
+          "name": "Header Section",
+          "classes": [
+            "header-section"
+          ]
+        }
+      ],
+      "shape": "plain",
+      "stylesheets": [
+        {
+          "id": "cmpcss-sheet-mxm9165v-1",
+          "name": "Etch Menu",
+          "rules": [
+            {
+              "selector": ".header-section",
+              "css": "padding-block: 0;\npadding-inline: 0;"
+            },
+            {
+              "selector": ".header-inner",
+              "css": "display: flex;\nflex-direction: row;\ngap: 1em;\njustify-content: center;\nbackground-color: #333333;\ninline-size: 100vw;\nmax-width: 100vw;\npadding-block: 7px;\n@media (width < 768px) {\n  padding-block: 9px;\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cmp-mxm93xxj-2",
+      "name": "EtchNavComponent",
+      "root": [
+        {
+          "id": "div-mxm93xxj-20089",
+          "tag": "div",
+          "attrs": {
+            "builder-data-element": "div",
+            "aria-label": "default menu",
+            "data-etch-nav": "main",
+            "aria-expanded": "false",
+            "data-nav-interaction": "hover"
+          },
+          "children": [
+            {
+              "id": "div-mxm98dnz-25559",
+              "tag": "ul",
+              "attrs": {
+                "builder-data-element": "div"
+              },
+              "children": [
+                {
+                  "id": "div-mxm9e9f4-31029",
+                  "tag": "li",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "a-mxm9efpy-31030",
+                      "tag": "a",
+                      "attrs": {
+                        "builder-data-element": "link",
+                        "href": "/",
+                        "data-link-page": "index"
+                      },
+                      "text": "Home",
+                      "classes": [
+                        "etch-nav__link"
+                      ]
+                    }
+                  ],
+                  "classes": [
+                    "etch-nav__item"
+                  ]
+                },
+                {
+                  "id": "li-mxmdbba7-52921",
+                  "tag": "li",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "a-mxmdbba7-52922",
+                      "tag": "a",
+                      "attrs": {
+                        "builder-data-element": "link",
+                        "href": "/gallery",
+                        "data-link-page": "gallery"
+                      },
+                      "text": "Gallery",
+                      "classes": [
+                        "etch-nav__link"
+                      ]
+                    }
+                  ],
+                  "classes": [
+                    "etch-nav__item"
+                  ]
+                },
+                {
+                  "id": "li-mxmdbtmd-52923",
+                  "tag": "li",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "a-mxmdbtmd-52924",
+                      "tag": "a",
+                      "attrs": {
+                        "builder-data-element": "link",
+                        "href": "/cemeteries",
+                        "data-link-page": "cemeteries"
+                      },
+                      "text": "Cemeteries",
+                      "classes": [
+                        "etch-nav__link"
+                      ]
+                    }
+                  ],
+                  "classes": [
+                    "etch-nav__item"
+                  ]
+                },
+                {
+                  "id": "li-mxm9fq21-31031",
+                  "tag": "li",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "button-mxm9hrg5-36502",
+                      "tag": "button",
+                      "classes": [
+                        "etch-nav__button",
+                        "etch-nav__button--dropdown-toggle"
+                      ],
+                      "attrs": {
+                        "aria-label": "open Archived navigation",
+                        "tabindex": "0",
+                        "aria-expanded": "false",
+                        "aria-haspopup": "true",
+                        "title": "Archived"
+                      },
+                      "children": [
+                        {
+                          "id": "r-span-7",
+                          "tag": "span",
+                          "text": "Archived"
+                        },
+                        {
+                          "id": "r-svg-8",
+                          "tag": "svg",
+                          "attrs": {
+                            "width": "24",
+                            "height": "24",
+                            "viewBox": "0 0 24 24",
+                            "fill": "none",
+                            "xmlns": "http://www.w3.org/2000/svg",
+                            "data-etch-context": "eyJyZWYiOiJ1cTBxcTFhIn0="
+                          },
+                          "html": "<path fill=\"currentColor\" d=\"M17 9.17a1 1 0 0 0-1.41 0L12 12.71L8.46 9.17a1 1 0 0 0-1.41 0a1 1 0 0 0 0 1.42l4.24 4.24a1 1 0 0 0 1.42 0L17 10.59a1 1 0 0 0 0-1.42\"> </path>\n  "
+                        }
+                      ]
+                    },
+                    {
+                      "id": "div-mxm9yve9-41972",
+                      "tag": "ul",
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "id": "li-mxma06dg-41973",
+                          "tag": "li",
+                          "attrs": {
+                            "builder-data-element": "div"
+                          },
+                          "children": [
+                            {
+                              "id": "a-mxma06dg-41974",
+                              "tag": "a",
+                              "attrs": {
+                                "builder-data-element": "link",
+                                "href": "/coras/coras-photos",
+                                "data-link-page": "coras/coras-photos"
+                              },
+                              "text": "Cora's Photots",
+                              "classes": [
+                                "etch-nav__link"
+                              ]
+                            }
+                          ],
+                          "classes": [
+                            "etch-nav__item"
+                          ]
+                        },
+                        {
+                          "id": "li-mxma0ul7-41975",
+                          "tag": "li",
+                          "attrs": {
+                            "builder-data-element": "div"
+                          },
+                          "children": [
+                            {
+                              "id": "a-mxma0ul7-41976",
+                              "tag": "a",
+                              "attrs": {
+                                "builder-data-element": "link",
+                                "href": "/gibbs/gibbs-photos",
+                                "data-link-page": "gibbs/gibbs-photos"
+                              },
+                              "text": "Gibbs' Photots",
+                              "classes": [
+                                "etch-nav__link"
+                              ]
+                            }
+                          ],
+                          "classes": [
+                            "etch-nav__item"
+                          ]
+                        },
+                        {
+                          "id": "li-mxma16s3-41977",
+                          "tag": "li",
+                          "attrs": {
+                            "builder-data-element": "div"
+                          },
+                          "children": [
+                            {
+                              "id": "a-mxma16s3-41978",
+                              "tag": "a",
+                              "attrs": {
+                                "builder-data-element": "link",
+                                "href": "/smiths/smiths-photos",
+                                "data-link-page": "smiths/smiths-photos"
+                              },
+                              "text": "Smith's Photots",
+                              "classes": [
+                                "etch-nav__link"
+                              ]
+                            }
+                          ],
+                          "classes": [
+                            "etch-nav__item"
+                          ]
+                        }
+                      ],
+                      "name": "Dropdown",
+                      "classes": [
+                        "etch-nav__dropdown"
+                      ]
+                    }
+                  ],
+                  "classes": [
+                    "etch-nav__item--has-dropdown",
+                    "etch-nav__item"
+                  ]
+                }
+              ],
+              "classes": [
+                "etch-nav__list"
+              ]
+            }
+          ],
+          "classes": [
+            "etch-nav"
+          ],
+          "name": "EtchNavComponent"
+        }
+      ],
+      "shape": "plain",
+      "js": "class EtchNavScript {\n\tconstructor(navElement, options = {}) {\n\t\tthis.navEl = navElement;\n\t\tthis.options = options;\n\t\tthis.hoverTimeouts = new Map();\n\t\tthis.isTouchDevice = this.detectTouchDevice();\n\t\tthis.init();\n\t}\n\n\tdetectTouchDevice() {\n\t\treturn 'ontouchstart' in window || navigator.maxTouchPoints > 0;\n\t}\n\n\tinit() {\n\t\tif (!this.navEl) return console.error('Cannot find Nav element');\n\n\t\tthis.navList = this.getNavList();\n\t\tthis.topLevelNavItems = this.getTopLevelNavItems(this.navList);\n\t\tthis.setTabIndex(this.topLevelNavItems);\n\n\t\tthis.interactionMode = this.navEl.dataset?.navInteraction || 'hover';\n\n\t\t[this.dropdownButtons, this.flyoutButtons] = this.getButtons(\n\t\t\tthis.navList\n\t\t);\n\t\t[this.dropdownNav, this.flyoutNav] = this.getAreaNav(this.navList);\n\n\t\tthis.setButtonNavMap();\n\t\tthis.buildFocusMaps();\n\n\t\tthis.attachEventListeners();\n\t\tthis.setInitialNavStates();\n\n\t\tif (this.isAriaCurrentPageEnabled()) {\n\t\t\tthis.setAriaCurrentPage();\n\t\t}\n\t}\n\n\tgetNavList() {\n\t\treturn this.navEl.querySelector('.etch-nav__list');\n\t}\n\n\tgetAriaCurrentPageConfig() {\n\t\tconst value = this.options?.ariaCurrentPage;\n\n\t\tif (value === true)\n\t\t\treturn {\n\t\t\t\tenabled: true,\n\t\t\t\thomePage: true\n\t\t\t};\n\n\t\tif (value && typeof value === 'object')\n\t\t\treturn {\n\t\t\t\tenabled: true,\n\t\t\t\thomePage: value.homePage === false ? false : true\n\t\t\t};\n\n\t\treturn {\n\t\t\tenabled: false\n\t\t};\n\t}\n\n\tsetAriaCurrentPage() {\n\t\tconst { homePage } = this.getAriaCurrentPageConfig();\n\n\t\tconst currentUrl = this.normalizeUrl(window.location.href);\n\t\tconst homepageUrl = this.normalizeUrl(window.location.origin);\n\n\t\tif (!homePage && currentUrl === homepageUrl) return;\n\n\t\tconst navLinks = this.topLevelNavItems.filter(\n\t\t\t(el) =>\n\t\t\t\tel.classList.contains('etch-nav__link') &&\n\t\t\t\tel.hasAttribute('href')\n\t\t);\n\n\t\tfor (const item of navLinks) {\n\t\t\tconst itemUrl = this.normalizeUrl(\n\t\t\t\tnew URL(item.href, window.location.origin).href\n\t\t\t);\n\t\t\tif (itemUrl === currentUrl) {\n\t\t\t\titem.setAttribute('aria-current', 'page');\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\t}\n\n\tisAriaCurrentPageEnabled() {\n\t\treturn this.getAriaCurrentPageConfig().enabled;\n\t}\n\n\tnormalizeUrl(url) {\n\t\tlet normalized = url.replace(/\\/+$/, '');\n\t\tif (normalized === window.location.origin) {\n\t\t\tnormalized += '/';\n\t\t}\n\t\treturn normalized;\n\t}\n\n\tgetTopLevelNavItems(navList) {\n\t\treturn Array.from(navList.children).flatMap((li) =>\n\t\t\tArray.from(li.children).filter(\n\t\t\t\t(el) =>\n\t\t\t\t\tel.classList.contains('etch-nav__link') ||\n\t\t\t\t\tel.classList.contains('etch-nav__button')\n\t\t\t)\n\t\t);\n\t}\n\n\tgetButtons(navList) {\n\t\treturn [\n\t\t\tArray.from(\n\t\t\t\tnavList.querySelectorAll('.etch-nav__button--dropdown-toggle')\n\t\t\t),\n\t\t\tArray.from(\n\t\t\t\tnavList.querySelectorAll('.etch-nav__button--flyout-toggle')\n\t\t\t)\n\t\t];\n\t}\n\n\tgetAreaNav(navList) {\n\t\treturn [\n\t\t\tArray.from(navList.querySelectorAll('.etch-nav__dropdown')),\n\t\t\tArray.from(navList.querySelectorAll('.etch-nav__flyout'))\n\t\t];\n\t}\n\n\tgetFocusableAreaElements(areaNav) {\n\t\treturn Array.from(areaNav.children).flatMap((li) =>\n\t\t\tArray.from(\n\t\t\t\tli.querySelectorAll(\n\t\t\t\t\t':scope > a, :scope > button, :scope > [tabindex]:not([tabindex=\"-1\"])'\n\t\t\t\t)\n\t\t\t)\n\t\t);\n\t}\n\n\tgetOpenFlyoutsInDropdown(dropdown) {\n\t\tconst flyouts = dropdown.querySelectorAll('.etch-nav__flyout');\n\t\treturn Array.from(flyouts).filter((flyout) => {\n\t\t\tconst button = this.areaTriggerMap.get(flyout);\n\t\t\treturn button?.getAttribute('aria-expanded') === 'true';\n\t\t});\n\t}\n\n\tgetOpenNavFromButton(button) {\n\t\tconst nav = this.buttonNavMap.get(button);\n\t\tconst isOpen = button.getAttribute('aria-expanded') === 'true';\n\t\treturn isOpen ? nav : null;\n\t}\n\n\tgetContextForTarget(target) {\n\t\tconst area = this.elementAreaMap.get(target);\n\t\tif (!area) {\n\t\t\treturn {\n\t\t\t\ttype: 'top-level',\n\t\t\t\titems: this.topLevelNavItems,\n\t\t\t\tarea: null\n\t\t\t};\n\t\t}\n\t\tconst items = this.areaFocusMap.get(area);\n\t\tconst type = area.classList.contains('etch-nav__flyout')\n\t\t\t? 'flyout'\n\t\t\t: 'dropdown';\n\t\treturn { type, items, area };\n\t}\n\n\tgetParentDropdown(element) {\n\t\tlet parent = element.parentElement;\n\t\twhile (parent) {\n\t\t\tif (parent.classList.contains('etch-nav__dropdown')) return parent;\n\t\t\tparent = parent.parentElement;\n\t\t}\n\t\treturn null;\n\t}\n\n\tsetTabIndex(items) {\n\t\titems.forEach((el) => el.setAttribute('tabindex', '0'));\n\t}\n\n\tsetButtonNavMap() {\n\t\tthis.buttonNavMap = new Map();\n\n\t\tthis.dropdownButtons?.forEach((button) => {\n\t\t\tconst li = button.closest('li');\n\t\t\tconst dropdown = this.dropdownNav.find(\n\t\t\t\t(m) => m.closest('li') === li\n\t\t\t);\n\t\t\tif (dropdown) this.buttonNavMap.set(button, dropdown);\n\t\t});\n\n\t\tthis.flyoutButtons?.forEach((button) => {\n\t\t\tconst li = button.closest('li');\n\t\t\tconst flyout = this.flyoutNav.find((m) => m.closest('li') === li);\n\t\t\tif (flyout) this.buttonNavMap.set(button, flyout);\n\t\t});\n\t}\n\n\tsetAreaNavState(button, open) {\n\t\tconst nav = this.buttonNavMap.get(button);\n\t\tif (!nav) return;\n\n\t\tbutton.setAttribute('aria-expanded', String(open));\n\n\t\tif (open) {\n\t\t\tthis.setExpandedNavHeight(nav);\n\t\t} else {\n\t\t\tthis.setCollapsedNavHeight(nav);\n\n\t\t\tif (nav.classList.contains('etch-nav__dropdown')) {\n\t\t\t\tconst openFlyouts = this.getOpenFlyoutsInDropdown(nav);\n\t\t\t\tfor (const flyout of openFlyouts) {\n\t\t\t\t\tconst flyoutButton = this.areaTriggerMap.get(flyout);\n\t\t\t\t\tflyoutButton?.setAttribute('aria-expanded', 'false');\n                  flyout.style.maxHeight = '0px';\n\t\t\t\t}\n\t\t\t}\n\n\t\t}\n\n\t\tif (nav.classList.contains('etch-nav__flyout')) {\n\t\t\tthis.calculateDropdownExtraHeight(nav);\n\t\t}\n\t}\n\n\tsetInitialNavStates() {\n\t\tfor (const [button] of this.buttonNavMap.entries()) {\n\t\t\tconst isOpen = button.getAttribute('aria-expanded') === 'true';\n\t\t\tthis.setAreaNavState(button, isOpen);\n\t\t}\n\t}\n\n\tsetExpandedNavHeight(nav) {\n\t\tconst height = this.calculateNavHeight(nav);\n\t\tnav.style.maxHeight = '0px';\n\t\tnav.offsetHeight; // force reflow\n\t\tnav.style.maxHeight = `${height}px`;\n\t}\n\n\tsetCollapsedNavHeight(nav) {\n\t\tnav.style.maxHeight = `${nav.scrollHeight}px`;\n\t\tnav.offsetHeight; // force reflow\n\t\tnav.style.maxHeight = '0px';\n\t}\n\n\tbuildFocusMaps() {\n\t\tthis.areaFocusMap = new Map();\n\t\tthis.areaTriggerMap = new Map();\n\t\tthis.elementAreaMap = new Map();\n\n\t\tfor (const el of this.topLevelNavItems) {\n\t\t\tthis.elementAreaMap.set(el, undefined);\n\t\t}\n\n\t\t[...this.dropdownNav, ...this.flyoutNav].forEach((nav) => {\n\t\t\tconst button = [...this.buttonNavMap.entries()].find(\n\t\t\t\t([, m]) => m === nav\n\t\t\t)?.[0];\n\t\t\tif (!button) return;\n\n\t\t\tconst items = this.getFocusableAreaElements(nav);\n\n\t\t\tthis.areaFocusMap.set(nav, items);\n\t\t\tthis.areaTriggerMap.set(nav, button);\n\n\t\t\tfor (const item of items) {\n\t\t\t\tthis.elementAreaMap.set(item, nav);\n\t\t\t}\n\t\t});\n\t}\n\n\tcalculateNavHeight(nav) {\n\t\tif (nav.classList.contains('etch-nav__flyout')) {\n\t\t\treturn nav.scrollHeight;\n\t\t}\n\n\t\tconst dropdownMaxHeight = nav.style.maxHeight;\n\t\tnav.style.maxHeight = 'none';\n\t\tlet totalHeight = nav.scrollHeight;\n\t\tnav.style.maxHeight = dropdownMaxHeight;\n\n\t\tconst openFlyouts = this.getOpenFlyoutsInDropdown(nav);\n\t\tfor (const flyout of openFlyouts) {\n\t\t\ttotalHeight += flyout.scrollHeight;\n\t\t}\n\n\t\treturn totalHeight;\n\t}\n\n\t// This method matches the dropdown height when a flyout is opened\n\tcalculateDropdownExtraHeight(flyout) {\n\t\tconst parentDropdown = this.getParentDropdown(flyout);\n\t\tif (!parentDropdown) return;\n\n\t\tconst button = this.areaTriggerMap.get(parentDropdown);\n\t\tif (button?.getAttribute('aria-expanded') === 'true') {\n\t\t\tconst height = this.calculateNavHeight(parentDropdown);\n\t\t\tparentDropdown.style.maxHeight = `${height}px`;\n\t\t}\n\t}\n\n\ttoggleAreaNav(button) {\n\t\tthis.clearHoverTimeout(button);\n\n\t\tconst isOpen = button.getAttribute('aria-expanded') === 'true';\n\t\tthis.setAreaNavState(button, !isOpen);\n\t\tif (!isOpen) {\n\t\t\tthis.closeSiblingNav(button);\n\t\t\tthis.handleMobileMenuFocus(button);\n\t\t}\n\t}\n\n\thandleMobileMenuFocus(button) {\n\t\tconst isMobileMenuOpen =\n\t\t\tthis.navEl.getAttribute('aria-expanded') === 'true';\n\t\tif (!isMobileMenuOpen) return;\n\n\t\tconst nav = this.buttonNavMap.get(button);\n\t\tconst items = this.areaFocusMap.get(nav);\n\t\tif (!items?.length) return;\n\n\t\tconst focusFirstItem = () => {\n\t\t\titems[0].focus();\n\t\t};\n\n\t\tconst removeListeners = () => {\n\t\t\tnav.removeEventListener('transitionend', focusFirstItem);\n\t\t\tnav.removeEventListener('animationend', focusFirstItem);\n\t\t};\n\n\t\tnav.addEventListener('transitionend', focusFirstItem, { once: true });\n\t\tnav.addEventListener('animationend', focusFirstItem, { once: true });\n\n\t\tsetTimeout(() => {\n\t\t\tremoveListeners();\n\t\t\tfocusFirstItem();\n\t\t}, 100);\n\t}\n\n\tcloseSiblingNav(currentButton) {\n\t\tfor (const [button] of this.buttonNavMap.entries()) {\n\t\t\tif (\n\t\t\t\tbutton !== currentButton &&\n\t\t\t\tbutton.closest('ul') === currentButton.closest('ul') &&\n\t\t\t\tbutton.getAttribute('aria-expanded') === 'true'\n\t\t\t) {\n\t\t\t\tthis.setAreaNavState(button, false);\n\t\t\t}\n\t\t}\n\t}\n\n\tcloseAllNavs() {\n\t\tfor (const [button] of this.buttonNavMap.entries()) {\n\t\t\tthis.setAreaNavState(button, false);\n\t\t}\n\t}\n\n\tcloseNavAndReturnFocus(area) {\n      console.log('closeNavAndReturnFocus called')\n\t\tconst button = this.areaTriggerMap.get(area);\n\t\tif (button) {\n\t\t\tthis.setAreaNavState(button, false);\n\t\t\tbutton.focus();\n\t\t}\n\t}\n\n\tfocusFirstChildNavItemIfOpen(button) {\n\t\tconst nav = this.getOpenNavFromButton(button);\n\t\tif (!nav) return { focused: false, type: null };\n\n\t\tconst items = this.areaFocusMap.get(nav);\n\t\tif (items?.length) items[0].focus();\n\n\t\tconst type = nav.classList.contains('etch-nav__flyout')\n\t\t\t? 'flyout'\n\t\t\t: 'dropdown';\n\t\treturn { focused: true, type };\n\t}\n\n\tmoveFocus(items, direction) {\n\t\tconst active = document.activeElement;\n\t\tlet index = items.indexOf(active);\n\t\tif (index === -1) index = 0;\n\n\t\tlet next = index + direction;\n\t\tif (next >= items.length) next = 0;\n\t\tif (next < 0) next = items.length - 1;\n\n\t\titems[next]?.focus?.();\n\t}\n\n\thandleFocusIn(e) {\n\t\tconst newlyFocusedElement = e.target;\n\t\tconst isTopLevelItem =\n\t\t\tthis.topLevelNavItems.includes(newlyFocusedElement);\n\n\t\tconst isInOpenNav = [...this.buttonNavMap.entries()].some(\n\t\t\t([btn, nav]) => {\n\t\t\t\tconst isButtonOpen =\n\t\t\t\t\tbtn.getAttribute('aria-expanded') === 'true';\n\t\t\t\tconst isWithinNav =\n\t\t\t\t\tnav.contains(newlyFocusedElement) ||\n\t\t\t\t\tbtn === newlyFocusedElement;\n\n\t\t\t\treturn isButtonOpen && isWithinNav;\n\t\t\t}\n\t\t);\n\n\t\tif (isTopLevelItem && !isInOpenNav) {\n\t\t\tthis.closeAllNavs();\n\t\t}\n\t}\n\n\tattachEventListeners() {\n\t\tthis.attachClickEventListeners();\n\t\tthis.attachHoverEventListeners();\n\n\t\tthis.navEl.addEventListener('keydown', (e) => this.handleKeyDown(e));\n\t\tthis.navEl.addEventListener('focusin', (e) => this.handleFocusIn(e));\n\n\t\tif (['click', 'click-sub-hover'].includes(this.interactionMode)) {\n\t\t\tthis.attachClickOutsideListener();\n\t\t}\n\t}\n\n\tattachClickEventListeners() {\n\t\t[...this.dropdownButtons, ...this.flyoutButtons].forEach((btn) =>\n\t\t\tbtn.addEventListener('click', () => this.toggleAreaNav(btn))\n\t\t);\n\t}\n\n\tattachHoverEventListeners() {\n\t\tif (this.isTouchDevice || this.interactionMode === 'click') return;\n\n\t\tconst buttonsToHover =\n\t\t\tthis.interactionMode === 'click-sub-hover'\n\t\t\t\t? this.flyoutButtons\n\t\t\t\t: [...this.dropdownButtons, ...this.flyoutButtons];\n\n\t\tbuttonsToHover.forEach((button) => {\n\t\t\tconst nav = this.buttonNavMap.get(button);\n\t\t\tif (!nav) return;\n\n\t\t\tconst clear = () => this.clearHoverTimeout(button);\n\t\t\tconst schedule = () => this.scheduleHoverTimeout(button, nav);\n\n\t\t\tbutton.addEventListener('mouseenter', () => {\n\t\t\t\tconst isOpen = button.getAttribute('aria-expanded') === 'true';\n\t\t\t\tif (!isOpen) this.setAreaNavState(button, true);\n\t\t\t});\n\n\t\t\tbutton.addEventListener('mouseleave', schedule);\n\t\t\tnav.addEventListener('mouseleave', schedule);\n\t\t\tnav.addEventListener('mouseenter', clear);\n\t\t});\n\t}\n\n\tattachClickOutsideListener() {\n\t\tthis._onClickOutside = (e) => {\n\t\t\tif (!this.navEl.contains(e.target)) {\n\t\t\t\tthis.closeAllNavs();\n\t\t\t}\n\t\t};\n\n\t\tdocument.addEventListener('click', this._onClickOutside);\n\t}\n\n\tscheduleHoverTimeout(button, nav) {\n\t\tthis.clearHoverTimeout(button);\n\n\t\tconst timeout = setTimeout(() => {\n\t\t\tconst isHovering =\n\t\t\t\tbutton.matches(':hover') ||\n\t\t\t\tnav.matches(':hover') ||\n\t\t\t\tnav.contains(document.querySelector(':hover'));\n\n\t\t\tif (!isHovering) this.setAreaNavState(button, false);\n\t\t\tthis.hoverTimeouts.delete(button);\n\t\t}, 25);\n\n\t\tthis.hoverTimeouts.set(button, timeout);\n\t}\n\n\tclearHoverTimeout(button) {\n\t\tif (this.hoverTimeouts.has(button)) {\n\t\t\tclearTimeout(this.hoverTimeouts.get(button));\n\t\t\tthis.hoverTimeouts.delete(button);\n\t\t}\n\t}\n\n\thandleKeyDown(e) {\n\t\tconst { key, target } = e;\n\t\tconst { type, items, area } = this.getContextForTarget(target);\n\n\t\tswitch (key) {\n\t\t\tcase 'ArrowRight':\n\t\t\tcase 'ArrowLeft':\n\t\t\tcase 'ArrowUp':\n\t\t\tcase 'ArrowDown':\n\t\t\t\te.preventDefault();\n\t\t\t\tthis.handleDirectionalArrow(key, type, items, target, area);\n\t\t\t\tbreak;\n\t\t\tcase 'Tab':\n\t\t\t\tif (e.shiftKey && area && items.indexOf(target) === 0) {\n\t\t\t\t\te.preventDefault();\n\t\t\t\t\tthis.closeNavAndReturnFocus(area);\n\t\t\t\t}\n\t\t\t\tbreak;\n\t\t\tcase 'Enter':\n\t\t\tcase ' ':\n\t\t\t\tif (this.buttonNavMap.has(target)) {\n\t\t\t\t\te.preventDefault();\n\t\t\t\t\tthis.toggleAreaNav(target);\n\t\t\t\t}\n\t\t\t\tbreak;\n\t\t\tcase 'Escape':\n\t\t\t\te.preventDefault();\n                e.stopPropagation();\n\t\t\t\tthis.handleEscapeKey(area);\n\t\t\t\tbreak;\n\t\t}\n\t}\n\n\thandleEscapeKey(area) {\n\t\tif (area) {\n          console.log('area is', area)\n\t\t\tthis.closeNavAndReturnFocus(area);\n\t\t} else {\n          console.log('area should not be')\n\t\t\tthis.closeAllNavs();\n\t\t}\n\t}\n\n\thandleDirectionalArrow(key, type, items, target, area) {\n\t\tconst index = items.indexOf(target);\n\t\tconst isFirst = index === 0;\n\n\t\tswitch (key) {\n\t\t\tcase 'ArrowRight':\n\t\t\t\tif (type === 'top-level' || type === 'flyout') {\n\t\t\t\t\tthis.moveFocus(items, 1);\n\t\t\t\t} else if (type === 'dropdown') {\n\t\t\t\t\tconst { focused, type: nextType } =\n\t\t\t\t\t\tthis.focusFirstChildNavItemIfOpen(target);\n\t\t\t\t\tif (!focused || nextType !== 'flyout')\n\t\t\t\t\t\tthis.moveFocus(items, 1);\n\t\t\t\t}\n\t\t\t\tbreak;\n\t\t\tcase 'ArrowLeft':\n\t\t\t\tif (type === 'top-level' || type === 'dropdown') {\n\t\t\t\t\tthis.moveFocus(items, -1);\n\t\t\t\t} else if (type === 'flyout') {\n\t\t\t\t\tif (!isFirst) this.moveFocus(items, -1);\n\t\t\t\t\telse this.closeNavAndReturnFocus(area);\n\t\t\t\t}\n\t\t\t\tbreak;\n\t\t\tcase 'ArrowUp':\n\t\t\t\tif (type === 'dropdown') {\n\t\t\t\t\tif (!isFirst) this.moveFocus(items, -1);\n\t\t\t\t\telse this.closeNavAndReturnFocus(area);\n\t\t\t\t} else if (type === 'flyout') {\n\t\t\t\t\tthis.moveFocus(items, -1);\n\t\t\t\t}\n\t\t\t\tbreak;\n\t\t\tcase 'ArrowDown':\n\t\t\t\tif (type === 'top-level') {\n\t\t\t\t\tthis.focusFirstChildNavItemIfOpen(target);\n\t\t\t\t} else {\n\t\t\t\t\tthis.moveFocus(items, 1);\n\t\t\t\t}\n\t\t\t\tbreak;\n\t\t}\n\t}\n}\n\nfunction instantiateNavClass(options = {}) {\n\t// etch nav element ( if you changed the data-etch-nav attribute value in html, it need to be reflected here as well)\n\tconst navEl = document.querySelector('[data-etch-nav=\"main\"]');\n\n\tif (!navEl) {\n\t\tconsole.error(\n\t\t\t'Cannot find Nav element, is the [data-etch-nav=\"\"] attribute correct?'\n\t\t);\n\t\treturn;\n\t}\n\n\t// create an instance of the nav script\n\tconst navInstance = new EtchNavScript(navEl, options);\n\n\t// use etchElements window object or create a new one if doesnt exist\n\twindow.etchElements = window.etchElements || [];\n\t// create an instance of navInstance on the window\n\twindow.etchElements.etchNav = navInstance;\n}\n\ninstantiateNavClass({\n\tariaCurrentPage: true\n});\n",
+      "stylesheets": [
+        {
+          "id": "cmpcss-sheet-mxm942sj-2",
+          "name": "EtchNavComponent",
+          "rules": [
+            {
+              "selector": ".etch-nav",
+              "css": "/* Nav */\n--nav-background-color: #333;\n--nav-foreground-color: #fff;\n--nav-mobile-background-color: #333;\n--nav-z-index: 999;\n/* Nav List */\n--nav-list-style: none;\n--nav-list-padding: 0;\n--nav-list-margin: 0;\n/* Nav Items */\n--nav-item-block-padding: 0.5rem;\n--nav-item-inline-padding: 1rem;\n--nav-item-padding: var(--nav-item-block-padding) var(--nav-item-inline-padding);\n--nav-item-focus-line: 2px;\n--nav-item-focus-outline-color: var(--nav-foreground-color);\n--transition-duration: 0.3s;\n--transition-timing-function: ease-in-out;\n--nav-item-icon-rotation: 180deg;\n/* Nav Current Active Item */\n--nav-item-current-active-decoration: underline;\n--nav-item-current-active-offset: 5px;\n/* Nav Button Icons */\n--nav-button-icon-size: 20px;\n/* Nav Links */\n--nav-link-padding: 0.5em 1em;\n--nav-link-color: var(--nav-foreground-color);\n--nav-link-color-contrast: var(--nav-background-color);\n--nav-link-color-hover: var(--primary, #444);\n--nav-link-background-hover: transparent;\n/* Nav Dropdowns and flyouts */\n--nav-dropdown-background: var(--nav-background-color);\n--nav-flyout-background: var(--nav-background-color);\n--nav-flyout-icon-desktop-initial-angle: -90deg;\n--nav-flyout-icon-desktop-rotation: 90deg;\n/* Set header to relative */\nheader:has(&) {\n  position: relative;\n}\nbackground-color: var(--nav-background-color);\ndisplay: none;\nz-index: var(--nav-z-index);\n&[aria-expanded='true'] {\n  --nav-background-color: var(--nav-mobile-background-color);\n  display: flex;\n  position: absolute;\n  top: 100%;\n  left: 0;\n  right: 0;\n}\n:where(.etch-nav__list) {\n  display: flex;\n  flex-direction: column;\n  width: 100%;\n  margin: var(--nav-list-margin);\n  padding: var(--nav-list-padding);\n  list-style: var(--nav-list-style);\n}\n:where(.etch-nav__list, .etch-nav__dropdown, .etch-nav__flyout) {\n  margin: var(--nav-list-margin);\n  padding: var(--nav-list-padding);\n  list-style: var(--nav-list-style);\n}\n:where(.etch-nav__item) {\n  display: flex;\n  flex-direction: column;\n}\n:where(.etch-nav__link:focus, .etch-nav__link:focus-visible, .etch-nav__button:focus, .etch-nav__button:focus-visible) {\n  outline: var(--nav-item-focus-line) solid var(--nav-item-focus-outline-color);\n}\n:where(.etch-nav__item .etch-nav__link, .etch-nav__item .etch-nav__button) {\n  text-decoration: none;\n  color: var(--nav-link-color);\n  padding: var(--nav-item-padding);\n}\n:where(.etch-nav__link[aria-current='page']) {\n  text-decoration: var(--nav-item-current-active-decoration);\n  text-underline-offset: var(--nav-item-current-active-offset);\n}\n:where(.etch-nav__button) {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  color: var(--nav-link-color);\n  svg {\n    width: var(--nav-button-icon-size);\n    min-width: var(--nav-button-icon-size);\n    /* There seems to be some issue with etch.reset and max-width 100%*/\n    height: var(--nav-button-icon-size);\n    transition: transform var(--transition-duration) var(--transition-timing-function);\n  }\n}\n:where(.etch-nav__button--dropdown-toggle[aria-expanded='true'] svg, .etch-nav__button--flyout-toggle[aria-expanded='true'] svg) {\n  transform: rotate(var(--nav-item-icon-rotation));\n}\n:where(.etch-nav__item:hover > .etch-nav__link, .etch-nav__item:hover > .etch-nav__button[aria-expanded='true']) {\n  color: var(--nav-link-color-hover);\n  background-color: var(--nav-link-background-hover);\n}\n:where(.etch-nav__item--has-dropdown, .etch-nav__item--has-flyout) {\n  position: relative;\n}\n:where(.etch-nav__dropdown) {\n  position: relative;\n  background-color: var(--nav-dropdown-background);\n  transition: max-height calc(var(--transition-duration) / 2) var(--transition-timing-function),\n      opacity var(--transition-duration) var(--transition-timing-function),\n      visibility var(--transition-duration) var(--transition-timing-function);\n}\n:where(.etch-nav__button--dropdown-toggle[aria-expanded='false'] ~ .etch-nav__dropdown, .etch-nav__button--flyout-toggle[aria-expanded='false'] ~ .etch-nav__flyout) {\n  opacity: 0;\n  pointer-events: none;\n  visibility: hidden;\n  transition: max-height var(--transition-duration) var(--transition-timing-function),\n      opacity var(--transition-duration) var(--transition-timing-function),\n      visibility var(--transition-duration) var(--transition-timing-function);\n}\n:where(.etch-nav__flyout) {\n  background-color: var(--nav-flyout-background);\n  transition: max-height calc(var(--transition-duration) / 2) var(--transition-timing-function),\n      opacity var(--transition-duration) var(--transition-timing-function),\n      visibility var(--transition-duration) var(--transition-timing-function);\n}\n/* Set the desired breakpoint */\n@media (min-width: 768px) {\n  display: flex;\n  :where(.etch-nav__item) {\n    text-wrap: nowrap;\n  }\n  :where(.etch-nav__list) {\n    flex-direction: row;\n    align-items: center;\n  }\n  :where(.etch-nav__button:nth-child(2)) {\n    padding-inline: 0 var(--nav-item-horizontal-padding);\n  }\n  :where(.etch-nav__dropdown) {\n    position: absolute;\n    top: 100%;\n    left: 0;\n    overflow: inherit;\n    max-height: 0;\n    /* desktop flicker fix */\n    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);\n  }\n  :where(.etch-nav__button--flyout-toggle svg) {\n    transform: rotate(var(--nav-flyout-icon-desktop-initial-angle));\n  }\n  :where(.etch-nav__button--flyout-toggle[aria-expanded='true'] svg) {\n    transform: rotate(var(--nav-flyout-icon-desktop-rotation));\n  }\n  :where(.etch-nav__flyout) {\n    position: absolute;\n    top: 0;\n    left: 100%;\n    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);\n  }\n}"
+            },
+            {
+              "selector": ".etch-nav__button",
+              "css": "background-color: transparent;\nborder: 0px;\nfont-size: 18px;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cmp-mxmalzal-3",
+      "name": "EtchBurgerComponent",
+      "root": [
+        {
+          "id": "div-mxmalzal-47450",
+          "tag": "div",
+          "attrs": {
+            "builder-data-element": "div"
+          },
+          "children": [
+            {
+              "id": "button-mxmamou1-52920",
+              "tag": "button",
+              "attrs": {
+                "aria-expanded": "false",
+                "aria-label": "Open Navigation"
+              },
+              "children": [
+                {
+                  "id": "r-span-41",
+                  "tag": "span",
+                  "classes": [
+                    "etch-burger__lines"
+                  ],
+                  "name": "Lines"
+                }
+              ],
+              "classes": [
+                "etch-burger"
+              ]
+            }
+          ],
+          "name": "EtchBurgerComponent"
+        }
+      ],
+      "shape": "plain",
+      "js": "class EtchBurgerScript {\n\tconstructor(options = {}) {\n\t\tthis.button = options.button;\n\t\tthis.target = this.resolveTarget(options.target);\n\t\tthis.selfAriaExpanded = options.selfAriaExpanded ?? false;\n\n\t\tconst targetConfig = options.targetOptions ?? {};\n\t\tthis.targetClass = targetConfig.class ?? null;\n\t\tthis.targetAriaExpanded = targetConfig.ariaExpanded ?? false;\n\n\t\tthis.onToggle =\n\t\t\ttypeof options.onToggle === 'function' ? options.onToggle : null;\n\t\tthis.onClose =\n\t\t\ttypeof options.onClose === 'function' ? options.onClose : null;\n\n\t\tthis.focusableElements = [];\n\t\tthis.keydownHandler = (e) => this.handleKeyDown(e);\n\t\tthis.focusTrapHandler = (e) => this.handleFocusTrap(e);\n\n\t\tthis.init();\n\t}\n\n\tinit() {\n\t\tif (!this.button) return console.error('Cannot find Burger button');\n\t\tthis.attachEventListeners();\n\t}\n\n\tisEtchEditor() {\n\t\tconst isInEditor =\n\t\t\twindow !== window.top && frameElement.id === 'etch-iframe';\n\t\treturn isInEditor;\n\t}\n\n\tisMenuOpen() {\n\t\tif (this.selfAriaExpanded) {\n\t\t\treturn this.button.getAttribute('aria-expanded') === 'true';\n\t\t}\n\t\treturn false;\n\t}\n\n\tresolveTarget(target) {\n\t\tif (target == null) return null;\n\n\t\tif (this.isEtchEditor()) return null;\n\n\t\tif (typeof target === 'string') {\n\t\t\tconst element = document.querySelector(target);\n\t\t\tif (!element) return console.error('Cannot find target element');\n\t\t\treturn element;\n\t\t}\n\n\t\tif (target instanceof HTMLElement) return target;\n\n\t\tconsole.error(\n\t\t\t'Invalid target — must be a selector string or HTMLElement'\n\t\t);\n\t\treturn null;\n\t}\n\n\tattachEventListeners() {\n\t\tthis.button.addEventListener('click', () => this.handleClick());\n\t}\n\n\thandleClick() {\n\t\tconst newState = this.getToggleState();\n\t\tthis.updateBurgerState(newState);\n\t\tthis.updateTargetState(newState);\n\n\t\tif (newState) {\n\t\t\tthis.setFocusTrap();\n\t\t} else {\n\t\t\tthis.removeFocusTrap();\n\t\t}\n\n\t\ttry {\n\t\t\tif (this.onToggle) this.onToggle(newState);\n\t\t\tif (!newState && this.onClose) this.onClose();\n\t\t} catch (error) {\n\t\t\tconsole.error('Error on callback:', error);\n\t\t}\n\t}\n\n\tcloseMenu() {\n      console.log('burger closeMenu called')\n\t\tthis.updateBurgerState(false);\n\t\tthis.updateTargetState(false);\n\t\tthis.removeFocusTrap();\n\t\tthis.button.focus();\n\n\t\ttry {\n\t\t\tif (this.onClose) this.onClose();\n\t\t} catch (error) {\n\t\t\tconsole.error('Error on callback:', error);\n\t\t}\n\t}\n\n\tgetToggleState() {\n\t\tif (this.selfAriaExpanded) {\n\t\t\tconst isOpen = this.button.getAttribute('aria-expanded') === 'true';\n\t\t\treturn !isOpen;\n\t\t}\n\n\t\treturn false;\n\t}\n\n\tgetAriaLabel() {\n\t\treturn this.button.getAttribute('aria-label') || '';\n\t}\n\n\tsetFocusableElements() {\n\t\tthis.focusableElements = Array.from(\n\t\t\tthis.target.querySelectorAll(\n\t\t\t\t'a, button, [tabindex]:not([tabindex=\"-1\"])'\n\t\t\t)\n\t\t).filter(\n\t\t\t(el) =>\n\t\t\t\t!el.disabled &&\n\t\t\t\tel.offsetParent !== null &&\n\t\t\t\tgetComputedStyle(el).visibility !== 'hidden'\n\t\t);\n\t}\n\n\tsetFocusTrap() {\n\t\tif (!this.target) return;\n\n\t\tthis.setFocusableElements();\n\n\t\tthis.target.addEventListener('keydown', this.keydownHandler, true);\n\t\tdocument.addEventListener('keydown', this.focusTrapHandler, true);\n\n\t\tthis.focusableElements[0]?.focus();\n\t}\n\n\tremoveFocusTrap() {\n\t\tif (this.target) {\n\t\t\tthis.target.removeEventListener(\n\t\t\t\t'keydown',\n\t\t\t\tthis.keydownHandler,\n\t\t\t\ttrue\n\t\t\t);\n\t\t}\n\t\tdocument.removeEventListener('keydown', this.focusTrapHandler, true);\n\t\tthis.focusableElements = [];\n\t}\n\n\tupdateAriaLabel(newState) {\n\t\tconst ariaLabel = this.getAriaLabel();\n\t\tif (!ariaLabel) return;\n\n\t\tconst match = ariaLabel.match(/^\\s*([^\\s]+)(.*)$/);\n\t\tconst rest = match[2];\n\t\tconst action = newState ? 'Close' : 'Open';\n\n\t\tthis.button.setAttribute('aria-label', `${action}${rest}`);\n\t}\n\n\tupdateBurgerState(newState) {\n\t\tif (this.selfAriaExpanded) {\n\t\t\tthis.button.setAttribute('aria-expanded', String(newState));\n\t\t}\n\t\tthis.updateAriaLabel(newState);\n\t}\n\n\tupdateTargetState(newState) {\n\t\tif (this.target == null) return;\n\t\tif (!this.target) {\n\t\t\tconsole.error('Cannot find target element');\n\t\t\treturn;\n\t\t}\n\n\t\tif (this.targetClass) {\n\t\t\tthis.target.classList.toggle(this.targetClass, newState);\n\t\t}\n\n\t\tif (this.targetAriaExpanded) {\n\t\t\tthis.target.setAttribute('aria-expanded', String(newState));\n\t\t}\n\t}\n\n\thandleKeyDown(e) {\n\t\tconst { key } = e;\n\n\t\tif (key === 'Escape' && this.isMenuOpen()) {\n             if (this.hasOpenSubmenus()) return;\n\t\t\te.preventDefault();\n\t\t\tthis.closeMenu();\n\t\t}\n\t}\n\n\thandleFocusTrap(e) {\n\t\tconst { key } = e;\n\n\t\tif (\n\t\t\t!this.isMenuOpen() ||\n\t\t\tkey !== 'Tab' ||\n\t\t\t!this.focusableElements.length\n\t\t)\n\t\t\treturn;\n\n\t\tconst focusedElement = document.activeElement;\n\t\tconst focusedIndex = this.focusableElements.indexOf(focusedElement);\n\n\t\tif (key.shiftKey) {\n\t\t\tif (focusedIndex === 0) {\n\t\t\t\te.preventDefault();\n\t\t\t\tthis.focusableElements[\n\t\t\t\t\tthis.focusableElements.length - 1\n\t\t\t\t]?.focus();\n\t\t\t}\n\t\t} else {\n\t\t\tif (focusedIndex === this.focusableElements.length - 1) {\n\t\t\t\te.preventDefault();\n\t\t\t\tthis.focusableElements[0]?.focus();\n\t\t\t}\n\t\t}\n\t}\n\n    hasOpenSubmenus() {\n      if (!this.target) return false;\n      const openSubmenus = this.target.querySelectorAll(\n          '.etch-nav__button--dropdown-toggle[aria-expanded=\"true\"], .etch-nav__button--flyout-toggle[aria-expanded=\"true\"]'\n      );\n      return openSubmenus.length > 0;\n    }\n}\n\n// etcNav parameter is not needed if the burger is not to work with the nav component\nfunction instantiateBurgerClass(etchNav, onClose) {\n\t// get etch burger element\n\tconst burgerBtn = document.querySelector('.etch-burger');\n\t// create etch burger instance with options\n\tconst burgerInstance = new EtchBurgerScript({\n\t\tbutton: burgerBtn,\n\t\ttarget: etchNav,\n\t\tselfAriaExpanded: true,\n\t\ttargetOptions: {\n\t\t\tariaExpanded: true\n\t\t},\n\t\tonClose\n\t});\n\n\t// use etchElements window object or create a new one if it doesn't exist\n\twindow.etchElements = window.etchElements || [];\n\t// assign etch burger instance to the window object\n\twindow.etchElements.etchBurger = burgerInstance;\n}\n\n/**\n * Check if the nav element exists\n * If the burger is not to work with the nav component, then the block of code bellow can be removed\n */\nconst etchNav = document.querySelector('[data-etch-nav=\"main\"]');\nif (!etchNav) {\n\tconsole.error('Burger cannot find Nav element');\n} else {\n\tinstantiateBurgerClass(etchNav, closeEtchNav);\n}\n\n/**\n * This function is created specifically to work with the nav component and call the closeAllNavs method to close all the nav areas ( dropdowns and flyouts )\n */\nfunction closeEtchNav() {\n\twindow.etchElements?.etchNav?.closeAllNavs();\n}\n\n/**\n * If the burger is not to used with the nav component then the code bellow can be uncommented\n */\n// instantiateBurgerClass();\n",
+      "stylesheets": [
+        {
+          "id": "cmpcss-sheet-mxmam3ju-3",
+          "name": "EtchBurgerComponent",
+          "rules": [
+            {
+              "selector": ".etch-burger",
+              "css": "--burger-width: 30px;\n--burger-line-thickness: 2px;\n--burger-line-spacing: 6px;\n--burger-dark-color: #fff;\n--transition-duration: 0.3s;\n--transition-timing-function: ease-in-out;\ninline-size: var(--burger-width);\nblock-size: calc(var(--burger-line-thickness) * 3 + var(--burger-line-spacing) * 2);\npadding: 8px 0 6px 0;\ncursor: pointer;\ndisplay: flex;\nalign-items: center;\njustify-content: center;\nbackground-color: transparent;\nborder: 0;\n/* Hide Burger above X breakpoint */\n@media (min-width: 768px) {\n  display: none;\n}\n.etch-burger__lines {\n  position: relative;\n  width: var(--burger-width);\n  height: var(--burger-line-thickness);\n  min-height: 0;\n  min-width: 0;\n  background: var(--burger-dark-color);\n  transition: transform var(--transition-duration) var(--transition-timing-function),\n      background var(--transition-duration) var(--transition-timing-function);\n  &::before, &::after {\n    content: '';\n    position: absolute;\n    left: 0;\n    width: 100%;\n    height: var(--burger-line-thickness);\n    background: var(--burger-dark-color);\n    transition: transform var(--transition-duration) var(--transition-timing-function),\n        opacity var(--transition-duration) var(--transition-timing-function);\n  }\n  &::before {\n    top: calc(-1 * (var(--burger-line-thickness) + var(--burger-line-spacing)));\n  }\n  &::after {\n    bottom: calc(-1 * (var(--burger-line-thickness) + var(--burger-line-spacing)));\n  }\n}\n/* Animated state */\n&[aria-expanded='true'] .etch-burger__lines {\n  background: transparent;\n  &::before {\n    transform: translateY(calc(var(--burger-line-thickness) + var(--burger-line-spacing))) rotate(45deg);\n  }\n  &::after {\n    transform: translateY(calc(-1 * (var(--burger-line-thickness) + var(--burger-line-spacing)))) rotate(-45deg);\n  }\n}"
+            }
+          ]
+        }
+      ]
     }
   ],
   "templates": [
@@ -1698,353 +2472,20 @@
           ]
         },
         {
-          "id": "header-mxl1dt7x-9188",
-          "tag": "header",
-          "attrs": {
-            "builder-data-element": "section"
-          },
+          "id": "div-mxmdo3yn-22074",
+          "tag": "div",
+          "component": "cmp-mxm9165u-1",
           "children": [
             {
-              "id": "a-mxl1dt7x-9189",
-              "tag": "a",
-              "attrs": {
-                "builder-data-element": "nav-skip",
-                "href": "#main",
-                "data-nav-part": "skip"
-              },
-              "text": "Skip to content",
-              "classes": [
-                "stacked-header__skip"
-              ]
+              "id": "div-mxmdo3yn-22075",
+              "tag": "div",
+              "component": "cmp-mxm93xxj-2"
             },
             {
-              "id": "div-mxl1dt7x-9190",
+              "id": "div-mxmdo3yn-22076",
               "tag": "div",
-              "attrs": {
-                "builder-data-element": "container"
-              },
-              "children": [
-                {
-                  "id": "nav-mxl1dt7x-9191",
-                  "tag": "nav",
-                  "attrs": {
-                    "builder-data-element": "nav",
-                    "aria-label": "Main",
-                    "data-nav-part": "nav"
-                  },
-                  "children": [
-                    {
-                      "id": "button-mxl1dt7x-9192",
-                      "tag": "button",
-                      "attrs": {
-                        "builder-data-element": "nav-toggle",
-                        "type": "button",
-                        "aria-expanded": "false",
-                        "aria-label": "Menu",
-                        "data-nav-part": "toggle"
-                      },
-                      "children": [
-                        {
-                          "id": "span-mxl1dt7y-9193",
-                          "tag": "span",
-                          "attrs": {
-                            "builder-data-element": "nav-burger",
-                            "aria-hidden": "true",
-                            "data-nav-part": "burger"
-                          },
-                          "classes": [
-                            "stacked-header__burger"
-                          ]
-                        }
-                      ],
-                      "classes": [
-                        "stacked-header__toggle"
-                      ]
-                    },
-                    {
-                      "id": "div-mxl1dt7y-9194",
-                      "tag": "div",
-                      "attrs": {
-                        "builder-data-element": "nav-scrim",
-                        "data-nav-part": "scrim"
-                      },
-                      "classes": [
-                        "stacked-header__scrim"
-                      ]
-                    },
-                    {
-                      "id": "div-mxl1dt7y-9195",
-                      "tag": "div",
-                      "attrs": {
-                        "builder-data-element": "nav-panel",
-                        "data-nav-part": "panel"
-                      },
-                      "children": [
-                        {
-                          "id": "ul-mxl1dt7y-9196",
-                          "tag": "ul",
-                          "attrs": {
-                            "builder-data-element": "nav-list",
-                            "data-nav-part": "list"
-                          },
-                          "children": [
-                            {
-                              "id": "li-mxl1dt7y-9207",
-                              "tag": "li",
-                              "attrs": {
-                                "builder-data-element": "nav-item",
-                                "data-nav-part": "item"
-                              },
-                              "children": [
-                                {
-                                  "id": "a-mxl1dt7y-9208",
-                                  "tag": "a",
-                                  "attrs": {
-                                    "builder-data-element": "nav-link",
-                                    "href": "/",
-                                    "data-nav-part": "link",
-                                    "data-link-page": "index"
-                                  },
-                                  "text": "Home",
-                                  "classes": [
-                                    "stacked-header__link"
-                                  ]
-                                }
-                              ],
-                              "classes": [
-                                "stacked-header__item"
-                              ],
-                              "name": "Nav item Home"
-                            },
-                            {
-                              "id": "li-mxl1dt7y-9209",
-                              "tag": "li",
-                              "attrs": {
-                                "builder-data-element": "nav-item",
-                                "data-nav-part": "item"
-                              },
-                              "children": [
-                                {
-                                  "id": "a-mxl1dt7y-9210",
-                                  "tag": "a",
-                                  "attrs": {
-                                    "builder-data-element": "nav-link",
-                                    "href": "/gallery",
-                                    "data-nav-part": "link",
-                                    "data-link-page": "gallery"
-                                  },
-                                  "text": "Gallery",
-                                  "classes": [
-                                    "stacked-header__link"
-                                  ]
-                                }
-                              ],
-                              "classes": [
-                                "stacked-header__item"
-                              ],
-                              "name": "Nav item Gallery"
-                            },
-                            {
-                              "id": "li-mxl1dt7y-9211",
-                              "tag": "li",
-                              "attrs": {
-                                "builder-data-element": "nav-item",
-                                "data-nav-part": "item"
-                              },
-                              "children": [
-                                {
-                                  "id": "a-mxl1dt7y-9212",
-                                  "tag": "a",
-                                  "attrs": {
-                                    "builder-data-element": "nav-link",
-                                    "href": "/cemeteries",
-                                    "data-nav-part": "link",
-                                    "data-link-page": "cemeteries"
-                                  },
-                                  "text": "Cemeteries",
-                                  "classes": [
-                                    "stacked-header__link"
-                                  ]
-                                }
-                              ],
-                              "classes": [
-                                "stacked-header__item"
-                              ],
-                              "name": "Nav item Cemeteries"
-                            },
-                            {
-                              "id": "li-mxl1dt7y-9197",
-                              "tag": "li",
-                              "attrs": {
-                                "builder-data-element": "nav-dropdown",
-                                "data-nav-part": "item"
-                              },
-                              "children": [
-                                {
-                                  "id": "button-mxl1dt7y-9198",
-                                  "tag": "button",
-                                  "attrs": {
-                                    "builder-data-element": "nav-trigger",
-                                    "type": "button",
-                                    "aria-expanded": "false",
-                                    "data-nav-part": "trigger"
-                                  },
-                                  "text": "Archived",
-                                  "children": [
-                                    {
-                                      "id": "svg-mxl1dt7y-9199",
-                                      "tag": "svg",
-                                      "attrs": {
-                                        "builder-data-element": "nav-caret",
-                                        "xmlns": "http://www.w3.org/2000/svg",
-                                        "viewBox": "0 0 24 24",
-                                        "fill": "none",
-                                        "stroke": "currentColor",
-                                        "stroke-width": "2",
-                                        "stroke-linecap": "round",
-                                        "stroke-linejoin": "round",
-                                        "aria-hidden": "true",
-                                        "focusable": "false",
-                                        "data-nav-part": "caret"
-                                      },
-                                      "html": "<path d=\"m6 9 6 6 6-6\" />",
-                                      "classes": [
-                                        "stacked-header__caret"
-                                      ]
-                                    }
-                                  ],
-                                  "classes": [
-                                    "stacked-header__trigger"
-                                  ]
-                                },
-                                {
-                                  "id": "ul-mxl1dt7y-9200",
-                                  "tag": "ul",
-                                  "attrs": {
-                                    "builder-data-element": "nav-sub",
-                                    "data-nav-part": "sub"
-                                  },
-                                  "children": [
-                                    {
-                                      "id": "li-mxl1dt7y-9201",
-                                      "tag": "li",
-                                      "attrs": {
-                                        "builder-data-element": "nav-item",
-                                        "data-nav-part": "item"
-                                      },
-                                      "children": [
-                                        {
-                                          "id": "a-mxl1dt7y-9202",
-                                          "tag": "a",
-                                          "attrs": {
-                                            "builder-data-element": "nav-link",
-                                            "href": "/coras/coras-photos",
-                                            "data-nav-part": "link",
-                                            "data-link-page": "coras/coras-photos"
-                                          },
-                                          "text": "Cora's Photos",
-                                          "classes": [
-                                            "stacked-header__link"
-                                          ]
-                                        }
-                                      ],
-                                      "classes": [
-                                        "stacked-header__item"
-                                      ]
-                                    },
-                                    {
-                                      "id": "li-mxl1dt7y-9203",
-                                      "tag": "li",
-                                      "attrs": {
-                                        "builder-data-element": "nav-item",
-                                        "data-nav-part": "item"
-                                      },
-                                      "children": [
-                                        {
-                                          "id": "a-mxl1dt7y-9204",
-                                          "tag": "a",
-                                          "attrs": {
-                                            "builder-data-element": "nav-link",
-                                            "href": "/gibbs/gibbs-photos",
-                                            "data-nav-part": "link",
-                                            "data-link-page": "gibbs/gibbs-photos"
-                                          },
-                                          "text": "Gibbs' Photos",
-                                          "classes": [
-                                            "stacked-header__link"
-                                          ]
-                                        }
-                                      ],
-                                      "classes": [
-                                        "stacked-header__item"
-                                      ]
-                                    },
-                                    {
-                                      "id": "li-mxl1dt7y-9205",
-                                      "tag": "li",
-                                      "attrs": {
-                                        "builder-data-element": "nav-item",
-                                        "data-nav-part": "item"
-                                      },
-                                      "children": [
-                                        {
-                                          "id": "a-mxl1dt7y-9206",
-                                          "tag": "a",
-                                          "attrs": {
-                                            "builder-data-element": "nav-link",
-                                            "href": "/smiths/smiths-photos",
-                                            "data-nav-part": "link",
-                                            "data-link-page": "smiths/smiths-photos"
-                                          },
-                                          "text": "Smith's Photos",
-                                          "classes": [
-                                            "stacked-header__link"
-                                          ]
-                                        }
-                                      ],
-                                      "classes": [
-                                        "stacked-header__item"
-                                      ]
-                                    }
-                                  ],
-                                  "classes": [
-                                    "stacked-header__sub"
-                                  ]
-                                }
-                              ],
-                              "classes": [
-                                "stacked-header__dropdown"
-                              ],
-                              "name": "Nav drop Archived"
-                            },
-                            {
-                              "id": "div-mxes59cn-140",
-                              "tag": "div",
-                              "component": "cmp-mx7k9uco-1"
-                            }
-                          ],
-                          "classes": [
-                            "stacked-header__list"
-                          ]
-                        }
-                      ],
-                      "classes": [
-                        "stacked-header__panel"
-                      ]
-                    }
-                  ],
-                  "classes": [
-                    "stacked-header__nav"
-                  ]
-                }
-              ],
-              "classes": [
-                "stacked-header__inner"
-              ]
+              "component": "cmp-mxmalzal-3"
             }
-          ],
-          "classes": [
-            "stacked-header"
           ]
         },
         {
@@ -2170,34 +2611,6 @@
             {
               "selector": ".main-site__nav",
               "css": "block-size: 54px;\nbackground: oklch(32.1% 0 0);\ncolor: white;\nalign-self: center;\njustify-content: center;\nalign-items: center;"
-            },
-            {
-              "selector": ".stacked-header",
-              "css": "padding-block: 5px;\npadding-inline: var(--site-padding, 1rem);\nbackground-color: #333333;\ncolor: white;\n@media (max-width: 900px) {\n  padding-block: var(--space-s, .75rem);\n  & button:not(.stacked-header__toggle) {\n    color: black;\n  }\n}"
-            },
-            {
-              "selector": ".stacked-header__inner",
-              "css": "inline-size: 100%;\nmax-inline-size: var(--content-width, 1280px);\nmargin-inline: auto;\ndisplay: grid;\njustify-items: center;\ngap: var(--space-s, .75rem);\n@media (max-width: 900px) {\n  grid-template-columns: 1fr auto;\n  align-items: center;\n  justify-items: stretch;\n}"
-            },
-            {
-              "selector": ".stacked-header__nav",
-              "css": "justify-content: center;\ninline-size: 100%;\npadding-block: var(--space-xs, .5rem);\n@media (max-width: 900px) {\n  inline-size: auto;\n  padding-block: 0;\n  border: 0;\n}"
-            },
-            {
-              "selector": ".stacked-header__list",
-              "css": "& a[aria-current] {\n  text-decoration: underline;\n  text-underline-offset: 5px;\n}\n@media (max-width: 900px) {\n  color: black;\n  & a, & button {\n    font-size: var(--text-m);\n  }\n  & a:hover {\n    color: #ea8578;\n  }\n  & a[aria-current] {\n    color: red;\n  }\n}"
-            },
-            {
-              "selector": ".stacked-header__toggle",
-              "css": "&[aria-expanded=\"true\"] {\n  color: black;\n}"
-            },
-            {
-              "selector": ".stacked-header__sub",
-              "css": "background-color: #333333;"
-            },
-            {
-              "selector": ".stacked-header__panel",
-              "css": "@media (max-width: 900px) {\n  .stacked-header__sub {\n    background-color: white;\n  }\n}"
             }
           ]
         }
@@ -10151,7 +10564,7 @@
                   "attrs": {}
                 },
                 {
-                  "id": "div-mxlzxm2v-10694",
+                  "id": "cmp-mxm6j641-22046",
                   "tag": "div",
                   "component": "cmp-mxkjlole-1"
                 }
@@ -14289,6 +14702,9 @@
     "public/scripts/nav.js": "a72c00765ce02ef4",
     "public/scripts/snippets/snip-mxizb16d-1.js": "b193a97589c0018b",
     "public/scripts/snippets/snip-mxizhaqn-2.js": "ff670d6e5c05648c",
+    "src/components/EtchBurgerComponent.astro": "3a91d8f765018105",
+    "src/components/EtchMenu.astro": "3472e2c6acfc6cac",
+    "src/components/EtchNavComponent.astro": "17d084d645697a67",
     "src/components/Filter.astro": "c5881c917c5c092b",
     "src/components/FilterNavigation.astro": "0c1f9ff73c48df21",
     "src/components/GalleryItemSimple.astro": "5267a576f1b5fc61",
@@ -14297,6 +14713,7 @@
     "src/components/SchemeSwitch.astro": "03f03b46c99640aa",
     "src/components/ScrollToTop.astro": "0dd412fcf2201c7c",
     "src/components/SiterealImage.astro": "5a86e99706fa5e59",
+    "src/components/SiterealMenu.astro": "1a4f483e74852ea7",
     "src/components/snippets/LeafletMapsFooterSnippet.astro": "8a988cce5631beb2",
     "src/components/snippets/LeafletMapsHeaderSnippet.astro": "124b99decfbb95c3",
     "src/data/sources/beat-the-heat.js": "f16ad4622be0805b",
@@ -14324,38 +14741,38 @@
     "src/data/sources/smiths-photos003.js": "2d3b703bae2acf8b",
     "src/data/sources/smiths-photos004.js": "8800b16b0cfcf22b",
     "src/data/sources/theodore-s-college-graduation.js": "27a90e8a93768ca4",
-    "src/layouts/Base.astro": "ea6ff9df03601b04",
+    "src/layouts/Base.astro": "ea8c283258f6bee3",
     "src/layouts/NotFound.astro": "b5da293840b4c942",
-    "src/pages/cemeteries.astro": "3c939b66911b3f1a",
-    "src/pages/coras/coras-flipbook.astro": "0852a5e88938d13b",
-    "src/pages/coras/coras-photos.astro": "b58788a886331003",
-    "src/pages/coras/coras-photos002.astro": "728a783647d7e4fa",
+    "src/pages/cemeteries.astro": "e29e8cfbbad6829c",
+    "src/pages/coras/coras-flipbook.astro": "0cc5c00055107ae2",
+    "src/pages/coras/coras-photos.astro": "786a9bca78383a5c",
+    "src/pages/coras/coras-photos002.astro": "128d131741255dab",
     "src/pages/coras/coras-photos003.astro": "be231b9e9cc388e6",
-    "src/pages/coras/coras-photos004.astro": "080e8401b225c616",
-    "src/pages/gallery.astro": "e63ef06d32135f03",
-    "src/pages/gibbs/gibbs-photos.astro": "206ec13ebcd40fb6",
-    "src/pages/gibbs/gibbs-photos002.astro": "cf8312d8947f26ba",
-    "src/pages/gibbs/gibbs-photos003.astro": "992bb0f7af0c7911",
-    "src/pages/gibbs/gibbs-photos004.astro": "ae39f75125455555",
-    "src/pages/gibbs/gibbs-photos005.astro": "0f8e7d7363f64b01",
-    "src/pages/index.astro": "e1e8da7a6e4fbcba",
-    "src/pages/news/beat-the-heat.astro": "6f8f60b793ae4897",
-    "src/pages/news/christmas-gather.astro": "d44de559f2952b6c",
-    "src/pages/news/christmas-hike-plus.astro": "c94ddb08a114793c",
-    "src/pages/news/family-get-together.astro": "a408bff7fc6a4e88",
-    "src/pages/news/may-walk-in-arrowhead-park.astro": "1ae73ec250516d47",
-    "src/pages/news/prince-edward-island.astro": "2accb887e1792df0",
-    "src/pages/news/quebec-2026.astro": "af5bd37bdf4ceb04",
-    "src/pages/news/theodores-college-graduation.astro": "0d794d116929acad",
-    "src/pages/smiths/smiths-photos.astro": "e7c6f6796759c9ab",
-    "src/pages/smiths/smiths-photos002.astro": "b8a18eb65077e9e4",
-    "src/pages/smiths/smiths-photos003.astro": "668c1ea6eb588510",
-    "src/pages/smiths/smiths-photos004.astro": "7f8d16fcccd205a2",
+    "src/pages/coras/coras-photos004.astro": "7b6ee122a7963f42",
+    "src/pages/gallery.astro": "d9d3d0bfe1c6919b",
+    "src/pages/gibbs/gibbs-photos.astro": "2ab38edc8595a3f3",
+    "src/pages/gibbs/gibbs-photos002.astro": "880596d26cc5c5b5",
+    "src/pages/gibbs/gibbs-photos003.astro": "a770a3e642bc1906",
+    "src/pages/gibbs/gibbs-photos004.astro": "4f83205ca4515761",
+    "src/pages/gibbs/gibbs-photos005.astro": "30d71300995cb9ed",
+    "src/pages/index.astro": "8b4e18e52de3ecad",
+    "src/pages/news/beat-the-heat.astro": "3d44c24e610766cf",
+    "src/pages/news/christmas-gather.astro": "bc368b3548fbcd5f",
+    "src/pages/news/christmas-hike-plus.astro": "14163c81dc9254c5",
+    "src/pages/news/family-get-together.astro": "d8c371dace1f9f6e",
+    "src/pages/news/may-walk-in-arrowhead-park.astro": "a372d2cb8601e246",
+    "src/pages/news/prince-edward-island.astro": "4fbd5992620bb0f8",
+    "src/pages/news/quebec-2026.astro": "41aeec8474db79f8",
+    "src/pages/news/theodores-college-graduation.astro": "0686f6ba2fea443c",
+    "src/pages/smiths/smiths-photos.astro": "46c43c0ceba40c59",
+    "src/pages/smiths/smiths-photos002.astro": "c1eba9b2c4bd21bf",
+    "src/pages/smiths/smiths-photos003.astro": "2e74f3720a333abd",
+    "src/pages/smiths/smiths-photos004.astro": "01f7a39856a3eb46",
     "src/snippets/snip-mxf6xw0n-1.html": "34efae3e4bf328ce",
     "src/snippets/snip-mxf79hol-2.html": "1af2247d6885b22c",
     "src/styles/generated/framework.css": "b25c8adebcce81f8",
     "src/styles/generated/global.css": "435efc90056d42ea",
     "src/styles/generated/reset.css": "0d701446b73740b0",
-    "src/styles/generated/templates/tpl-mxer7mgu-1.css": "275fec78e3d2cd2d"
+    "src/styles/generated/templates/tpl-mxer7mgu-1.css": "d1a73bb3000f3382"
   }
 }

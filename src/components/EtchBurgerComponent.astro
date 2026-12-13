@@ -1,0 +1,339 @@
+---
+---
+<div builder-data-element="div">
+  <button class="etch-burger" aria-expanded="false" aria-label="Open Navigation">
+    <span class="etch-burger__lines"></span>
+  </button>
+</div>
+<style>
+  /* EtchBurgerComponent */
+  .etch-burger {
+    --burger-width: 30px;
+    --burger-line-thickness: 2px;
+    --burger-line-spacing: 6px;
+    --burger-dark-color: #fff;
+    --transition-duration: 0.3s;
+    --transition-timing-function: ease-in-out;
+    inline-size: var(--burger-width);
+    block-size: calc(var(--burger-line-thickness) * 3 + var(--burger-line-spacing) * 2);
+    padding: 8px 0 6px 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    border: 0;
+    /* Hide Burger above X breakpoint */
+    @media (min-width: 768px) {
+      display: none;
+    }
+    .etch-burger__lines {
+      position: relative;
+      width: var(--burger-width);
+      height: var(--burger-line-thickness);
+      min-height: 0;
+      min-width: 0;
+      background: var(--burger-dark-color);
+      transition: transform var(--transition-duration) var(--transition-timing-function),
+          background var(--transition-duration) var(--transition-timing-function);
+      &::before, &::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        width: 100%;
+        height: var(--burger-line-thickness);
+        background: var(--burger-dark-color);
+        transition: transform var(--transition-duration) var(--transition-timing-function),
+            opacity var(--transition-duration) var(--transition-timing-function);
+      }
+      &::before {
+        top: calc(-1 * (var(--burger-line-thickness) + var(--burger-line-spacing)));
+      }
+      &::after {
+        bottom: calc(-1 * (var(--burger-line-thickness) + var(--burger-line-spacing)));
+      }
+    }
+    /* Animated state */
+    &[aria-expanded='true'] .etch-burger__lines {
+      background: transparent;
+      &::before {
+        transform: translateY(calc(var(--burger-line-thickness) + var(--burger-line-spacing))) rotate(45deg);
+      }
+      &::after {
+        transform: translateY(calc(-1 * (var(--burger-line-thickness) + var(--burger-line-spacing)))) rotate(-45deg);
+      }
+    }
+  }
+</style>
+<script>
+  // @ts-nocheck — JavaScript; begin the script with // @ts-check to have astro check read it
+  class EtchBurgerScript {
+  	constructor(options = {}) {
+  		this.button = options.button;
+  		this.target = this.resolveTarget(options.target);
+  		this.selfAriaExpanded = options.selfAriaExpanded ?? false;
+
+  		const targetConfig = options.targetOptions ?? {};
+  		this.targetClass = targetConfig.class ?? null;
+  		this.targetAriaExpanded = targetConfig.ariaExpanded ?? false;
+
+  		this.onToggle =
+  			typeof options.onToggle === 'function' ? options.onToggle : null;
+  		this.onClose =
+  			typeof options.onClose === 'function' ? options.onClose : null;
+
+  		this.focusableElements = [];
+  		this.keydownHandler = (e) => this.handleKeyDown(e);
+  		this.focusTrapHandler = (e) => this.handleFocusTrap(e);
+
+  		this.init();
+  	}
+
+  	init() {
+  		if (!this.button) return console.error('Cannot find Burger button');
+  		this.attachEventListeners();
+  	}
+
+  	isEtchEditor() {
+  		const isInEditor =
+  			window !== window.top && frameElement.id === 'etch-iframe';
+  		return isInEditor;
+  	}
+
+  	isMenuOpen() {
+  		if (this.selfAriaExpanded) {
+  			return this.button.getAttribute('aria-expanded') === 'true';
+  		}
+  		return false;
+  	}
+
+  	resolveTarget(target) {
+  		if (target == null) return null;
+
+  		if (this.isEtchEditor()) return null;
+
+  		if (typeof target === 'string') {
+  			const element = document.querySelector(target);
+  			if (!element) return console.error('Cannot find target element');
+  			return element;
+  		}
+
+  		if (target instanceof HTMLElement) return target;
+
+  		console.error(
+  			'Invalid target — must be a selector string or HTMLElement'
+  		);
+  		return null;
+  	}
+
+  	attachEventListeners() {
+  		this.button.addEventListener('click', () => this.handleClick());
+  	}
+
+  	handleClick() {
+  		const newState = this.getToggleState();
+  		this.updateBurgerState(newState);
+  		this.updateTargetState(newState);
+
+  		if (newState) {
+  			this.setFocusTrap();
+  		} else {
+  			this.removeFocusTrap();
+  		}
+
+  		try {
+  			if (this.onToggle) this.onToggle(newState);
+  			if (!newState && this.onClose) this.onClose();
+  		} catch (error) {
+  			console.error('Error on callback:', error);
+  		}
+  	}
+
+  	closeMenu() {
+        console.log('burger closeMenu called')
+  		this.updateBurgerState(false);
+  		this.updateTargetState(false);
+  		this.removeFocusTrap();
+  		this.button.focus();
+
+  		try {
+  			if (this.onClose) this.onClose();
+  		} catch (error) {
+  			console.error('Error on callback:', error);
+  		}
+  	}
+
+  	getToggleState() {
+  		if (this.selfAriaExpanded) {
+  			const isOpen = this.button.getAttribute('aria-expanded') === 'true';
+  			return !isOpen;
+  		}
+
+  		return false;
+  	}
+
+  	getAriaLabel() {
+  		return this.button.getAttribute('aria-label') || '';
+  	}
+
+  	setFocusableElements() {
+  		this.focusableElements = Array.from(
+  			this.target.querySelectorAll(
+  				'a, button, [tabindex]:not([tabindex="-1"])'
+  			)
+  		).filter(
+  			(el) =>
+  				!el.disabled &&
+  				el.offsetParent !== null &&
+  				getComputedStyle(el).visibility !== 'hidden'
+  		);
+  	}
+
+  	setFocusTrap() {
+  		if (!this.target) return;
+
+  		this.setFocusableElements();
+
+  		this.target.addEventListener('keydown', this.keydownHandler, true);
+  		document.addEventListener('keydown', this.focusTrapHandler, true);
+
+  		this.focusableElements[0]?.focus();
+  	}
+
+  	removeFocusTrap() {
+  		if (this.target) {
+  			this.target.removeEventListener(
+  				'keydown',
+  				this.keydownHandler,
+  				true
+  			);
+  		}
+  		document.removeEventListener('keydown', this.focusTrapHandler, true);
+  		this.focusableElements = [];
+  	}
+
+  	updateAriaLabel(newState) {
+  		const ariaLabel = this.getAriaLabel();
+  		if (!ariaLabel) return;
+
+  		const match = ariaLabel.match(/^\s*([^\s]+)(.*)$/);
+  		const rest = match[2];
+  		const action = newState ? 'Close' : 'Open';
+
+  		this.button.setAttribute('aria-label', `${action}${rest}`);
+  	}
+
+  	updateBurgerState(newState) {
+  		if (this.selfAriaExpanded) {
+  			this.button.setAttribute('aria-expanded', String(newState));
+  		}
+  		this.updateAriaLabel(newState);
+  	}
+
+  	updateTargetState(newState) {
+  		if (this.target == null) return;
+  		if (!this.target) {
+  			console.error('Cannot find target element');
+  			return;
+  		}
+
+  		if (this.targetClass) {
+  			this.target.classList.toggle(this.targetClass, newState);
+  		}
+
+  		if (this.targetAriaExpanded) {
+  			this.target.setAttribute('aria-expanded', String(newState));
+  		}
+  	}
+
+  	handleKeyDown(e) {
+  		const { key } = e;
+
+  		if (key === 'Escape' && this.isMenuOpen()) {
+               if (this.hasOpenSubmenus()) return;
+  			e.preventDefault();
+  			this.closeMenu();
+  		}
+  	}
+
+  	handleFocusTrap(e) {
+  		const { key } = e;
+
+  		if (
+  			!this.isMenuOpen() ||
+  			key !== 'Tab' ||
+  			!this.focusableElements.length
+  		)
+  			return;
+
+  		const focusedElement = document.activeElement;
+  		const focusedIndex = this.focusableElements.indexOf(focusedElement);
+
+  		if (key.shiftKey) {
+  			if (focusedIndex === 0) {
+  				e.preventDefault();
+  				this.focusableElements[
+  					this.focusableElements.length - 1
+  				]?.focus();
+  			}
+  		} else {
+  			if (focusedIndex === this.focusableElements.length - 1) {
+  				e.preventDefault();
+  				this.focusableElements[0]?.focus();
+  			}
+  		}
+  	}
+
+      hasOpenSubmenus() {
+        if (!this.target) return false;
+        const openSubmenus = this.target.querySelectorAll(
+            '.etch-nav__button--dropdown-toggle[aria-expanded="true"], .etch-nav__button--flyout-toggle[aria-expanded="true"]'
+        );
+        return openSubmenus.length > 0;
+      }
+  }
+
+  // etcNav parameter is not needed if the burger is not to work with the nav component
+  function instantiateBurgerClass(etchNav, onClose) {
+  	// get etch burger element
+  	const burgerBtn = document.querySelector('.etch-burger');
+  	// create etch burger instance with options
+  	const burgerInstance = new EtchBurgerScript({
+  		button: burgerBtn,
+  		target: etchNav,
+  		selfAriaExpanded: true,
+  		targetOptions: {
+  			ariaExpanded: true
+  		},
+  		onClose
+  	});
+
+  	// use etchElements window object or create a new one if it doesn't exist
+  	window.etchElements = window.etchElements || [];
+  	// assign etch burger instance to the window object
+  	window.etchElements.etchBurger = burgerInstance;
+  }
+
+  /**
+   * Check if the nav element exists
+   * If the burger is not to work with the nav component, then the block of code bellow can be removed
+   */
+  const etchNav = document.querySelector('[data-etch-nav="main"]');
+  if (!etchNav) {
+  	console.error('Burger cannot find Nav element');
+  } else {
+  	instantiateBurgerClass(etchNav, closeEtchNav);
+  }
+
+  /**
+   * This function is created specifically to work with the nav component and call the closeAllNavs method to close all the nav areas ( dropdowns and flyouts )
+   */
+  function closeEtchNav() {
+  	window.etchElements?.etchNav?.closeAllNavs();
+  }
+
+  /**
+   * If the burger is not to used with the nav component then the code bellow can be uncommented
+   */
+  // instantiateBurgerClass();
+</script>

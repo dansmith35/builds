@@ -1,0 +1,802 @@
+---
+---
+<div class="etch-nav" builder-data-element="div" aria-label="default menu" data-etch-nav="main" aria-expanded="false" data-nav-interaction="hover">
+  <ul class="etch-nav__list" builder-data-element="div">
+    <li class="etch-nav__item" builder-data-element="div">
+      <a class="etch-nav__link" builder-data-element="link" href="/">Home</a>
+    </li>
+    <li class="etch-nav__item" builder-data-element="div">
+      <a class="etch-nav__link" builder-data-element="link" href="/gallery">Gallery</a>
+    </li>
+    <li class="etch-nav__item" builder-data-element="div">
+      <a class="etch-nav__link" builder-data-element="link" href="/cemeteries">Cemeteries</a>
+    </li>
+    <li class="etch-nav__item--has-dropdown etch-nav__item" builder-data-element="div">
+      <button class="etch-nav__button etch-nav__button--dropdown-toggle" aria-label="open Archived navigation" tabindex="0" aria-expanded="false" aria-haspopup="true" title="Archived">
+        <span>Archived</span>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" data-etch-context="eyJyZWYiOiJ1cTBxcTFhIn0="><path fill="currentColor" d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71L8.46 9.17a1 1 0 0 0-1.41 0a1 1 0 0 0 0 1.42l4.24 4.24a1 1 0 0 0 1.42 0L17 10.59a1 1 0 0 0 0-1.42"> </path>
+  </svg>
+      </button>
+      <ul class="etch-nav__dropdown" builder-data-element="div">
+        <li class="etch-nav__item" builder-data-element="div">
+          <a class="etch-nav__link" builder-data-element="link" href="/coras/coras-photos">Cora's Photots</a>
+        </li>
+        <li class="etch-nav__item" builder-data-element="div">
+          <a class="etch-nav__link" builder-data-element="link" href="/gibbs/gibbs-photos">Gibbs' Photots</a>
+        </li>
+        <li class="etch-nav__item" builder-data-element="div">
+          <a class="etch-nav__link" builder-data-element="link" href="/smiths/smiths-photos">Smith's Photots</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+<style>
+  /* EtchNavComponent */
+  .etch-nav {
+    /* Nav */
+    --nav-background-color: #333;
+    --nav-foreground-color: #fff;
+    --nav-mobile-background-color: #333;
+    --nav-z-index: 999;
+    /* Nav List */
+    --nav-list-style: none;
+    --nav-list-padding: 0;
+    --nav-list-margin: 0;
+    /* Nav Items */
+    --nav-item-block-padding: 0.5rem;
+    --nav-item-inline-padding: 1rem;
+    --nav-item-padding: var(--nav-item-block-padding) var(--nav-item-inline-padding);
+    --nav-item-focus-line: 2px;
+    --nav-item-focus-outline-color: var(--nav-foreground-color);
+    --transition-duration: 0.3s;
+    --transition-timing-function: ease-in-out;
+    --nav-item-icon-rotation: 180deg;
+    /* Nav Current Active Item */
+    --nav-item-current-active-decoration: underline;
+    --nav-item-current-active-offset: 5px;
+    /* Nav Button Icons */
+    --nav-button-icon-size: 20px;
+    /* Nav Links */
+    --nav-link-padding: 0.5em 1em;
+    --nav-link-color: var(--nav-foreground-color);
+    --nav-link-color-contrast: var(--nav-background-color);
+    --nav-link-color-hover: var(--primary, #444);
+    --nav-link-background-hover: transparent;
+    /* Nav Dropdowns and flyouts */
+    --nav-dropdown-background: var(--nav-background-color);
+    --nav-flyout-background: var(--nav-background-color);
+    --nav-flyout-icon-desktop-initial-angle: -90deg;
+    --nav-flyout-icon-desktop-rotation: 90deg;
+    /* Set header to relative */
+    header:has(&) {
+      position: relative;
+    }
+    background-color: var(--nav-background-color);
+    display: none;
+    z-index: var(--nav-z-index);
+    &[aria-expanded='true'] {
+      --nav-background-color: var(--nav-mobile-background-color);
+      display: flex;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+    }
+    :where(.etch-nav__list) {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      margin: var(--nav-list-margin);
+      padding: var(--nav-list-padding);
+      list-style: var(--nav-list-style);
+    }
+    :where(.etch-nav__list, .etch-nav__dropdown, .etch-nav__flyout) {
+      margin: var(--nav-list-margin);
+      padding: var(--nav-list-padding);
+      list-style: var(--nav-list-style);
+    }
+    :where(.etch-nav__item) {
+      display: flex;
+      flex-direction: column;
+    }
+    :where(.etch-nav__link:focus, .etch-nav__link:focus-visible, .etch-nav__button:focus, .etch-nav__button:focus-visible) {
+      outline: var(--nav-item-focus-line) solid var(--nav-item-focus-outline-color);
+    }
+    :where(.etch-nav__item .etch-nav__link, .etch-nav__item .etch-nav__button) {
+      text-decoration: none;
+      color: var(--nav-link-color);
+      padding: var(--nav-item-padding);
+    }
+    :where(.etch-nav__link[aria-current='page']) {
+      text-decoration: var(--nav-item-current-active-decoration);
+      text-underline-offset: var(--nav-item-current-active-offset);
+    }
+    :where(.etch-nav__button) {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: var(--nav-link-color);
+      svg {
+        width: var(--nav-button-icon-size);
+        min-width: var(--nav-button-icon-size);
+        /* There seems to be some issue with etch.reset and max-width 100%*/
+        height: var(--nav-button-icon-size);
+        transition: transform var(--transition-duration) var(--transition-timing-function);
+      }
+    }
+    :where(.etch-nav__button--dropdown-toggle[aria-expanded='true'] svg, .etch-nav__button--flyout-toggle[aria-expanded='true'] svg) {
+      transform: rotate(var(--nav-item-icon-rotation));
+    }
+    :where(.etch-nav__item:hover > .etch-nav__link, .etch-nav__item:hover > .etch-nav__button[aria-expanded='true']) {
+      color: var(--nav-link-color-hover);
+      background-color: var(--nav-link-background-hover);
+    }
+    :where(.etch-nav__item--has-dropdown, .etch-nav__item--has-flyout) {
+      position: relative;
+    }
+    :where(.etch-nav__dropdown) {
+      position: relative;
+      background-color: var(--nav-dropdown-background);
+      transition: max-height calc(var(--transition-duration) / 2) var(--transition-timing-function),
+          opacity var(--transition-duration) var(--transition-timing-function),
+          visibility var(--transition-duration) var(--transition-timing-function);
+    }
+    :where(.etch-nav__button--dropdown-toggle[aria-expanded='false'] ~ .etch-nav__dropdown, .etch-nav__button--flyout-toggle[aria-expanded='false'] ~ .etch-nav__flyout) {
+      opacity: 0;
+      pointer-events: none;
+      visibility: hidden;
+      transition: max-height var(--transition-duration) var(--transition-timing-function),
+          opacity var(--transition-duration) var(--transition-timing-function),
+          visibility var(--transition-duration) var(--transition-timing-function);
+    }
+    :where(.etch-nav__flyout) {
+      background-color: var(--nav-flyout-background);
+      transition: max-height calc(var(--transition-duration) / 2) var(--transition-timing-function),
+          opacity var(--transition-duration) var(--transition-timing-function),
+          visibility var(--transition-duration) var(--transition-timing-function);
+    }
+    /* Set the desired breakpoint */
+    @media (min-width: 768px) {
+      display: flex;
+      :where(.etch-nav__item) {
+        text-wrap: nowrap;
+      }
+      :where(.etch-nav__list) {
+        flex-direction: row;
+        align-items: center;
+      }
+      :where(.etch-nav__button:nth-child(2)) {
+        padding-inline: 0 var(--nav-item-horizontal-padding);
+      }
+      :where(.etch-nav__dropdown) {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        overflow: inherit;
+        max-height: 0;
+        /* desktop flicker fix */
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      }
+      :where(.etch-nav__button--flyout-toggle svg) {
+        transform: rotate(var(--nav-flyout-icon-desktop-initial-angle));
+      }
+      :where(.etch-nav__button--flyout-toggle[aria-expanded='true'] svg) {
+        transform: rotate(var(--nav-flyout-icon-desktop-rotation));
+      }
+      :where(.etch-nav__flyout) {
+        position: absolute;
+        top: 0;
+        left: 100%;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      }
+    }
+  }
+
+  .etch-nav__button {
+    background-color: transparent;
+    border: 0px;
+    font-size: 18px;
+  }
+</style>
+<script>
+  // @ts-nocheck — JavaScript; begin the script with // @ts-check to have astro check read it
+  class EtchNavScript {
+  	constructor(navElement, options = {}) {
+  		this.navEl = navElement;
+  		this.options = options;
+  		this.hoverTimeouts = new Map();
+  		this.isTouchDevice = this.detectTouchDevice();
+  		this.init();
+  	}
+
+  	detectTouchDevice() {
+  		return 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+  	}
+
+  	init() {
+  		if (!this.navEl) return console.error('Cannot find Nav element');
+
+  		this.navList = this.getNavList();
+  		this.topLevelNavItems = this.getTopLevelNavItems(this.navList);
+  		this.setTabIndex(this.topLevelNavItems);
+
+  		this.interactionMode = this.navEl.dataset?.navInteraction || 'hover';
+
+  		[this.dropdownButtons, this.flyoutButtons] = this.getButtons(
+  			this.navList
+  		);
+  		[this.dropdownNav, this.flyoutNav] = this.getAreaNav(this.navList);
+
+  		this.setButtonNavMap();
+  		this.buildFocusMaps();
+
+  		this.attachEventListeners();
+  		this.setInitialNavStates();
+
+  		if (this.isAriaCurrentPageEnabled()) {
+  			this.setAriaCurrentPage();
+  		}
+  	}
+
+  	getNavList() {
+  		return this.navEl.querySelector('.etch-nav__list');
+  	}
+
+  	getAriaCurrentPageConfig() {
+  		const value = this.options?.ariaCurrentPage;
+
+  		if (value === true)
+  			return {
+  				enabled: true,
+  				homePage: true
+  			};
+
+  		if (value && typeof value === 'object')
+  			return {
+  				enabled: true,
+  				homePage: value.homePage === false ? false : true
+  			};
+
+  		return {
+  			enabled: false
+  		};
+  	}
+
+  	setAriaCurrentPage() {
+  		const { homePage } = this.getAriaCurrentPageConfig();
+
+  		const currentUrl = this.normalizeUrl(window.location.href);
+  		const homepageUrl = this.normalizeUrl(window.location.origin);
+
+  		if (!homePage && currentUrl === homepageUrl) return;
+
+  		const navLinks = this.topLevelNavItems.filter(
+  			(el) =>
+  				el.classList.contains('etch-nav__link') &&
+  				el.hasAttribute('href')
+  		);
+
+  		for (const item of navLinks) {
+  			const itemUrl = this.normalizeUrl(
+  				new URL(item.href, window.location.origin).href
+  			);
+  			if (itemUrl === currentUrl) {
+  				item.setAttribute('aria-current', 'page');
+  				break;
+  			}
+  		}
+  	}
+
+  	isAriaCurrentPageEnabled() {
+  		return this.getAriaCurrentPageConfig().enabled;
+  	}
+
+  	normalizeUrl(url) {
+  		let normalized = url.replace(/\/+$/, '');
+  		if (normalized === window.location.origin) {
+  			normalized += '/';
+  		}
+  		return normalized;
+  	}
+
+  	getTopLevelNavItems(navList) {
+  		return Array.from(navList.children).flatMap((li) =>
+  			Array.from(li.children).filter(
+  				(el) =>
+  					el.classList.contains('etch-nav__link') ||
+  					el.classList.contains('etch-nav__button')
+  			)
+  		);
+  	}
+
+  	getButtons(navList) {
+  		return [
+  			Array.from(
+  				navList.querySelectorAll('.etch-nav__button--dropdown-toggle')
+  			),
+  			Array.from(
+  				navList.querySelectorAll('.etch-nav__button--flyout-toggle')
+  			)
+  		];
+  	}
+
+  	getAreaNav(navList) {
+  		return [
+  			Array.from(navList.querySelectorAll('.etch-nav__dropdown')),
+  			Array.from(navList.querySelectorAll('.etch-nav__flyout'))
+  		];
+  	}
+
+  	getFocusableAreaElements(areaNav) {
+  		return Array.from(areaNav.children).flatMap((li) =>
+  			Array.from(
+  				li.querySelectorAll(
+  					':scope > a, :scope > button, :scope > [tabindex]:not([tabindex="-1"])'
+  				)
+  			)
+  		);
+  	}
+
+  	getOpenFlyoutsInDropdown(dropdown) {
+  		const flyouts = dropdown.querySelectorAll('.etch-nav__flyout');
+  		return Array.from(flyouts).filter((flyout) => {
+  			const button = this.areaTriggerMap.get(flyout);
+  			return button?.getAttribute('aria-expanded') === 'true';
+  		});
+  	}
+
+  	getOpenNavFromButton(button) {
+  		const nav = this.buttonNavMap.get(button);
+  		const isOpen = button.getAttribute('aria-expanded') === 'true';
+  		return isOpen ? nav : null;
+  	}
+
+  	getContextForTarget(target) {
+  		const area = this.elementAreaMap.get(target);
+  		if (!area) {
+  			return {
+  				type: 'top-level',
+  				items: this.topLevelNavItems,
+  				area: null
+  			};
+  		}
+  		const items = this.areaFocusMap.get(area);
+  		const type = area.classList.contains('etch-nav__flyout')
+  			? 'flyout'
+  			: 'dropdown';
+  		return { type, items, area };
+  	}
+
+  	getParentDropdown(element) {
+  		let parent = element.parentElement;
+  		while (parent) {
+  			if (parent.classList.contains('etch-nav__dropdown')) return parent;
+  			parent = parent.parentElement;
+  		}
+  		return null;
+  	}
+
+  	setTabIndex(items) {
+  		items.forEach((el) => el.setAttribute('tabindex', '0'));
+  	}
+
+  	setButtonNavMap() {
+  		this.buttonNavMap = new Map();
+
+  		this.dropdownButtons?.forEach((button) => {
+  			const li = button.closest('li');
+  			const dropdown = this.dropdownNav.find(
+  				(m) => m.closest('li') === li
+  			);
+  			if (dropdown) this.buttonNavMap.set(button, dropdown);
+  		});
+
+  		this.flyoutButtons?.forEach((button) => {
+  			const li = button.closest('li');
+  			const flyout = this.flyoutNav.find((m) => m.closest('li') === li);
+  			if (flyout) this.buttonNavMap.set(button, flyout);
+  		});
+  	}
+
+  	setAreaNavState(button, open) {
+  		const nav = this.buttonNavMap.get(button);
+  		if (!nav) return;
+
+  		button.setAttribute('aria-expanded', String(open));
+
+  		if (open) {
+  			this.setExpandedNavHeight(nav);
+  		} else {
+  			this.setCollapsedNavHeight(nav);
+
+  			if (nav.classList.contains('etch-nav__dropdown')) {
+  				const openFlyouts = this.getOpenFlyoutsInDropdown(nav);
+  				for (const flyout of openFlyouts) {
+  					const flyoutButton = this.areaTriggerMap.get(flyout);
+  					flyoutButton?.setAttribute('aria-expanded', 'false');
+                    flyout.style.maxHeight = '0px';
+  				}
+  			}
+
+  		}
+
+  		if (nav.classList.contains('etch-nav__flyout')) {
+  			this.calculateDropdownExtraHeight(nav);
+  		}
+  	}
+
+  	setInitialNavStates() {
+  		for (const [button] of this.buttonNavMap.entries()) {
+  			const isOpen = button.getAttribute('aria-expanded') === 'true';
+  			this.setAreaNavState(button, isOpen);
+  		}
+  	}
+
+  	setExpandedNavHeight(nav) {
+  		const height = this.calculateNavHeight(nav);
+  		nav.style.maxHeight = '0px';
+  		nav.offsetHeight; // force reflow
+  		nav.style.maxHeight = `${height}px`;
+  	}
+
+  	setCollapsedNavHeight(nav) {
+  		nav.style.maxHeight = `${nav.scrollHeight}px`;
+  		nav.offsetHeight; // force reflow
+  		nav.style.maxHeight = '0px';
+  	}
+
+  	buildFocusMaps() {
+  		this.areaFocusMap = new Map();
+  		this.areaTriggerMap = new Map();
+  		this.elementAreaMap = new Map();
+
+  		for (const el of this.topLevelNavItems) {
+  			this.elementAreaMap.set(el, undefined);
+  		}
+
+  		[...this.dropdownNav, ...this.flyoutNav].forEach((nav) => {
+  			const button = [...this.buttonNavMap.entries()].find(
+  				([, m]) => m === nav
+  			)?.[0];
+  			if (!button) return;
+
+  			const items = this.getFocusableAreaElements(nav);
+
+  			this.areaFocusMap.set(nav, items);
+  			this.areaTriggerMap.set(nav, button);
+
+  			for (const item of items) {
+  				this.elementAreaMap.set(item, nav);
+  			}
+  		});
+  	}
+
+  	calculateNavHeight(nav) {
+  		if (nav.classList.contains('etch-nav__flyout')) {
+  			return nav.scrollHeight;
+  		}
+
+  		const dropdownMaxHeight = nav.style.maxHeight;
+  		nav.style.maxHeight = 'none';
+  		let totalHeight = nav.scrollHeight;
+  		nav.style.maxHeight = dropdownMaxHeight;
+
+  		const openFlyouts = this.getOpenFlyoutsInDropdown(nav);
+  		for (const flyout of openFlyouts) {
+  			totalHeight += flyout.scrollHeight;
+  		}
+
+  		return totalHeight;
+  	}
+
+  	// This method matches the dropdown height when a flyout is opened
+  	calculateDropdownExtraHeight(flyout) {
+  		const parentDropdown = this.getParentDropdown(flyout);
+  		if (!parentDropdown) return;
+
+  		const button = this.areaTriggerMap.get(parentDropdown);
+  		if (button?.getAttribute('aria-expanded') === 'true') {
+  			const height = this.calculateNavHeight(parentDropdown);
+  			parentDropdown.style.maxHeight = `${height}px`;
+  		}
+  	}
+
+  	toggleAreaNav(button) {
+  		this.clearHoverTimeout(button);
+
+  		const isOpen = button.getAttribute('aria-expanded') === 'true';
+  		this.setAreaNavState(button, !isOpen);
+  		if (!isOpen) {
+  			this.closeSiblingNav(button);
+  			this.handleMobileMenuFocus(button);
+  		}
+  	}
+
+  	handleMobileMenuFocus(button) {
+  		const isMobileMenuOpen =
+  			this.navEl.getAttribute('aria-expanded') === 'true';
+  		if (!isMobileMenuOpen) return;
+
+  		const nav = this.buttonNavMap.get(button);
+  		const items = this.areaFocusMap.get(nav);
+  		if (!items?.length) return;
+
+  		const focusFirstItem = () => {
+  			items[0].focus();
+  		};
+
+  		const removeListeners = () => {
+  			nav.removeEventListener('transitionend', focusFirstItem);
+  			nav.removeEventListener('animationend', focusFirstItem);
+  		};
+
+  		nav.addEventListener('transitionend', focusFirstItem, { once: true });
+  		nav.addEventListener('animationend', focusFirstItem, { once: true });
+
+  		setTimeout(() => {
+  			removeListeners();
+  			focusFirstItem();
+  		}, 100);
+  	}
+
+  	closeSiblingNav(currentButton) {
+  		for (const [button] of this.buttonNavMap.entries()) {
+  			if (
+  				button !== currentButton &&
+  				button.closest('ul') === currentButton.closest('ul') &&
+  				button.getAttribute('aria-expanded') === 'true'
+  			) {
+  				this.setAreaNavState(button, false);
+  			}
+  		}
+  	}
+
+  	closeAllNavs() {
+  		for (const [button] of this.buttonNavMap.entries()) {
+  			this.setAreaNavState(button, false);
+  		}
+  	}
+
+  	closeNavAndReturnFocus(area) {
+        console.log('closeNavAndReturnFocus called')
+  		const button = this.areaTriggerMap.get(area);
+  		if (button) {
+  			this.setAreaNavState(button, false);
+  			button.focus();
+  		}
+  	}
+
+  	focusFirstChildNavItemIfOpen(button) {
+  		const nav = this.getOpenNavFromButton(button);
+  		if (!nav) return { focused: false, type: null };
+
+  		const items = this.areaFocusMap.get(nav);
+  		if (items?.length) items[0].focus();
+
+  		const type = nav.classList.contains('etch-nav__flyout')
+  			? 'flyout'
+  			: 'dropdown';
+  		return { focused: true, type };
+  	}
+
+  	moveFocus(items, direction) {
+  		const active = document.activeElement;
+  		let index = items.indexOf(active);
+  		if (index === -1) index = 0;
+
+  		let next = index + direction;
+  		if (next >= items.length) next = 0;
+  		if (next < 0) next = items.length - 1;
+
+  		items[next]?.focus?.();
+  	}
+
+  	handleFocusIn(e) {
+  		const newlyFocusedElement = e.target;
+  		const isTopLevelItem =
+  			this.topLevelNavItems.includes(newlyFocusedElement);
+
+  		const isInOpenNav = [...this.buttonNavMap.entries()].some(
+  			([btn, nav]) => {
+  				const isButtonOpen =
+  					btn.getAttribute('aria-expanded') === 'true';
+  				const isWithinNav =
+  					nav.contains(newlyFocusedElement) ||
+  					btn === newlyFocusedElement;
+
+  				return isButtonOpen && isWithinNav;
+  			}
+  		);
+
+  		if (isTopLevelItem && !isInOpenNav) {
+  			this.closeAllNavs();
+  		}
+  	}
+
+  	attachEventListeners() {
+  		this.attachClickEventListeners();
+  		this.attachHoverEventListeners();
+
+  		this.navEl.addEventListener('keydown', (e) => this.handleKeyDown(e));
+  		this.navEl.addEventListener('focusin', (e) => this.handleFocusIn(e));
+
+  		if (['click', 'click-sub-hover'].includes(this.interactionMode)) {
+  			this.attachClickOutsideListener();
+  		}
+  	}
+
+  	attachClickEventListeners() {
+  		[...this.dropdownButtons, ...this.flyoutButtons].forEach((btn) =>
+  			btn.addEventListener('click', () => this.toggleAreaNav(btn))
+  		);
+  	}
+
+  	attachHoverEventListeners() {
+  		if (this.isTouchDevice || this.interactionMode === 'click') return;
+
+  		const buttonsToHover =
+  			this.interactionMode === 'click-sub-hover'
+  				? this.flyoutButtons
+  				: [...this.dropdownButtons, ...this.flyoutButtons];
+
+  		buttonsToHover.forEach((button) => {
+  			const nav = this.buttonNavMap.get(button);
+  			if (!nav) return;
+
+  			const clear = () => this.clearHoverTimeout(button);
+  			const schedule = () => this.scheduleHoverTimeout(button, nav);
+
+  			button.addEventListener('mouseenter', () => {
+  				const isOpen = button.getAttribute('aria-expanded') === 'true';
+  				if (!isOpen) this.setAreaNavState(button, true);
+  			});
+
+  			button.addEventListener('mouseleave', schedule);
+  			nav.addEventListener('mouseleave', schedule);
+  			nav.addEventListener('mouseenter', clear);
+  		});
+  	}
+
+  	attachClickOutsideListener() {
+  		this._onClickOutside = (e) => {
+  			if (!this.navEl.contains(e.target)) {
+  				this.closeAllNavs();
+  			}
+  		};
+
+  		document.addEventListener('click', this._onClickOutside);
+  	}
+
+  	scheduleHoverTimeout(button, nav) {
+  		this.clearHoverTimeout(button);
+
+  		const timeout = setTimeout(() => {
+  			const isHovering =
+  				button.matches(':hover') ||
+  				nav.matches(':hover') ||
+  				nav.contains(document.querySelector(':hover'));
+
+  			if (!isHovering) this.setAreaNavState(button, false);
+  			this.hoverTimeouts.delete(button);
+  		}, 25);
+
+  		this.hoverTimeouts.set(button, timeout);
+  	}
+
+  	clearHoverTimeout(button) {
+  		if (this.hoverTimeouts.has(button)) {
+  			clearTimeout(this.hoverTimeouts.get(button));
+  			this.hoverTimeouts.delete(button);
+  		}
+  	}
+
+  	handleKeyDown(e) {
+  		const { key, target } = e;
+  		const { type, items, area } = this.getContextForTarget(target);
+
+  		switch (key) {
+  			case 'ArrowRight':
+  			case 'ArrowLeft':
+  			case 'ArrowUp':
+  			case 'ArrowDown':
+  				e.preventDefault();
+  				this.handleDirectionalArrow(key, type, items, target, area);
+  				break;
+  			case 'Tab':
+  				if (e.shiftKey && area && items.indexOf(target) === 0) {
+  					e.preventDefault();
+  					this.closeNavAndReturnFocus(area);
+  				}
+  				break;
+  			case 'Enter':
+  			case ' ':
+  				if (this.buttonNavMap.has(target)) {
+  					e.preventDefault();
+  					this.toggleAreaNav(target);
+  				}
+  				break;
+  			case 'Escape':
+  				e.preventDefault();
+                  e.stopPropagation();
+  				this.handleEscapeKey(area);
+  				break;
+  		}
+  	}
+
+  	handleEscapeKey(area) {
+  		if (area) {
+            console.log('area is', area)
+  			this.closeNavAndReturnFocus(area);
+  		} else {
+            console.log('area should not be')
+  			this.closeAllNavs();
+  		}
+  	}
+
+  	handleDirectionalArrow(key, type, items, target, area) {
+  		const index = items.indexOf(target);
+  		const isFirst = index === 0;
+
+  		switch (key) {
+  			case 'ArrowRight':
+  				if (type === 'top-level' || type === 'flyout') {
+  					this.moveFocus(items, 1);
+  				} else if (type === 'dropdown') {
+  					const { focused, type: nextType } =
+  						this.focusFirstChildNavItemIfOpen(target);
+  					if (!focused || nextType !== 'flyout')
+  						this.moveFocus(items, 1);
+  				}
+  				break;
+  			case 'ArrowLeft':
+  				if (type === 'top-level' || type === 'dropdown') {
+  					this.moveFocus(items, -1);
+  				} else if (type === 'flyout') {
+  					if (!isFirst) this.moveFocus(items, -1);
+  					else this.closeNavAndReturnFocus(area);
+  				}
+  				break;
+  			case 'ArrowUp':
+  				if (type === 'dropdown') {
+  					if (!isFirst) this.moveFocus(items, -1);
+  					else this.closeNavAndReturnFocus(area);
+  				} else if (type === 'flyout') {
+  					this.moveFocus(items, -1);
+  				}
+  				break;
+  			case 'ArrowDown':
+  				if (type === 'top-level') {
+  					this.focusFirstChildNavItemIfOpen(target);
+  				} else {
+  					this.moveFocus(items, 1);
+  				}
+  				break;
+  		}
+  	}
+  }
+
+  function instantiateNavClass(options = {}) {
+  	// etch nav element ( if you changed the data-etch-nav attribute value in html, it need to be reflected here as well)
+  	const navEl = document.querySelector('[data-etch-nav="main"]');
+
+  	if (!navEl) {
+  		console.error(
+  			'Cannot find Nav element, is the [data-etch-nav=""] attribute correct?'
+  		);
+  		return;
+  	}
+
+  	// create an instance of the nav script
+  	const navInstance = new EtchNavScript(navEl, options);
+
+  	// use etchElements window object or create a new one if doesnt exist
+  	window.etchElements = window.etchElements || [];
+  	// create an instance of navInstance on the window
+  	window.etchElements.etchNav = navInstance;
+  }
+
+  instantiateNavClass({
+  	ariaCurrentPage: true
+  });
+</script>

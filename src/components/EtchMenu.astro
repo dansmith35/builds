@@ -1,0 +1,29 @@
+---
+---
+<section class="header-section" builder-data-element="section">
+  <a builder-data-element="nav-skip" href="#main" data-nav-part="skip">Skip to content</a>
+  <div class="header-inner" builder-data-element="container">
+    <slot />
+  </div>
+</section>
+<style>
+  /* Etch Menu */
+  .header-section {
+    padding-block: 0;
+    padding-inline: 0;
+  }
+
+  .header-inner {
+    display: flex;
+    flex-direction: row;
+    gap: 1em;
+    justify-content: center;
+    background-color: #333333;
+    inline-size: 100vw;
+    max-width: 100vw;
+    padding-block: 7px;
+    @media (width < 768px) {
+      padding-block: 9px;
+    }
+  }
+</style>
