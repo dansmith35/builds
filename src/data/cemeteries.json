@@ -2,7 +2,7 @@
   {
     "id": "image001",
     "group": "group001",
-    "permalink": "/uploads/cemetery001.jpg",
+    "permalink": "/family/cemeteries/cemetery001.jpg",
     "image_alt": "Family Tombstone Photo",
     "description": "",
     "videoLink": "",
@@ -12,7 +12,7 @@
   {
     "id": "image002",
     "group": "group001",
-    "permalink": "/uploads/cemetery002.jpg",
+    "permalink": "/family/cemeteries/cemetery002.jpg",
     "image_alt": "Family Tombstone Photo",
     "description": "",
     "videoLink": "",
@@ -22,7 +22,7 @@
   {
     "id": "image003",
     "group": "group001",
-    "permalink": "/uploads/cemetery003.jpg",
+    "permalink": "/family/cemeteries/cemetery003.jpg",
     "image_alt": "Family Tombstone Photo",
     "description": "",
     "videoLink": "",
@@ -32,7 +32,7 @@
   {
     "id": "image004",
     "group": "group001",
-    "permalink": "/uploads/cemetery004.jpg",
+    "permalink": "/family/cemeteries/cemetery004.jpg",
     "image_alt": "Family Tombstone Photo",
     "description": "",
     "videoLink": "",
@@ -42,7 +42,7 @@
   {
     "id": "image005",
     "group": "group001",
-    "permalink": "/uploads/cemetery005.jpg",
+    "permalink": "/family/cemeteries/cemetery005.jpg",
     "image_alt": "Family Tombstone Photo",
     "description": "",
     "videoLink": "",
