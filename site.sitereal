@@ -2466,7 +2466,7 @@
               ]
             }
           ],
-          "name": "header",
+          "name": "Hero",
           "classes": [
             "hero-section"
           ]
@@ -4374,7 +4374,6 @@
                     }
                   ],
                   "classes": [
-                    "gallery-item-one",
                     "gallery__grid--five",
                     "gallery-panel"
                   ],
@@ -14771,7 +14770,7 @@
     "src/data/sources/theodore-s-college-graduation.js": "27a90e8a93768ca4",
     "src/layouts/Base.astro": "01804c7bd4ba14bf",
     "src/layouts/NotFound.astro": "b5da293840b4c942",
-    "src/pages/cemeteries.astro": "8e4dd7faedf1343f",
+    "src/pages/cemeteries.astro": "145bce56244afbf7",
     "src/pages/coras/coras-flipbook.astro": "0cc5c00055107ae2",
     "src/pages/coras/coras-photos.astro": "786a9bca78383a5c",
     "src/pages/coras/coras-photos002.astro": "128d131741255dab",
