@@ -662,11 +662,11 @@
         },
         {
           "selector": ".leaflet-map__address",
-          "css": "order: 2;\n@media (width <= 900px) {\n  order: 1;\n}"
+          "css": "order: 2;\n@media (width <= 730px) {\n  order: 1;\n}"
         },
         {
           "selector": ".leaflet-map",
-          "css": "order: 1;\n@media (width <= 900px) {\n  order: 2;\n}"
+          "css": "order: 1;\n@media (width <= 730px) {\n  order: 2;\n}"
         },
         {
           "selector": ".map__map-adress-wrapper",
@@ -14799,7 +14799,7 @@
     "src/snippets/snip-mxf6xw0n-1.html": "34efae3e4bf328ce",
     "src/snippets/snip-mxf79hol-2.html": "c787a5e7f63d2c2f",
     "src/styles/generated/framework.css": "b25c8adebcce81f8",
-    "src/styles/generated/global.css": "438353ac616ff91a",
+    "src/styles/generated/global.css": "77ed603f9494b191",
     "src/styles/generated/reset.css": "0d701446b73740b0",
     "src/styles/generated/snippets/snip-mxmo9b8a-1.css": "6759d3ca4a781127",
     "src/styles/generated/templates/tpl-mxer7mgu-1.css": "d1a73bb3000f3382"

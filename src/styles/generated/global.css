@@ -754,14 +754,14 @@
 
 .leaflet-map__address {
   order: 2;
-  @media (width <= 900px) {
+  @media (width <= 730px) {
     order: 1;
   }
 }
 
 .leaflet-map {
   order: 1;
-  @media (width <= 900px) {
+  @media (width <= 730px) {
     order: 2;
   }
 }
