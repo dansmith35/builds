@@ -659,6 +659,18 @@
         {
           "selector": ".site-page-upper__title",
           "css": "text-align: center;"
+        },
+        {
+          "selector": ".leaflet-map__address",
+          "css": "order: 2;\n@media (width <= 900px) {\n  order: 1;\n}"
+        },
+        {
+          "selector": ".leaflet-map",
+          "css": "order: 1;\n@media (width <= 900px) {\n  order: 2;\n}"
+        },
+        {
+          "selector": ".map__map-adress-wrapper",
+          "css": "display: flex;\nflex-direction: column;"
         }
       ]
     }
@@ -2667,7 +2679,7 @@
       "id": "snip-mxf79hol-2",
       "name": "Leaflet Maps Footer",
       "lang": "html",
-      "code": " <script src=\"https://unpkg.com/leaflet@1.9.4/dist/leaflet.js\"\n          integrity=\"sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=\"\n          crossorigin=\"\"></script>\n\n  <script>\n    /* ---------- helper ---------- */\n    function createMap(containerId, lat, lng) {\n      const map = L.map(containerId).setView([lat, lng], 15);\n      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {\n        attribution: '&copy; OpenStreetMap contributors'\n      }).addTo(map);\n      L.marker([lat, lng]).addTo(map);\n      return map;\n    }\n\n    /* ---------- initialise ---------- */\n    createMap('map1', 43.740158, -81.676826);\n    createMap('map2', 44.550371, -80.468394);\n  </script>",
+      "code": "<script src=\"https://unpkg.com/leaflet@1.9.4/dist/leaflet.js\"\n        integrity=\"sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=\"\n        crossorigin=\"\"></script>\n\n<script>\n  /* ---------- helper ---------- */\n  function createMap(containerId, lat, lng) {\n    const map = L.map(containerId, {\n      zoomControl: false           // don't put it top-left\n    }).setView([lat, lng], 15);\n\n    L.control.zoom({ position: 'bottomleft' }).addTo(map);   // put it bottom-left\n\n    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {\n      attribution: '&copy; OpenStreetMap contributors'\n    }).addTo(map);\n\n    L.marker([lat, lng]).addTo(map);\n    return map;\n  }\n\n  /* ---------- initialise ---------- */\n  createMap('map1', 43.740158, -81.676826);\n  createMap('map2', 44.550371, -80.468394);\n</script>",
       "enabled": true,
       "placement": "body-end",
       "defer": false,
@@ -4129,7 +4141,8 @@
                           "children": [],
                           "name": "Goderich Map",
                           "classes": [
-                            "map-box"
+                            "map-box",
+                            "leaflet-map"
                           ]
                         },
                         {
@@ -4164,7 +4177,10 @@
                               "text": "43.740158, -81.676826"
                             }
                           ],
-                          "name": "Goderich Address"
+                          "name": "Goderich Address",
+                          "classes": [
+                            "leaflet-map__address"
+                          ]
                         }
                       ],
                       "name": "Goderich Wrapper",
@@ -4189,7 +4205,8 @@
                           "children": [],
                           "name": "Thornbury Map",
                           "classes": [
-                            "map-box"
+                            "map-box",
+                            "leaflet-map"
                           ]
                         },
                         {
@@ -4224,7 +4241,10 @@
                               "text": "44.550371,-80.468394"
                             }
                           ],
-                          "name": "Thornbury Address"
+                          "name": "Thornbury Address",
+                          "classes": [
+                            "leaflet-map__address"
+                          ]
                         }
                       ],
                       "name": "Thornbury Wrapper",
@@ -14707,7 +14727,7 @@
     "src/components/ScrollToTop.astro": "0dd412fcf2201c7c",
     "src/components/SiterealImage.astro": "5a86e99706fa5e59",
     "src/components/SiterealMenu.astro": "1a4f483e74852ea7",
-    "src/components/snippets/LeafletMapsFooterSnippet.astro": "8a988cce5631beb2",
+    "src/components/snippets/LeafletMapsFooterSnippet.astro": "7def7331afd5f1f4",
     "src/components/snippets/LeafletMapsHeaderSnippet.astro": "124b99decfbb95c3",
     "src/data/sources/beat-the-heat.js": "f16ad4622be0805b",
     "src/data/sources/cemeteries.js": "f5a907bf84cbc9be",
@@ -14736,7 +14756,7 @@
     "src/data/sources/theodore-s-college-graduation.js": "27a90e8a93768ca4",
     "src/layouts/Base.astro": "01804c7bd4ba14bf",
     "src/layouts/NotFound.astro": "b5da293840b4c942",
-    "src/pages/cemeteries.astro": "e29e8cfbbad6829c",
+    "src/pages/cemeteries.astro": "8e4dd7faedf1343f",
     "src/pages/coras/coras-flipbook.astro": "0cc5c00055107ae2",
     "src/pages/coras/coras-photos.astro": "786a9bca78383a5c",
     "src/pages/coras/coras-photos002.astro": "128d131741255dab",
@@ -14762,9 +14782,9 @@
     "src/pages/smiths/smiths-photos003.astro": "2e74f3720a333abd",
     "src/pages/smiths/smiths-photos004.astro": "01f7a39856a3eb46",
     "src/snippets/snip-mxf6xw0n-1.html": "34efae3e4bf328ce",
-    "src/snippets/snip-mxf79hol-2.html": "1af2247d6885b22c",
+    "src/snippets/snip-mxf79hol-2.html": "c787a5e7f63d2c2f",
     "src/styles/generated/framework.css": "b25c8adebcce81f8",
-    "src/styles/generated/global.css": "435efc90056d42ea",
+    "src/styles/generated/global.css": "438353ac616ff91a",
     "src/styles/generated/reset.css": "0d701446b73740b0",
     "src/styles/generated/templates/tpl-mxer7mgu-1.css": "d1a73bb3000f3382"
   }

@@ -751,3 +751,22 @@
 .site-page-upper__title {
   text-align: center;
 }
+
+.leaflet-map__address {
+  order: 2;
+  @media (width <= 900px) {
+    order: 1;
+  }
+}
+
+.leaflet-map {
+  order: 1;
+  @media (width <= 900px) {
+    order: 2;
+  }
+}
+
+.map__map-adress-wrapper {
+  display: flex;
+  flex-direction: column;
+}
