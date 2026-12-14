@@ -2473,6 +2473,11 @@
               "id": "div-mxmdo3yn-22076",
               "tag": "div",
               "component": "cmp-mxmalzal-3"
+            },
+            {
+              "id": "cmp-mxmneo7s-9116",
+              "tag": "div",
+              "component": "cmp-mx7k9uco-1"
             }
           ]
         },
@@ -14729,7 +14734,7 @@
     "src/data/sources/smiths-photos003.js": "2d3b703bae2acf8b",
     "src/data/sources/smiths-photos004.js": "8800b16b0cfcf22b",
     "src/data/sources/theodore-s-college-graduation.js": "27a90e8a93768ca4",
-    "src/layouts/Base.astro": "ea8c283258f6bee3",
+    "src/layouts/Base.astro": "01804c7bd4ba14bf",
     "src/layouts/NotFound.astro": "b5da293840b4c942",
     "src/pages/cemeteries.astro": "e29e8cfbbad6829c",
     "src/pages/coras/coras-flipbook.astro": "0cc5c00055107ae2",

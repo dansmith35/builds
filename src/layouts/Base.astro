@@ -3,6 +3,7 @@
 import EtchMenu from '../components/EtchMenu.astro';
 import EtchNavComponent from '../components/EtchNavComponent.astro';
 import EtchBurgerComponent from '../components/EtchBurgerComponent.astro';
+import SchemeSwitch from '../components/SchemeSwitch.astro';
 import ScrollToTop from '../components/ScrollToTop.astro';
 import { Image } from 'astro:assets';
 import _img_train_bridge_in_huntsvil_11gv6s2 from '../../public/uploads/train-bridge-in-huntsville-seen-from-hunters-bay-trail.webp';
@@ -31,6 +32,7 @@ import BaseHead from '../components/BaseHead.astro';
     <EtchMenu>
       <EtchNavComponent />
       <EtchBurgerComponent />
+      <SchemeSwitch />
     </EtchMenu>
     <main builder-data-element="site-content" id="main">
       <slot />
