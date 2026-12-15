@@ -4078,6 +4078,45 @@
     }
   },
   "pages": {
+    "404": {
+      "route": "404",
+      "title": "404",
+      "root": [
+        {
+          "id": "section-mxpcnt6u-9116",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-mxpcnt6u-9117",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "p-mxpcnx5u-9118",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "Things seem to have taken a turn for the worse!"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ]
+    },
     "cemeteries": {
       "route": "cemeteries",
       "title": "Cemeteries",
@@ -14802,6 +14841,7 @@
     "src/data/sources/theodore-s-college-graduation.js": "27a90e8a93768ca4",
     "src/layouts/Base.astro": "01804c7bd4ba14bf",
     "src/layouts/NotFound.astro": "b5da293840b4c942",
+    "src/pages/404.astro": "6dd101d3307f073b",
     "src/pages/cemeteries.astro": "145bce56244afbf7",
     "src/pages/coras/coras-flipbook.astro": "0cc5c00055107ae2",
     "src/pages/coras/coras-photos.astro": "786a9bca78383a5c",
