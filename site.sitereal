@@ -2629,6 +2629,125 @@
       "name": "404",
       "root": [
         {
+          "id": "section-mxpcqz3u-9127",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-mxpcqz3u-9128",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "div-mxpcqz3u-9129",
+                  "tag": "div",
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "id": "figure-mxpcqz3u-9130",
+                      "tag": "figure",
+                      "attrs": {
+                        "builder-data-element": "figure"
+                      },
+                      "children": [
+                        {
+                          "id": "img-mxpcqz3u-9131",
+                          "tag": "img",
+                          "attrs": {
+                            "builder-data-element": "image",
+                            "src": "/uploads/train-bridge-in-huntsville-seen-from-hunters-bay-trail.webp",
+                            "alt": "",
+                            "data-image-widths": "auto",
+                            "sizes": "100vw"
+                          },
+                          "classes": [
+                            "hero-media"
+                          ]
+                        }
+                      ],
+                      "classes": [
+                        "hero-media__wrapper"
+                      ]
+                    },
+                    {
+                      "id": "div-mxpcqz3u-9132",
+                      "tag": "div",
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "id": "p-mxpcqz3u-9133",
+                          "tag": "p",
+                          "attrs": {
+                            "builder-data-element": "text"
+                          },
+                          "text": "Pinckard & Smith Family",
+                          "classes": [
+                            "hero-text__content--title"
+                          ]
+                        },
+                        {
+                          "id": "p-mxpcqz3u-9134",
+                          "tag": "p",
+                          "attrs": {
+                            "builder-data-element": "text"
+                          },
+                          "text": "What's happening with our family!",
+                          "classes": [
+                            "hero-text__content--tagline"
+                          ]
+                        }
+                      ],
+                      "classes": [
+                        "hero-text-box"
+                      ]
+                    }
+                  ],
+                  "classes": [
+                    "hero-block"
+                  ]
+                }
+              ],
+              "classes": [
+                "hero-wrapper"
+              ]
+            }
+          ],
+          "name": "Hero",
+          "classes": [
+            "hero-section"
+          ]
+        },
+        {
+          "id": "div-mxpcrts8-9139",
+          "tag": "div",
+          "component": "cmp-mxm9165u-1",
+          "children": [
+            {
+              "id": "div-mxpcrts8-9140",
+              "tag": "div",
+              "component": "cmp-mxm93xxj-2"
+            },
+            {
+              "id": "div-mxpcrts8-9141",
+              "tag": "div",
+              "component": "cmp-mxmalzal-3"
+            },
+            {
+              "id": "div-mxpcrts8-9142",
+              "tag": "div",
+              "component": "cmp-mx7k9uco-1"
+            }
+          ]
+        },
+        {
           "id": "main-mxer7mgv-3",
           "tag": "main",
           "attrs": {
@@ -2644,9 +2763,93 @@
               }
             }
           ]
+        },
+        {
+          "id": "section-mxpcsbme-9147",
+          "tag": "section",
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "id": "div-mxpcsbme-9148",
+              "tag": "div",
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "id": "p-mxpcsbme-9149",
+                  "tag": "p",
+                  "attrs": {
+                    "builder-data-element": "text"
+                  },
+                  "text": "© copyright 2026 - Pinckard & Smith Family",
+                  "classes": [
+                    "footer__text"
+                  ]
+                }
+              ],
+              "classes": [
+                "footer__wrapper"
+              ]
+            },
+            {
+              "id": "div-mxpcsbme-9150",
+              "tag": "div",
+              "component": "cmp-mxdccm23-1"
+            }
+          ],
+          "name": "footer",
+          "classes": [
+            "footer"
+          ]
         }
       ],
-      "stylesheets": [],
+      "stylesheets": [
+        {
+          "id": "tpl-sheet-mxpcqx17-3",
+          "name": "404",
+          "rules": [
+            {
+              "selector": ".hero-section",
+              "css": "padding-block: 0px;\npadding-inline: 0px;\ngap: 0;"
+            },
+            {
+              "selector": ".hero-wrapper",
+              "css": "inline-size: 100%;\nmax-inline-size: 100%;"
+            },
+            {
+              "selector": ".hero-block",
+              "css": "position: relative;"
+            },
+            {
+              "selector": ".hero-media",
+              "css": "object-fit: cover;\nwidth: 100%;\nheight: 340px;\nobject-position: 0% 50%;"
+            },
+            {
+              "selector": ".hero-text-box",
+              "css": "font-weight: 600;\nbackground-color: color-mix(in oklch, var(--neutral) 50%, transparent);\nposition: absolute;\ntop: 0;\nleft: 0;\nright: 0;\nbottom: 0;\npadding: var(--space-xxl);\ncolor: var(--white);\ndisplay: flex;\nalign-items: center;\njustify-content: center;\ntext-align: center;\nborder-radius: calc(var(--radius) / 2);\nflex-direction: column;\ngap: 5px;\n& .hero-text__content--title {\n  font-size: clamp(2.4rem, 1.912vw + 1.788rem, 4.4rem);\n  font-family: Drawntastic, no-serif;\n  line-height: 1em;\n}\n& .hero-text__content--tagline {\n  font-size: clamp(1.8rem, 0.574vw + 1.616rem, 2.4rem);\n  font-family: Atkinson-Hyperlegible, no-serif;\n  font-weight: 500;\n  line-height: 1em;\n}"
+            },
+            {
+              "selector": ".hero-text__content--title",
+              "css": "font-family: DrawntasticBold, sans-serif!important;"
+            },
+            {
+              "selector": ".footer__wrapper",
+              "css": "display: flex;\njustify-content: center;\ntext-align: center;"
+            },
+            {
+              "selector": ".footer__text",
+              "css": "color: light-dark(black, white);"
+            },
+            {
+              "selector": ".footer",
+              "css": "padding-block: 0px;"
+            }
+          ]
+        }
+      ],
       "applyTo": {
         "routes": [
           "404"
@@ -2743,7 +2946,8 @@
       "applyTo": {
         "all": false,
         "routes": [
-          "news/theodores-college-graduation"
+          "news/theodores-college-graduation",
+          "404"
         ]
       }
     }
@@ -14840,8 +15044,8 @@
     "src/data/sources/smiths-photos004.js": "8800b16b0cfcf22b",
     "src/data/sources/theodore-s-college-graduation.js": "27a90e8a93768ca4",
     "src/layouts/Base.astro": "01804c7bd4ba14bf",
-    "src/layouts/NotFound.astro": "b5da293840b4c942",
-    "src/pages/404.astro": "6dd101d3307f073b",
+    "src/layouts/NotFound.astro": "bcffc9f4095b1840",
+    "src/pages/404.astro": "b99064496c01b132",
     "src/pages/cemeteries.astro": "145bce56244afbf7",
     "src/pages/coras/coras-flipbook.astro": "0cc5c00055107ae2",
     "src/pages/coras/coras-photos.astro": "786a9bca78383a5c",
@@ -14873,6 +15077,7 @@
     "src/styles/generated/global.css": "77ed603f9494b191",
     "src/styles/generated/reset.css": "0d701446b73740b0",
     "src/styles/generated/snippets/snip-mxmo9b8a-1.css": "6759d3ca4a781127",
-    "src/styles/generated/templates/tpl-mxer7mgu-1.css": "d1a73bb3000f3382"
+    "src/styles/generated/templates/tpl-mxer7mgu-1.css": "d1a73bb3000f3382",
+    "src/styles/generated/templates/tpl-mxer7mgv-2.css": "c05da7daed1f33e9"
   }
 }
