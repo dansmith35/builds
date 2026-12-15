@@ -62,19 +62,19 @@ let beattheheat2Entries: Record<string, any>[] = [...(await beatTheHeat())];
             )}
           </>
         ))}
-        <p class="news__text-content" builder-data-element="text">A couple of days later she was at Hutcheson Beach with Judy</p>
-        <GalleryList>
-          {beattheheat2Entries.map((item) => (
-            <>
-              {((item.group) === 'group002') && (
-                <>
-                  <GalleryItemSimple src={item.permalink} alt={item.image_alt} description={item.description} focal={item.focal} />
-                </>
-              )}
-            </>
-          ))}
-          <Lightbox />
-        </GalleryList>
+      </GalleryList>
+      <p class="news__text-content" builder-data-element="text">A couple of days later she was at Hutcheson Beach with Judy</p>
+      <GalleryList>
+        {beattheheat2Entries.map((item) => (
+          <>
+            {((item.group) === 'group002') && (
+              <>
+                <GalleryItemSimple src={item.permalink} alt={item.image_alt} description={item.description} focal={item.focal} />
+              </>
+            )}
+          </>
+        ))}
+        <Lightbox />
       </GalleryList>
     </div>
   </section>
