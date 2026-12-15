@@ -57,7 +57,7 @@ let beattheheat2Entries: Record<string, any>[] = [...(await beatTheHeat())];
           <>
             {((item.group) === 'group001') && (
               <>
-                <GalleryItemSimple src={item.permalink} alt={item.image_alt} description={item.description} focal={item.focal} />
+                <GalleryItemSimple src={item.permalink} alt={item.image_alt} description={item.description} videoLink={item.videoLink} ytLink={item.ytLink} focal={item.focal} />
               </>
             )}
           </>
@@ -69,7 +69,7 @@ let beattheheat2Entries: Record<string, any>[] = [...(await beatTheHeat())];
           <>
             {((item.group) === 'group002') && (
               <>
-                <GalleryItemSimple src={item.permalink} alt={item.image_alt} description={item.description} focal={item.focal} />
+                <GalleryItemSimple src={item.permalink} alt={item.image_alt} description={item.description} videoLink={item.videoLink} ytLink={item.ytLink} focal={item.focal} />
               </>
             )}
           </>

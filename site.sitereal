@@ -10537,7 +10537,9 @@
                                 "description": "{item.description}",
                                 "videolink": "{item.videoLink}",
                                 "ytlink": "{item.ytLink}",
-                                "focal": "{item.focal}"
+                                "focal": "{item.focal}",
+                                "videoLink": "{item.videoLink}",
+                                "ytLink": "{item.ytLink}"
                               }
                             }
                           ],
@@ -10601,7 +10603,9 @@
                                 "description": "{item.description}",
                                 "videolink": "{item.videoLink}",
                                 "ytlink": "{item.ytLink}",
-                                "focal": "{item.focal}"
+                                "focal": "{item.focal}",
+                                "videoLink": "{item.videoLink}",
+                                "ytLink": "{item.ytLink}"
                               }
                             }
                           ],
@@ -14811,7 +14815,7 @@
     "src/pages/gibbs/gibbs-photos004.astro": "4f83205ca4515761",
     "src/pages/gibbs/gibbs-photos005.astro": "30d71300995cb9ed",
     "src/pages/index.astro": "8b4e18e52de3ecad",
-    "src/pages/news/beat-the-heat.astro": "e8e77fbc93b673be",
+    "src/pages/news/beat-the-heat.astro": "27faf753125c5a2c",
     "src/pages/news/christmas-gather.astro": "bc368b3548fbcd5f",
     "src/pages/news/christmas-hike-plus.astro": "14163c81dc9254c5",
     "src/pages/news/family-get-together.astro": "d8c371dace1f9f6e",
