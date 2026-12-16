@@ -671,6 +671,18 @@
         {
           "selector": ".map__map-adress-wrapper",
           "css": "display: flex;\nflex-direction: column;"
+        },
+        {
+          "selector": ".-content__wrapper",
+          "css": "inline-size: 390px;\ntext-align: center;\nborder: 3px solid red;\npadding: 10px;\nborder-radius: 15px;"
+        },
+        {
+          "selector": ".-container",
+          "css": "@media (max-width: 768px) {\n  flex-direction: column;\n  align-items: center;\n  align-content: center;\n  justify-items: center;\n  justify-content: center;\n  text-align: center;\n}"
+        },
+        {
+          "selector": ".four-oh-four__container",
+          "css": "flex-direction: column;\nalign-items: center;\nalign-content: center;\njustify-items: center;\njustify-content: center;\ntext-align: center;"
         }
       ]
     }
@@ -4301,15 +4313,65 @@
               },
               "children": [
                 {
-                  "id": "p-mxpcnx5u-9118",
-                  "tag": "p",
+                  "id": "div-mxpde8k2-9155",
+                  "tag": "div",
                   "attrs": {
-                    "builder-data-element": "text"
+                    "builder-data-element": "div"
                   },
-                  "text": "Things seem to have taken a turn for the worse!"
+                  "children": [
+                    {
+                      "id": "p-mxpdbfi5-9152",
+                      "tag": "p",
+                      "attrs": {
+                        "builder-data-element": "text"
+                      },
+                      "text": "Oops!"
+                    },
+                    {
+                      "id": "p-mxpcnx5u-9118",
+                      "tag": "p",
+                      "attrs": {
+                        "builder-data-element": "text"
+                      },
+                      "text": "The page you are looking for is no longer there or it may never have been.\n"
+                    },
+                    {
+                      "id": "p-mxpdbdhx-9151",
+                      "tag": "p",
+                      "attrs": {
+                        "builder-data-element": "text"
+                      },
+                      "text": "Perhaps your bookmark / favourite is obsolete?"
+                    },
+                    {
+                      "id": "p-mxpdd0u0-9153",
+                      "tag": "p",
+                      "attrs": {
+                        "builder-data-element": "text"
+                      },
+                      "text": "Have a look at the menu above."
+                    },
+                    {
+                      "id": "p-mxpddhbz-9154",
+                      "tag": "p",
+                      "attrs": {
+                        "builder-data-element": "text"
+                      },
+                      "text": "Possibly there's something of interest there."
+                    }
+                  ],
+                  "classes": [
+                    "-content__wrapper"
+                  ]
                 }
+              ],
+              "classes": [
+                "four-oh-four__container"
               ]
             }
+          ],
+          "classes": [
+            "four-oh-four__section"
           ]
         }
       ],
@@ -15045,7 +15107,7 @@
     "src/data/sources/theodore-s-college-graduation.js": "27a90e8a93768ca4",
     "src/layouts/Base.astro": "01804c7bd4ba14bf",
     "src/layouts/NotFound.astro": "bcffc9f4095b1840",
-    "src/pages/404.astro": "b99064496c01b132",
+    "src/pages/404.astro": "15eea9abed0e6025",
     "src/pages/cemeteries.astro": "145bce56244afbf7",
     "src/pages/coras/coras-flipbook.astro": "0cc5c00055107ae2",
     "src/pages/coras/coras-photos.astro": "786a9bca78383a5c",
@@ -15074,7 +15136,7 @@
     "src/snippets/snip-mxf6xw0n-1.html": "34efae3e4bf328ce",
     "src/snippets/snip-mxf79hol-2.html": "c787a5e7f63d2c2f",
     "src/styles/generated/framework.css": "b25c8adebcce81f8",
-    "src/styles/generated/global.css": "77ed603f9494b191",
+    "src/styles/generated/global.css": "da5077d7b2987251",
     "src/styles/generated/reset.css": "0d701446b73740b0",
     "src/styles/generated/snippets/snip-mxmo9b8a-1.css": "6759d3ca4a781127",
     "src/styles/generated/templates/tpl-mxer7mgu-1.css": "d1a73bb3000f3382",
