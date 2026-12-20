@@ -117,7 +117,7 @@
       "sizeOverrides": {},
       "colorOverrides": {},
       "headingFont": "system-ui, sans-serif",
-      "textFont": "system-ui, sans-serif",
+      "textFont": "'Atkinson Hyperlegible', sans-serif",
       "textSize": "var(--text-m)",
       "textColor": "var(--site-global-text-color)",
       "textWeight": 400,
@@ -688,6 +688,15 @@
     }
   ],
   "fonts": [
+    {
+      "family": "Atkinson Hyperlegible",
+      "slug": "atkinson-hyperlegible",
+      "weights": [
+        "400",
+        "700"
+      ],
+      "files": 2
+    },
     {
       "family": "DrawntasticBold",
       "slug": "drawntasticbold",
@@ -15135,7 +15144,7 @@
     "src/pages/smiths/smiths-photos004.astro": "01f7a39856a3eb46",
     "src/snippets/snip-mxf6xw0n-1.html": "34efae3e4bf328ce",
     "src/snippets/snip-mxf79hol-2.html": "c787a5e7f63d2c2f",
-    "src/styles/generated/framework.css": "b25c8adebcce81f8",
+    "src/styles/generated/framework.css": "a2da2cf40d7cee58",
     "src/styles/generated/global.css": "da5077d7b2987251",
     "src/styles/generated/reset.css": "0d701446b73740b0",
     "src/styles/generated/snippets/snip-mxmo9b8a-1.css": "6759d3ca4a781127",
