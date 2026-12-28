@@ -1,7 +1,7 @@
 ---
 import '../../styles/generated/reset.css';
 import Base from '../../layouts/Base.astro';
-import Filter from '../../components/Filter.astro';
+import FilterComponent from '../../components/FilterComponent.astro';
 import SiterealImage from '../../components/SiterealImage.astro';
 import '../../styles/generated/framework.css';
 import '../../styles/generated/global.css';
@@ -45,7 +45,7 @@ let corasphotos003Entries: Record<string, any>[] = [...(await corasPhotos003())]
   </section>
   <section class="filter-section" builder-data-element="section">
     <div builder-data-element="container"></div>
-    <Filter>
+    <FilterComponent>
       <ul class="gallery-item-one gallery__grid--five gallery-panel" builder-data-element="div">
         {corasphotos003Entries.map((item) => (
           <li class="gallery-item__wrapper" builder-data-element="div">
@@ -55,7 +55,7 @@ let corasphotos003Entries: Record<string, any>[] = [...(await corasPhotos003())]
           </li>
         ))}
       </ul>
-    </Filter>
+    </FilterComponent>
   </section>
   <Fragment slot="body-end">
   <script is:inline src="/scripts/nav.js" defer></script>

@@ -1,7 +1,7 @@
 ---
 import '../styles/generated/reset.css';
 import Base from '../layouts/Base.astro';
-import Filter from '../components/Filter.astro';
+import FilterComponent from '../components/FilterComponent.astro';
 import SiterealImage from '../components/SiterealImage.astro';
 import '../styles/generated/framework.css';
 import '../styles/generated/global.css';
@@ -47,7 +47,7 @@ let cemeteriesEntries: Record<string, any>[] = [...(await cemeteries())];
   </section>
   <section class="filter-section" builder-data-element="section">
     <div builder-data-element="container"></div>
-    <Filter>
+    <FilterComponent>
       <ul class="gallery__grid--five gallery-panel" builder-data-element="div">
         {cemeteriesEntries.map((item) => (
           <li class="gallery-item__wrapper" builder-data-element="div">
@@ -57,7 +57,7 @@ let cemeteriesEntries: Record<string, any>[] = [...(await cemeteries())];
           </li>
         ))}
       </ul>
-    </Filter>
+    </FilterComponent>
   </section>
   <Fragment slot="body-end">
   <LeafletMapsFooterSnippet />

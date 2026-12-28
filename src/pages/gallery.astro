@@ -1,7 +1,7 @@
 ---
 import '../styles/generated/reset.css';
 import Base from '../layouts/Base.astro';
-import Filter from '../components/Filter.astro';
+import FilterComponent from '../components/FilterComponent.astro';
 import FilterNavigation from '../components/FilterNavigation.astro';
 import SiterealImage from '../components/SiterealImage.astro';
 import '../styles/generated/framework.css';
@@ -32,7 +32,7 @@ let galleryfavourites11Entries: Record<string, any>[] = [...(await galleryFavour
     </div>
   </section>
   <section class="filter-section" builder-data-element="section">
-    <Filter>
+    <FilterComponent>
       <FilterNavigation />
       <div class="panel active" builder-data-element="flex" id="p1">
         <ul class="gallery-item-one gallery__grid--five gallery-panel" builder-data-element="div">
@@ -215,6 +215,6 @@ let galleryfavourites11Entries: Record<string, any>[] = [...(await galleryFavour
           ))}
         </ul>
       </div>
-    </Filter>
+    </FilterComponent>
   </section>
 </Base>

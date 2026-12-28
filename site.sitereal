@@ -891,7 +891,7 @@
     },
     {
       "id": "cmp-mxc80o8f-2",
-      "name": "Filter",
+      "name": "filterComponent",
       "root": [
         {
           "id": "div-mxc80o8f-32",
@@ -2067,7 +2067,7 @@
             },
             {
               "selector": ".header-inner",
-              "css": "position: relative;\ndisplay: flex;\nflex-direction: row;\ngap: 1em;\njustify-content: center;\nbackground-color: #333333;\ninline-size: 100vw;\nmax-width: 100vw;\npadding-block: 7px;\n@media (width < 768px) {\n  padding-block: 9px;\n}"
+              "css": "position: relative;\ndisplay: flex;\nflex-direction: row;\ngap: 1em;\njustify-content: center;\nbackground-color: #333333;\ninline-size: 100vw;\nmax-width: 100vw;\npadding-block: 7px;\n@media (width < 768px) {\n  padding-block: 9px;\n}\n@media (max-width: 768px) {\n  justify-content: center;\n  align-items: center;\n}"
             }
           ]
         }
@@ -2398,6 +2398,9 @@
         {
           "id": "section-mxerpcke-1",
           "tag": "section",
+          "classes": [
+            "hero-section"
+          ],
           "attrs": {
             "builder-data-element": "section"
           },
@@ -2405,6 +2408,9 @@
             {
               "id": "div-mxerpcke-2",
               "tag": "div",
+              "classes": [
+                "hero-wrapper"
+              ],
               "attrs": {
                 "builder-data-element": "container"
               },
@@ -2412,6 +2418,9 @@
                 {
                   "id": "div-mxerpcke-3",
                   "tag": "div",
+                  "classes": [
+                    "hero-block"
+                  ],
                   "attrs": {
                     "builder-data-element": "div"
                   },
@@ -2419,6 +2428,9 @@
                     {
                       "id": "figure-mxerpcke-4",
                       "tag": "figure",
+                      "classes": [
+                        "hero-media__wrapper"
+                      ],
                       "attrs": {
                         "builder-data-element": "figure"
                       },
@@ -2426,25 +2438,25 @@
                         {
                           "id": "img-mxerpcke-5",
                           "tag": "img",
+                          "classes": [
+                            "hero-media"
+                          ],
                           "attrs": {
                             "builder-data-element": "image",
                             "src": "/uploads/train-bridge-in-huntsville-seen-from-hunters-bay-trail.webp",
                             "alt": "",
                             "data-image-widths": "auto",
                             "sizes": "100vw"
-                          },
-                          "classes": [
-                            "hero-media"
-                          ]
+                          }
                         }
-                      ],
-                      "classes": [
-                        "hero-media__wrapper"
                       ]
                     },
                     {
                       "id": "div-mxerpcke-6",
                       "tag": "div",
+                      "classes": [
+                        "hero-text-box"
+                      ],
                       "attrs": {
                         "builder-data-element": "div"
                       },
@@ -2452,45 +2464,33 @@
                         {
                           "id": "p-mxerpcke-7",
                           "tag": "p",
+                          "classes": [
+                            "hero-text__content--title"
+                          ],
                           "attrs": {
                             "builder-data-element": "text"
                           },
-                          "text": "Pinckard & Smith Family",
-                          "classes": [
-                            "hero-text__content--title"
-                          ]
+                          "text": "Pinckard & Smith Family"
                         },
                         {
                           "id": "p-mxerpcke-8",
                           "tag": "p",
+                          "classes": [
+                            "hero-text__content--tagline"
+                          ],
                           "attrs": {
                             "builder-data-element": "text"
                           },
-                          "text": "What's happening with our family!",
-                          "classes": [
-                            "hero-text__content--tagline"
-                          ]
+                          "text": "What's happening with our family!"
                         }
-                      ],
-                      "classes": [
-                        "hero-text-box"
                       ]
                     }
-                  ],
-                  "classes": [
-                    "hero-block"
                   ]
                 }
-              ],
-              "classes": [
-                "hero-wrapper"
               ]
             }
           ],
-          "name": "Hero",
-          "classes": [
-            "hero-section"
-          ]
+          "name": "Hero"
         },
         {
           "id": "div-mxmdo3yn-22074",
@@ -2515,7 +2515,7 @@
           ]
         },
         {
-          "id": "main-mxer7mgv-1",
+          "id": "main-mxw4pj3z-3687",
           "tag": "main",
           "attrs": {
             "builder-data-element": "site-content",
@@ -2523,53 +2523,53 @@
           },
           "children": [
             {
-              "id": "page-content-mxer7mgv-2",
+              "id": "page-content-mxw4pj3z-3688",
               "tag": "page-content",
               "attrs": {
                 "builder-data-element": "page-content"
-              }
+              },
+              "text": ""
             }
           ]
         },
         {
-          "id": "section-mxerq5q6-43",
+          "id": "section-mxw4pj3z-3689",
           "tag": "section",
+          "classes": [
+            "footer"
+          ],
           "attrs": {
             "builder-data-element": "section"
           },
           "children": [
             {
-              "id": "div-mxerq5q6-44",
+              "id": "div-mxw4pj3z-3690",
               "tag": "div",
+              "classes": [
+                "footer__wrapper"
+              ],
               "attrs": {
                 "builder-data-element": "container"
               },
               "children": [
                 {
-                  "id": "p-mxerq5q6-45",
+                  "id": "p-mxw4pj3z-3691",
                   "tag": "p",
+                  "classes": [
+                    "footer__text"
+                  ],
                   "attrs": {
                     "builder-data-element": "text"
                   },
-                  "text": "© copyright 2026 - Pinckard & Smith Family",
-                  "classes": [
-                    "footer__text"
-                  ]
+                  "text": "© copyright 2026 - Pinckard & Smith Family"
                 }
-              ],
-              "classes": [
-                "footer__wrapper"
               ]
             },
             {
-              "id": "div-mxerq5q6-46",
+              "id": "cmp-mxw4pj3z-3692",
               "tag": "div",
               "component": "cmp-mxdccm23-1"
             }
-          ],
-          "name": "footer",
-          "classes": [
-            "footer"
           ]
         }
       ],
@@ -4399,6 +4399,9 @@
         {
           "id": "section-mxf6glnz-11222",
           "tag": "section",
+          "classes": [
+            "site-page-upper__section"
+          ],
           "attrs": {
             "builder-data-element": "section"
           },
@@ -4406,6 +4409,9 @@
             {
               "id": "div-mxf6glnz-11223",
               "tag": "div",
+              "classes": [
+                "site-page-upper__container"
+              ],
               "attrs": {
                 "builder-data-element": "container"
               },
@@ -4413,28 +4419,25 @@
                 {
                   "id": "h1-mxf6glnz-11224",
                   "tag": "h1",
+                  "classes": [
+                    "page-title"
+                  ],
                   "attrs": {
                     "builder-data-element": "heading"
                   },
-                  "text": "Photos of Family Tombstones",
-                  "classes": [
-                    "page-title"
-                  ]
+                  "text": "Photos of Family Tombstones"
                 }
-              ],
-              "classes": [
-                "site-page-upper__container"
               ]
             }
-          ],
-          "classes": [
-            "site-page-upper__section"
           ],
           "name": "Upper Section"
         },
         {
           "id": "section-mxf6g4nx-11210",
           "tag": "section",
+          "classes": [
+            "map-section"
+          ],
           "attrs": {
             "builder-data-element": "section"
           },
@@ -4442,6 +4445,9 @@
             {
               "id": "div-mxf6g4nx-11211",
               "tag": "div",
+              "classes": [
+                "maps-wrapper"
+              ],
               "attrs": {
                 "builder-data-element": "container"
               },
@@ -4449,6 +4455,9 @@
                 {
                   "id": "div-mxf7c33x-11271",
                   "tag": "div",
+                  "classes": [
+                    "map-container"
+                  ],
                   "attrs": {
                     "builder-data-element": "div"
                   },
@@ -4456,6 +4465,9 @@
                     {
                       "id": "div-mxf7c33x-11272",
                       "tag": "div",
+                      "classes": [
+                        "map__map-adress-wrapper"
+                      ],
                       "attrs": {
                         "builder-data-element": "div"
                       },
@@ -4463,20 +4475,23 @@
                         {
                           "id": "div-mxf7c33x-11273",
                           "tag": "div",
+                          "classes": [
+                            "map-box",
+                            "leaflet-map"
+                          ],
                           "attrs": {
                             "builder-data-element": "div",
                             "id": "map1"
                           },
-                          "children": [],
-                          "name": "Goderich Map",
-                          "classes": [
-                            "map-box",
-                            "leaflet-map"
-                          ]
+                          "text": "",
+                          "name": "Goderich Map"
                         },
                         {
                           "id": "div-mxf7c33x-11274",
                           "tag": "div",
+                          "classes": [
+                            "leaflet-map__address"
+                          ],
                           "attrs": {
                             "builder-data-element": "div"
                           },
@@ -4506,20 +4521,17 @@
                               "text": "43.740158, -81.676826"
                             }
                           ],
-                          "name": "Goderich Address",
-                          "classes": [
-                            "leaflet-map__address"
-                          ]
+                          "name": "Goderich Address"
                         }
                       ],
-                      "name": "Goderich Wrapper",
-                      "classes": [
-                        "map__map-adress-wrapper"
-                      ]
+                      "name": "Goderich Wrapper"
                     },
                     {
                       "id": "div-mxf7c33x-11278",
                       "tag": "div",
+                      "classes": [
+                        "map__map-adress-wrapper"
+                      ],
                       "attrs": {
                         "builder-data-element": "div"
                       },
@@ -4527,20 +4539,23 @@
                         {
                           "id": "div-mxf7c33x-11279",
                           "tag": "div",
+                          "classes": [
+                            "map-box",
+                            "leaflet-map"
+                          ],
                           "attrs": {
                             "builder-data-element": "div",
                             "id": "map2"
                           },
-                          "children": [],
-                          "name": "Thornbury Map",
-                          "classes": [
-                            "map-box",
-                            "leaflet-map"
-                          ]
+                          "text": "",
+                          "name": "Thornbury Map"
                         },
                         {
                           "id": "div-mxf7c33x-11280",
                           "tag": "div",
+                          "classes": [
+                            "leaflet-map__address"
+                          ],
                           "attrs": {
                             "builder-data-element": "div"
                           },
@@ -4570,38 +4585,26 @@
                               "text": "44.550371,-80.468394"
                             }
                           ],
-                          "name": "Thornbury Address",
-                          "classes": [
-                            "leaflet-map__address"
-                          ]
+                          "name": "Thornbury Address"
                         }
                       ],
-                      "name": "Thornbury Wrapper",
-                      "classes": [
-                        "map__map-adress-wrapper"
-                      ]
+                      "name": "Thornbury Wrapper"
                     }
                   ],
-                  "name": "Map Grid",
-                  "classes": [
-                    "map-container"
-                  ]
+                  "name": "Map Grid"
                 }
               ],
-              "name": "Maps Container",
-              "classes": [
-                "maps-wrapper"
-              ]
+              "name": "Maps Container"
             }
           ],
-          "name": "Maps Section",
-          "classes": [
-            "map-section"
-          ]
+          "name": "Maps Section"
         },
         {
           "id": "section-mxf8f6ev-11300",
           "tag": "section",
+          "classes": [
+            "filter-section"
+          ],
           "attrs": {
             "builder-data-element": "section"
           },
@@ -4612,7 +4615,7 @@
               "attrs": {
                 "builder-data-element": "container"
               },
-              "children": []
+              "text": ""
             },
             {
               "id": "cmp-mxf8s9o1-11726",
@@ -4622,6 +4625,10 @@
                 {
                   "id": "div-mxf8f8tq-11302",
                   "tag": "ul",
+                  "classes": [
+                    "gallery__grid--five",
+                    "gallery-panel"
+                  ],
                   "attrs": {
                     "builder-data-element": "div"
                   },
@@ -4636,6 +4643,9 @@
                         {
                           "id": "li-mxf8f8tq-11304",
                           "tag": "li",
+                          "classes": [
+                            "gallery-item__wrapper"
+                          ],
                           "attrs": {
                             "builder-data-element": "div"
                           },
@@ -4643,6 +4653,9 @@
                             {
                               "id": "figure-mxf8f8tq-11305",
                               "tag": "figure",
+                              "classes": [
+                                "gallery-item"
+                              ],
                               "attrs": {
                                 "builder-data-element": "figure",
                                 "data-videolink": "{item.videoLink}",
@@ -4652,6 +4665,9 @@
                                 {
                                   "id": "img-mxf8f8tq-11306",
                                   "tag": "img",
+                                  "classes": [
+                                    "gallery-item__media"
+                                  ],
                                   "attrs": {
                                     "builder-data-element": "image",
                                     "src": "{item.permalink}",
@@ -4660,19 +4676,10 @@
                                     "sizes": "100vw",
                                     "data-description": "{item.description}",
                                     "data-crux": "{item.crux}"
-                                  },
-                                  "classes": [
-                                    "gallery-item__media"
-                                  ]
+                                  }
                                 }
-                              ],
-                              "classes": [
-                                "gallery-item"
                               ]
                             }
-                          ],
-                          "classes": [
-                            "gallery-item__wrapper"
                           ],
                           "name": "Gallery List Item"
                         }
@@ -4687,17 +4694,10 @@
                       }
                     }
                   ],
-                  "classes": [
-                    "gallery__grid--five",
-                    "gallery-panel"
-                  ],
                   "name": "Gallery All /w Grid, CSS"
                 }
               ]
             }
-          ],
-          "classes": [
-            "filter-section"
           ]
         }
       ],
@@ -15076,9 +15076,9 @@
     "public/scripts/snippets/snip-mxizb16d-1.js": "b193a97589c0018b",
     "public/scripts/snippets/snip-mxizhaqn-2.js": "ff670d6e5c05648c",
     "src/components/EtchBurgerComponent.astro": "3a91d8f765018105",
-    "src/components/EtchMenu.astro": "2e06e246cdbd84db",
+    "src/components/EtchMenu.astro": "047b1e3f8ddd83c6",
     "src/components/EtchNavComponent.astro": "544377383a7008ba+",
-    "src/components/Filter.astro": "c5881c917c5c092b",
+    "src/components/FilterComponent.astro": "c5881c917c5c092b",
     "src/components/FilterNavigation.astro": "0c1f9ff73c48df21",
     "src/components/GalleryItemSimple.astro": "5267a576f1b5fc61",
     "src/components/GalleryList.astro": "468cc0ae57ca42f6",
@@ -15117,18 +15117,18 @@
     "src/layouts/Base.astro": "01804c7bd4ba14bf",
     "src/layouts/NotFound.astro": "bcffc9f4095b1840",
     "src/pages/404.astro": "15eea9abed0e6025",
-    "src/pages/cemeteries.astro": "145bce56244afbf7",
+    "src/pages/cemeteries.astro": "7c1330dafc3a0d83",
     "src/pages/coras/coras-flipbook.astro": "0cc5c00055107ae2",
-    "src/pages/coras/coras-photos.astro": "786a9bca78383a5c",
-    "src/pages/coras/coras-photos002.astro": "128d131741255dab",
-    "src/pages/coras/coras-photos003.astro": "be231b9e9cc388e6",
-    "src/pages/coras/coras-photos004.astro": "7b6ee122a7963f42",
-    "src/pages/gallery.astro": "d9d3d0bfe1c6919b",
-    "src/pages/gibbs/gibbs-photos.astro": "2ab38edc8595a3f3",
-    "src/pages/gibbs/gibbs-photos002.astro": "880596d26cc5c5b5",
-    "src/pages/gibbs/gibbs-photos003.astro": "a770a3e642bc1906",
-    "src/pages/gibbs/gibbs-photos004.astro": "4f83205ca4515761",
-    "src/pages/gibbs/gibbs-photos005.astro": "30d71300995cb9ed",
+    "src/pages/coras/coras-photos.astro": "4468786f46f70b4b",
+    "src/pages/coras/coras-photos002.astro": "03de6546750e0557",
+    "src/pages/coras/coras-photos003.astro": "d869e679b431111e",
+    "src/pages/coras/coras-photos004.astro": "bad5181bc31176d4",
+    "src/pages/gallery.astro": "26a48292a707b5fc",
+    "src/pages/gibbs/gibbs-photos.astro": "4f490dafe902a167",
+    "src/pages/gibbs/gibbs-photos002.astro": "c4b4066d9d4cc912",
+    "src/pages/gibbs/gibbs-photos003.astro": "0e7037dd2aeb7e6b",
+    "src/pages/gibbs/gibbs-photos004.astro": "0249b08aecf4c345",
+    "src/pages/gibbs/gibbs-photos005.astro": "d46c07659e4b644a",
     "src/pages/index.astro": "8b4e18e52de3ecad",
     "src/pages/news/beat-the-heat.astro": "27faf753125c5a2c",
     "src/pages/news/christmas-gather.astro": "bc368b3548fbcd5f",
@@ -15138,10 +15138,10 @@
     "src/pages/news/prince-edward-island.astro": "4fbd5992620bb0f8",
     "src/pages/news/quebec-2026.astro": "41aeec8474db79f8",
     "src/pages/news/theodores-college-graduation.astro": "351afcf2b0c68cc0",
-    "src/pages/smiths/smiths-photos.astro": "46c43c0ceba40c59",
-    "src/pages/smiths/smiths-photos002.astro": "c1eba9b2c4bd21bf",
-    "src/pages/smiths/smiths-photos003.astro": "2e74f3720a333abd",
-    "src/pages/smiths/smiths-photos004.astro": "01f7a39856a3eb46",
+    "src/pages/smiths/smiths-photos.astro": "ef507999f7b2fb3c",
+    "src/pages/smiths/smiths-photos002.astro": "92b9e2c8ac43c21e",
+    "src/pages/smiths/smiths-photos003.astro": "8676dcd3b9e5b4fb",
+    "src/pages/smiths/smiths-photos004.astro": "8994b1d6f3883a57",
     "src/snippets/snip-mxf6xw0n-1.html": "34efae3e4bf328ce",
     "src/snippets/snip-mxf79hol-2.html": "c787a5e7f63d2c2f",
     "src/styles/generated/framework.css": "a2da2cf40d7cee58",
