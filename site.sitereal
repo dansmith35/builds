@@ -2561,7 +2561,7 @@
                   "attrs": {
                     "builder-data-element": "text"
                   },
-                  "text": "© copyright 2026 - Pinckard & Smith Family"
+                  "text": "© copyright 2027 - Pinckard & Smith Family"
                 }
               ]
             },
@@ -15114,7 +15114,7 @@
     "src/data/sources/smiths-photos003.js": "2d3b703bae2acf8b",
     "src/data/sources/smiths-photos004.js": "8800b16b0cfcf22b",
     "src/data/sources/theodore-s-college-graduation.js": "27a90e8a93768ca4",
-    "src/layouts/Base.astro": "01804c7bd4ba14bf",
+    "src/layouts/Base.astro": "9fb8052a1e08bff9",
     "src/layouts/NotFound.astro": "bcffc9f4095b1840",
     "src/pages/404.astro": "15eea9abed0e6025",
     "src/pages/cemeteries.astro": "7c1330dafc3a0d83",
